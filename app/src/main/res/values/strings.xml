@@ -1,3 +1,5 @@
 <resources>
-    <string name="app_name">Bioenergetic</string>
+    <string name="app_name">Bioenergetic Exercises</string>
+    <!-- Under the icon, where a longer name is cut off. -->
+    <string name="icon_name">Bioenergetic</string>
 </resources>

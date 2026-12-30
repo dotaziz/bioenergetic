@@ -106,4 +106,4 @@ jobs:
           TAG: ${{ github.ref_name }}
         run: |
           (cd files && sha256sum Bioenergetic-* > SHA256SUMS.txt && cat SHA256SUMS.txt)
-          gh release create "$TAG" files/* --repo "$GITHUB_REPOSITORY" --title "Bioenergetic $TAG" --notes "An early test version. The apps are not signed by a store, so your system will ask before opening them. This app is for self-care, not medical treatment. A health professional has not checked the safety rules yet."
+          gh release create "$TAG" files/* --repo "$GITHUB_REPOSITORY" --title "Bioenergetic Exercises $TAG" --notes "An early test version. The apps are not signed by a store, so your system will ask before opening them. This app is for self-care, not medical treatment. A health professional has not checked the safety rules yet."

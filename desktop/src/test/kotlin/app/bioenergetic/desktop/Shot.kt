@@ -33,7 +33,7 @@ fun main(args: Array<String>) {
     val platform = DesktopPlatform(files)
     val guide = desktopGuide(files)
     application(exitProcessOnExit = false) {
-        Window(::exitApplication, rememberWindowState(size = WindowSize), title = "Bioenergetic", onKeyEvent = ::escape) {
+        Window(::exitApplication, rememberWindowState(size = WindowSize), title = "Bioenergetic Exercises", onKeyEvent = ::escape) {
             val layer = rememberGraphicsLayer()
             Box(Modifier.drawWithContent {
                 layer.record { this@drawWithContent.drawContent() }

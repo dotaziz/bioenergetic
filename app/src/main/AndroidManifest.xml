@@ -20,6 +20,7 @@
         android:theme="@style/Theme.Bioenergetic">
         <activity
             android:name=".MainActivity"
+            android:label="@string/icon_name"
             android:configChanges="uiMode|fontScale|density|orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation"
             android:exported="true"
             android:launchMode="singleTop"

@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/brand/logo.svg" alt="Bioenergetic" width="260"></p>
+<p align="center"><img src="docs/brand/logo.svg" alt="Bioenergetic Exercises" width="260"></p>
 
-# Bioenergetic
+# Bioenergetic Exercises
 
 An app for Android and desktop that guides people through bioenergetic exercises. A 3D person shows each movement, a calm recorded voice leads it, and short chapters explain the ideas behind it.
 

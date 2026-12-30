@@ -51,7 +51,7 @@ class Listening : Service() {
         super.onCreate()
         voice = AndroidVoice(this)
         awake = getSystemService(PowerManager::class.java).newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "bioenergetic:session")
-        media = MediaSession(this, "Bioenergetic").apply {
+        media = MediaSession(this, "Bioenergetic Exercises").apply {
             setCallback(object : MediaSession.Callback() {
                 override fun onPlay() = pause(false)
                 override fun onPause() = pause(true)

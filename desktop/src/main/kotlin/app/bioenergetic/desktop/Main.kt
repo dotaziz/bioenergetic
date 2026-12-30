@@ -31,7 +31,7 @@ fun main() {
     val store = SettingsStore(userFolder())
     val icon = checkNotNull(object {}.javaClass.getResourceAsStream("/icon.png")).use(ImageIO::read).toPainter()
     application {
-        Window(::exitApplication, rememberWindowState(size = WindowSize), title = "Bioenergetic", icon = icon, onKeyEvent = ::escape) {
+        Window(::exitApplication, rememberWindowState(size = WindowSize), title = "Bioenergetic Exercises", icon = icon, onKeyEvent = ::escape) {
             DesktopApp(platform, store, guide)
         }
     }

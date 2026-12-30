@@ -1,4 +1,4 @@
-# Bioenergetic: app plan
+# Bioenergetic Exercises: app plan
 
 An Android app that guides one person through bioenergetic exercises. A 3D person demonstrates each
 movement while a voice gives the cues. It works offline, needs no account, and has no adverts.
