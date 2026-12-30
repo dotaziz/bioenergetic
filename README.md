@@ -15,6 +15,8 @@ It covers the 105 exercises in [*The Way to Vibrant Health*](https://www.amazon.
 | macOS, Apple chips (M1 or newer) | [DMG](https://github.com/dotaziz/bioenergetic/releases/latest/download/Bioenergetic-macos.dmg) |
 | Linux | [DEB](https://github.com/dotaziz/bioenergetic/releases/latest/download/Bioenergetic-linux.deb) for Ubuntu and Debian, [RPM](https://github.com/dotaziz/bioenergetic/releases/latest/download/Bioenergetic-linux.rpm) for Fedora |
 
+On Windows, the 3D guide needs a graphics driver with Vulkan, which most computers from the last ten years have. Without it the app still opens, but the guide is not shown.
+
 These are early test versions, and a store has not signed them, so your system will warn you before opening them. On Android, uninstall an older download before installing a newer one. That also removes your settings and notes. [All versions](https://github.com/dotaziz/bioenergetic/releases)
 
 ## A look inside
