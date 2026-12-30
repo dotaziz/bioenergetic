@@ -4,8 +4,7 @@
 
 An app for Android and desktop that guides people through bioenergetic exercises. A 3D person shows each movement, a calm recorded voice leads it, and short chapters explain the ideas behind it.
 
-It covers the 105 exercises in *The Way to Vibrant Health* by Alexander and Leslie Lowen. All instructions are newly written, with page numbers pointing to the book.
-
+It covers the 105 exercises in [*The Way to Vibrant Health*](https://www.amazon.com/Way-Vibrant-Health-Alexander-Lowen/dp/1938485149) by Alexander and Leslie Lowen. All instructions are newly written, with page numbers pointing to the book.
 
 ## A look inside
 
@@ -95,7 +94,7 @@ Read more: [app plan](docs/PLAN.md), [writing an exercise](docs/AUTHORING.md), [
 
 ## Credits
 
-- The exercises come from *The Way to Vibrant Health: A Manual of Bioenergetic Exercises* by Alexander Lowen and Leslie Lowen. This app is independent, and the Lowen Foundation has not endorsed it.
+- The exercises come from [*The Way to Vibrant Health: A Manual of Bioenergetic Exercises*](https://www.amazon.com/Way-Vibrant-Health-Alexander-Lowen/dp/1938485149) by Alexander Lowen and Leslie Lowen. This app is independent, and the Lowen Foundation has not endorsed it.
 - The guide is made from CC0 parts from the MakeHuman community.
 - Voices were recorded with [Kokoro](docs/licenses/Kokoro.txt). The typeface is [Hanken Grotesk](docs/licenses/HankenGrotesk-OFL.txt).
 - The 3D engine is [Filament](docs/licenses/Filament.txt), through [filament-kmp](https://github.com/Erkko68/filament-kmp) on desktop.
