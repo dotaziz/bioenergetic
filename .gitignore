@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+.idea/
+.herd/
+build/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+*.pdf
+.venv/
+.parts/
+__pycache__/
+.ruff_cache/
