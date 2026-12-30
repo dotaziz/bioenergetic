@@ -59,16 +59,15 @@ jobs:
         run: ./gradlew :desktop:test --console=plain
       - name: Build
         run: ./gradlew :desktop:createDistributable ${{ matrix.tasks }} --console=plain
-      # Shows whether the app opens on this system. These machines have no real graphics card, so a failure is reported but does not stop the build.
+      # The app must stay open, even on machines without a graphics card, where it shows a message instead of the guide.
       - name: Open the app
-        continue-on-error: true
         timeout-minutes: 5
         run: |
           show=; [ "$RUNNER_OS" = Linux ] && show="xvfb-run -a -s '-screen 0 1400x1000x24'"
           eval "$show \"desktop/build/compose/binaries/main/app/${{ matrix.program }}\"" > app.log 2>&1 &
           app=$!
           sleep 30
-          if kill -0 $app 2>/dev/null; then echo "Still open after 30 seconds"; kill $app; else wait $app; code=$?; cat app.log; echo "::warning::The app closed by itself with code $code"; exit 1; fi
+          if kill -0 $app 2>/dev/null; then echo "Still open after 30 seconds"; kill $app; else wait $app; code=$?; cat app.log; echo "::error::The app closed by itself with code $code"; exit 1; fi
       - name: Take a picture
         continue-on-error: true
         timeout-minutes: 5
@@ -90,7 +89,7 @@ jobs:
       - uses: actions/upload-artifact@v7
         with: { name: "app-${{ matrix.name }}", path: out, if-no-files-found: error }
 
-  # Windows machines here have no graphics card, so this one borrows Mesa's software OpenGL to prove that the guide draws.
+  # Windows machines here have no graphics card, so this one borrows Mesa's software Vulkan to prove that the guide draws.
   # It is a separate job so that nothing downloaded here can reach the published files.
   windows-guide:
     name: Windows guide
@@ -111,11 +110,12 @@ jobs:
           curl -fsSL --retry 3 -o "$MESA" "https://github.com/pal1000/mesa-dist-win/releases/download/26.3.3/$MESA"
           echo "$MESA_SHA256 *$MESA" | sha256sum -c
           7z x -y -omesa "$MESA" > /dev/null
-          cp mesa/x64/*.dll "$(cygpath "$JAVA_HOME")/bin/"
+          echo "VK_DRIVER_FILES=$(cygpath -w "$PWD/mesa/x64/lvp_icd.x86_64.json")" >> "$GITHUB_ENV"
+          ls mesa/x64/*icd*.json
       - name: Take a picture
         run: |
           mkdir -p check
-          GALLIUM_DRIVER=llvmpipe ./gradlew :desktop:shot -Pto="$PWD/check/today.png" --console=plain 2>&1 | tee check/log.txt
+          ./gradlew :desktop:shot -Pto="$PWD/check/today.png" --console=plain 2>&1 | tee check/log.txt
           ! grep -q "The guide cannot be drawn" check/log.txt
       - uses: actions/upload-artifact@v7
         if: always()
