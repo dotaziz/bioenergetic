@@ -90,10 +90,41 @@ jobs:
       - uses: actions/upload-artifact@v7
         with: { name: "app-${{ matrix.name }}", path: out, if-no-files-found: error }
 
+  # Windows machines here have no graphics card, so this one borrows Mesa's software OpenGL to prove that the guide draws.
+  # It is a separate job so that nothing downloaded here can reach the published files.
+  windows-guide:
+    name: Windows guide
+    runs-on: windows-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    env:
+      MESA: mesa3d-26.3.3-release-msvc.7z
+      MESA_SHA256: 13e1eac06eae95235d9fc539479e76249aae620073db2a9f3724c25a4d92f48c
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: 17, cache: gradle }
+      - name: Add software graphics
+        run: |
+          curl -fsSL --retry 3 -o "$MESA" "https://github.com/pal1000/mesa-dist-win/releases/download/26.3.3/$MESA"
+          echo "$MESA_SHA256 *$MESA" | sha256sum -c
+          7z x -y -omesa "$MESA" > /dev/null
+          cp mesa/x64/*.dll "$(cygpath "$JAVA_HOME")/bin/"
+      - name: Take a picture
+        run: |
+          mkdir -p check
+          GALLIUM_DRIVER=llvmpipe ./gradlew :desktop:shot -Pto="$PWD/check/today.png" --console=plain 2>&1 | tee check/log.txt
+          ! grep -q "The guide cannot be drawn" check/log.txt
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: check-Windows-guide, path: check, if-no-files-found: ignore }
+
   release:
     name: Release
     if: startsWith(github.ref, 'refs/tags/v')
-    needs: [android, desktop]
+    needs: [android, desktop, windows-guide]
     runs-on: ubuntu-latest
     permissions:
       contents: write
