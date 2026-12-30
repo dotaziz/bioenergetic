@@ -40,7 +40,14 @@ compose.desktop.application {
         packageVersion = "0.1.0"
         // Mac installers do not accept versions below 1.
         macOS { packageVersion = "1.0.0"; bundleID = "app.bioenergetic"; iconFile = file("icons/icon.icns") }
-        windows { iconFile = file("icons/icon.ico"); menu = true; shortcut = true }
+        windows {
+            iconFile = file("icons/icon.ico")
+            menu = true
+            shortcut = true
+            perUserInstall = true
+            // Lets a newer installer replace an older one, so it must never change.
+            upgradeUuid = "0d14807d-5bd3-4d54-9697-159dc24928be"
+        }
         linux { iconFile = file("icons/icon.png") }
         // DataStore reaches for sun.misc.Unsafe.
         modules("jdk.unsupported")
