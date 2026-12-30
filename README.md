@@ -6,6 +6,17 @@ An app for Android and desktop that guides people through bioenergetic exercises
 
 It covers the 105 exercises in [*The Way to Vibrant Health*](https://www.amazon.com/Way-Vibrant-Health-Alexander-Lowen/dp/1938485149) by Alexander and Leslie Lowen. All instructions are newly written, with page numbers pointing to the book.
 
+## Download
+
+| System | File |
+|---|---|
+| Android 8 or newer, 64-bit | [APK](https://github.com/dotaziz/bioenergetic/releases/latest/download/Bioenergetic-android.apk) |
+| Windows | [MSI](https://github.com/dotaziz/bioenergetic/releases/latest/download/Bioenergetic-windows.msi) |
+| macOS, Apple chips (M1 or newer) | [DMG](https://github.com/dotaziz/bioenergetic/releases/latest/download/Bioenergetic-macos.dmg) |
+| Linux | [DEB](https://github.com/dotaziz/bioenergetic/releases/latest/download/Bioenergetic-linux.deb) for Ubuntu and Debian, [RPM](https://github.com/dotaziz/bioenergetic/releases/latest/download/Bioenergetic-linux.rpm) for Fedora |
+
+These are early test versions, and a store has not signed them, so your system will warn you before opening them. On Android, uninstall an older download before installing a newer one. That also removes your settings and notes. [All versions](https://github.com/dotaziz/bioenergetic/releases)
+
 ## A look inside
 
 | Today | Exercises | Your plan |
@@ -68,7 +79,7 @@ The desktop app:
 ./gradlew :desktop:createDistributable      # make an app folder for this system
 ```
 
-Installers for Windows, Mac and Linux must each be made on that system.
+Installers for Windows, Mac and Linux must each be made on that system. [GitHub does this](.github/workflows/build.yml) and publishes them when a version tag such as `v0.1.0` is pushed.
 
 Check your changes:
 
