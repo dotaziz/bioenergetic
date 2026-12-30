@@ -110,8 +110,14 @@ jobs:
           curl -fsSL --retry 3 -o "$MESA" "https://github.com/pal1000/mesa-dist-win/releases/download/26.3.3/$MESA"
           echo "$MESA_SHA256 *$MESA" | sha256sum -c
           7z x -y -omesa "$MESA" > /dev/null
-          echo "VK_DRIVER_FILES=$(cygpath -w "$PWD/mesa/x64/lvp_icd.x86_64.json")" >> "$GITHUB_ENV"
-          ls mesa/x64/*icd*.json
+      # The registry, because Vulkan ignores VK_DRIVER_FILES for administrators, which these machines run as.
+      - name: Register the software graphics
+        shell: pwsh
+        run: |
+          $driver = (Resolve-Path mesa/x64/lvp_icd.x86_64.json).Path
+          New-Item -Path HKLM:\SOFTWARE\Khronos\Vulkan\Drivers -Force | Out-Null
+          New-ItemProperty -Path HKLM:\SOFTWARE\Khronos\Vulkan\Drivers -Name $driver -Value 0 -PropertyType DWord -Force
+          Get-Content $driver
       - name: Take a picture
         run: |
           mkdir -p check
