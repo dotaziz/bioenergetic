@@ -33,6 +33,7 @@ import io.github.erkko68.filament.InternalFilamentApi
 import io.github.erkko68.filament.LightManager
 import io.github.erkko68.filament.Material
 import io.github.erkko68.filament.MaterialInstance
+import io.github.erkko68.filament.RenderTarget
 import io.github.erkko68.filament.Renderer
 import io.github.erkko68.filament.ShadowType
 import io.github.erkko68.filament.SwapChain
@@ -189,9 +190,15 @@ class DesktopStage(files: ContentFiles) {
     }
 }
 
+/** The system's preferred graphics first (Vulkan or Metal), then OpenGL for computers without a Vulkan driver. */
+private fun startEngine(): Engine {
+    Filament.init()
+    return checkNotNull(Engine.create() ?: Engine.create(Engine.Backend.OPENGL)) { "No graphics engine for this computer" }
+}
+
 /** The scene itself: the desktop twin of Android's AvatarStage. Used from one thread only. */
 private class Studio(private val files: ContentFiles, private val deliver: (Image) -> Unit) {
-    private val engine = Filament.init().let { checkNotNull(Engine.create()) { "No graphics engine for this computer" } }
+    private val engine = startEngine()
     private val renderer = engine.createRenderer()
     private val scene = engine.createScene()
     private val view = engine.createView()
@@ -217,6 +224,8 @@ private class Studio(private val files: ContentFiles, private val deliver: (Imag
     private val quality = FrameBudget()
     private val inFlight = AtomicInteger(0)
     private var target: SwapChain? = null
+    /** OpenGL loses the see-through background of a [SwapChain], so there the guide is drawn into a texture. */
+    private var canvas: RenderTarget? = null
     private var size = 0 to 0
     private var drawing = 0 to 0
     private var resizeAt = 0L
@@ -302,6 +311,8 @@ private class Studio(private val files: ContentFiles, private val deliver: (Imag
         dropTarget()
         val (w, h) = wanted
         target = engine.createSwapChain(w, h, SwapChain.CONFIG_READABLE)
+        if (engine.backend == Engine.Backend.OPENGL) canvas = canvas(w, h)
+        view.renderTarget = canvas
         drawing = wanted
         view.viewport = Viewport(0, 0, w, h)
         camera.setLensProjection(LENS.toDouble(), w.toDouble() / h, 0.05, 30.0)
@@ -314,6 +325,20 @@ private class Studio(private val files: ContentFiles, private val deliver: (Imag
         engine.flushAndWait() // Finishes the pictures still being copied out.
         engine.destroy(old)
         target = null
+        canvas?.let {
+            view.renderTarget = null
+            val texture = it.getTexture(RenderTarget.AttachmentPoint.COLOR)
+            engine.destroy(it)
+            texture?.let(engine::destroy)
+        }
+        canvas = null
+    }
+
+    private fun canvas(width: Int, height: Int): RenderTarget {
+        val texture = Texture.Builder().width(width).height(height).levels(1)
+            .sampler(Texture.Sampler.SAMPLER_2D).format(Texture.InternalFormat.RGBA8)
+            .usage(Texture.Usage.COLOR_ATTACHMENT or Texture.Usage.SAMPLEABLE or Texture.Usage.BLIT_SRC).build(engine)
+        return RenderTarget.Builder().texture(RenderTarget.AttachmentPoint.COLOR, texture).build(engine)
     }
 
     fun show(next: AvatarLook, doing: Performance) {
@@ -616,11 +641,20 @@ private class Studio(private val files: ContentFiles, private val deliver: (Imag
     @OptIn(InternalFilamentApi::class) // The public call copies every picture through a Java array first.
     private fun copyOut() {
         val (width, height) = drawing
-        val data = Data.makeUninitialized(width * height * 4)
+        val info = ImageInfo(width, height, ColorType.RGBA_8888, ColorAlphaType.PREMUL)
         inFlight.incrementAndGet()
+        canvas?.let {
+            val pixels = ByteArray(width * height * 4)
+            renderer.readPixels(it, 0, 0, width, height, Texture.PixelBufferDescriptor(pixels, pixels.size, Texture.Format.RGBA, Texture.Type.UBYTE) {
+                deliver(Image.makeRaster(info, pixels, width * 4))
+                inFlight.decrementAndGet()
+            })
+            return
+        }
+        val data = Data.makeUninitialized(width * height * 4)
         renderer.readPixels(0, 0, width, height, data.writableData(), data.size, Texture.Format.RGBA, Texture.Type.UBYTE, width) {
             // Runs on one of the engine's own threads.
-            deliver(Image.makeRaster(ImageInfo(width, height, ColorType.RGBA_8888, ColorAlphaType.PREMUL), data, width * 4))
+            deliver(Image.makeRaster(info, data, width * 4))
             data.close()
             inFlight.decrementAndGet()
         }
