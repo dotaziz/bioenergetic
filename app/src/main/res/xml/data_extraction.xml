@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Health answers and notes stay out of cloud copies, but follow the person to a new phone. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="datastore/private.preferences_pb" />
+    </cloud-backup>
+</data-extraction-rules>

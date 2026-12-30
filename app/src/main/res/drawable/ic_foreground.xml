@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- docs/brand/logo-on-dark.svg, sized to stay inside every launcher's icon shape -->
+    <group android:scaleX="0.132" android:scaleY="0.132" android:translateX="20.21" android:translateY="19.42">
+        <path android:pathData="M256 318 C 250 276 214 270 176 246 C 122 212 108 156 140 122 C 152 110 166 104 180 104 M256 318 C 262 276 298 270 336 246 C 390 212 404 156 372 122 C 360 110 346 104 332 104 M256 312 L256 392" android:strokeColor="#F6F9F9" android:strokeWidth="34"
+            android:strokeLineCap="round" android:strokeLineJoin="round" />
+        <path android:pathData="M150 422 Q256 392 362 422" android:strokeColor="#F6F9F9" android:strokeWidth="20" android:strokeLineCap="round" />
+        <path android:pathData="M214 158 a42 42 0 1 1 84 0 a42 42 0 1 1 -84 0" android:fillColor="#F1CD7E" />
+    </group>
+</vector>
