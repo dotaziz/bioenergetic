@@ -1,0 +1,109 @@
+name: Build apps
+
+# A version tag builds everything and publishes it as a release. Other runs only keep the files for a while.
+on:
+  push:
+    tags: ["v*"]
+    branches: ["ci/**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: ${{ !startsWith(github.ref, 'refs/tags/') }}
+
+jobs:
+  android:
+    name: Android
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: 17, cache: gradle }
+      - name: Test
+        run: ./gradlew :core:jvmTest :app:testDebugUnitTest :app:lintDebug --console=plain
+      - name: Build
+        run: ./gradlew :app:assemblePhone --console=plain
+      - name: Collect
+        run: mkdir out && cp app/build/outputs/apk/phone/app-phone.apk out/Bioenergetic-android.apk
+      - uses: actions/upload-artifact@v7
+        with: { name: app-android, path: out, if-no-files-found: error }
+
+  desktop:
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: Linux, runner: ubuntu-latest, tasks: ":desktop:packageDeb :desktop:packageRpm", program: Bioenergetic/bin/Bioenergetic }
+          - { name: macOS, runner: macos-latest, tasks: ":desktop:packageDmg", program: Bioenergetic.app/Contents/MacOS/Bioenergetic }
+          - { name: Windows, runner: windows-latest, tasks: ":desktop:packageMsi", program: Bioenergetic/Bioenergetic.exe }
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: 17, cache: gradle }
+      # A screen, a software graphics driver and the RPM tools, which the Linux machine lacks.
+      - name: Prepare Linux
+        if: runner.os == 'Linux'
+        run: sudo apt-get update -q && sudo apt-get install -yq rpm xvfb libgl1 mesa-vulkan-drivers
+      - name: Test
+        run: ./gradlew :desktop:test --console=plain
+      - name: Build
+        run: ./gradlew :desktop:createDistributable ${{ matrix.tasks }} --console=plain
+      # Shows whether the app opens on this system. These machines have no real graphics card, so a failure is reported but does not stop the build.
+      - name: Open the app
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          show=; [ "$RUNNER_OS" = Linux ] && show="xvfb-run -a -s '-screen 0 1400x1000x24'"
+          eval "$show \"desktop/build/compose/binaries/main/app/${{ matrix.program }}\"" > app.log 2>&1 &
+          app=$!
+          sleep 30
+          if kill -0 $app 2>/dev/null; then echo "Still open after 30 seconds"; kill $app; else wait $app; code=$?; cat app.log; echo "::warning::The app closed by itself with code $code"; exit 1; fi
+      - name: Take a picture
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          mkdir -p check
+          show=; [ "$RUNNER_OS" = Linux ] && show="xvfb-run -a -s '-screen 0 1400x1000x24'"
+          eval "$show ./gradlew :desktop:shot -Pto=\"$PWD/check/today.png\" --console=plain" 2>&1 | tee check/log.txt
+      - uses: actions/upload-artifact@v7
+        with: { name: "check-${{ matrix.name }}", path: check, if-no-files-found: ignore }
+      - name: Collect
+        run: |
+          mkdir out
+          for kind in deb rpm dmg msi; do
+            for file in desktop/build/compose/binaries/main/$kind/*.$kind; do
+              [ -f "$file" ] && cp "$file" "out/Bioenergetic-$(echo "$RUNNER_OS" | tr '[:upper:]' '[:lower:]').$kind"
+            done
+          done
+          ls -l out
+      - uses: actions/upload-artifact@v7
+        with: { name: "app-${{ matrix.name }}", path: out, if-no-files-found: error }
+
+  release:
+    name: Release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [android, desktop]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with: { pattern: app-*, path: files, merge-multiple: true }
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          (cd files && sha256sum Bioenergetic-* > SHA256SUMS.txt && cat SHA256SUMS.txt)
+          gh release create "$TAG" files/* --repo "$GITHUB_REPOSITORY" --title "Bioenergetic $TAG" --notes "An early test version. The apps are not signed by a store, so your system will ask before opening them. This app is for self-care, not medical treatment. A health professional has not checked the safety rules yet."
