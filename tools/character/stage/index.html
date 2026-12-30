@@ -1,0 +1,60 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:linear-gradient(#dfe8ea,#e8e0c4 60%,#f6f9f9)}canvas{display:block}</style><canvas></canvas>
+<script src="/engine/filament.js"></script>
+<script>
+// The same engine, model and light as the app, so a change can be judged without a phone.
+const q = JSON.parse(decodeURIComponent(location.hash.slice(1)));
+let F = Filament;
+const canvas = document.querySelector("canvas");
+canvas.width = q.w; canvas.height = q.h;
+const glb = "/look/" + q.id + ".glb", ibl = "/avatar/studio_ibl.ktx";
+const assets = [glb, ...(q.old ? [] : [ibl])];
+F.init(assets, () => {
+  F = window.Filament ?? Filament; // The library replaces itself once it has loaded.
+  const engine = F.Engine.create(canvas, { alpha: true, antialias: false }), scene = engine.createScene();
+  const swap = engine.createSwapChain(), renderer = engine.createRenderer(), view = engine.createView();
+  const camera = engine.createCamera(F.EntityManager.get().create());
+  view.setScene(scene); view.setCamera(camera); view.setViewport([0, 0, q.w, q.h]);
+  view.setBlendMode(F.View$BlendMode.TRANSLUCENT);
+  renderer.setClearOptions({ clear: true, clearColor: [0, 0, 0, 0] });
+  view.setMultiSampleAntiAliasingOptions({ enabled: true, sampleCount: 4 });
+  if (q.old) view.setAmbientOcclusionOptions({ enabled: true });
+  camera.setExposure(16, 1 / 125, 100);
+  if (q.old) {
+    scene.setIndirectLight(F.IndirectLight.Builder().irradianceSh(1, [0.92, 0.97, 1]).intensity(24000).build(engine));
+  } else {
+    const light = engine.createIblFromKtx1(ibl); light.setIntensity(q.room ?? 20000); scene.setIndirectLight(light);
+    view.setColorGrading(F.ColorGrading.Builder().quality(F.ColorGrading$QualityLevel.HIGH).toneMapping(F["ColorGrading$ToneMapping"].FILMIC)
+      .exposure(q.exposure ?? -0.7).contrast(q.contrast ?? 1).saturation(q.saturation ?? 1).build(engine));
+    view.setShadowType(F.View$ShadowType.PCSS);
+    view.setSoftShadowOptions({ penumbraScale: 1, penumbraRatioScale: 1 });
+  }
+  const sun = (dir, colour, strength, shadow) => {
+    const e = F.EntityManager.get().create();
+    let b = F.LightManager.Builder(shadow && !q.old ? F.LightManager$Type.SUN : F.LightManager$Type.DIRECTIONAL).direction(dir).color(colour).intensity(strength).castShadows(shadow);
+    if (shadow && !q.old) b = b.sunAngularRadius(4);
+    b.build(engine, e); scene.addEntity(e);
+  };
+  if (q.old) { sun([-.5, -.75, -.8], [1, .95, .88], 56000, true); sun([.7, -.3, .6], [.8, .9, 1], 16000, false); }
+  else { sun([-.58, -.64, -.8], [1, 1, 1], q.key ?? 46000, q.shadow !== false); }
+  const loader = engine.createAssetLoader(), asset = loader.createAsset(glb);
+  asset.loadResources(() => {
+    const tm = engine.getTransformManager();
+    // Arms down, as the guide stands in the app.
+    const turnBone = (n, deg) => {
+      const e = asset.getFirstEntityByName(n), i = tm.getInstance(e), m = Array.from(tm.getTransform(i)), a = deg * Math.PI / 180, c = Math.cos(a), s = Math.sin(a);
+      tm.setTransform(i, [c, s, 0, 0, -s, c, 0, 0, 0, 0, 1, 0, m[12], m[13], m[14], 1]);
+    };
+    turnBone("upperarm01.L", q.arms ?? -34); turnBone("upperarm01.R", -(q.arms ?? -34));
+    asset.getInstance().getAnimator().updateBoneMatrices();
+    scene.addEntities(asset.getEntities());
+    const turn = q.turn * Math.PI / 180, [x, y, z] = q.target;
+    camera.setLensProjection(q.lens ?? 28, q.w / q.h, 0.05, 30);
+    camera.lookAt([x + Math.sin(turn) * q.distance, y + q.distance * 0.04, z + Math.cos(turn) * q.distance], [x, y, z], [0, 1, 0]);
+    let n = 0;
+    const frame = () => { renderer.render(swap, view); engine.execute?.(); if (++n < 12) requestAnimationFrame(frame); else document.title = "ready"; };
+    frame();
+  }, null, null);
+});
+addEventListener("error", e => document.title = "error " + e.message);
+addEventListener("unhandledrejection", e => document.title = "error " + e.reason);
+</script>
