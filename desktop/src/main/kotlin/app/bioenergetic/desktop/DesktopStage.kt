@@ -190,10 +190,13 @@ class DesktopStage(files: ContentFiles) {
     }
 }
 
-/** The system's preferred graphics first (Vulkan or Metal), then OpenGL for computers without a Vulkan driver. */
+/** The system's preferred graphics (Vulkan or Metal), or OpenGL on a Linux computer without a Vulkan driver. */
 private fun startEngine(): Engine {
     Filament.init()
-    return checkNotNull(Engine.create() ?: Engine.create(Engine.Backend.OPENGL)) { "No graphics engine for this computer" }
+    // Not on Windows: without a full OpenGL driver, Filament calls a missing function there and the whole app closes.
+    val linux = System.getProperty("os.name").startsWith("Linux")
+    val engine = Engine.create() ?: if (linux) Engine.create(Engine.Backend.OPENGL) else null
+    return checkNotNull(engine) { "No graphics engine for this computer" }
 }
 
 /** The scene itself: the desktop twin of Android's AvatarStage. Used from one thread only. */
