@@ -1,0 +1,604 @@
+{
+ "needs": [
+  {
+   "id": "shoulders",
+   "title": "Tight shoulders and neck",
+   "line": "Loosen where the day settles, and let your arms drop.",
+   "arc": [
+    {
+     "id": "e018",
+     "from": 15
+    },
+    {
+     "id": "e042",
+     "from": 15
+    },
+    {
+     "id": "e014",
+     "from": 15
+    },
+    {
+     "id": "e039",
+     "from": 30
+    },
+    {
+     "id": "e041",
+     "from": 15
+    },
+    {
+     "id": "e043",
+     "from": 30
+    },
+    {
+     "id": "e001",
+     "from": 15
+    },
+    {
+     "id": "e058",
+     "from": 30
+    },
+    {
+     "id": "e053",
+     "from": 30
+    },
+    {
+     "id": "e047",
+     "from": 15
+    },
+    {
+     "id": "e048",
+     "from": 30
+    },
+    {
+     "id": "e050",
+     "from": 30
+    },
+    {
+     "id": "e062",
+     "from": 15
+    },
+    {
+     "id": "e005a",
+     "from": 30
+    },
+    {
+     "id": "e005",
+     "from": 15
+    }
+   ]
+  },
+  {
+   "id": "sitting",
+   "title": "After sitting all day",
+   "line": "Wake your legs and hips, and open your front.",
+   "arc": [
+    {
+     "id": "e018",
+     "from": 15
+    },
+    {
+     "id": "e015",
+     "from": 15
+    },
+    {
+     "id": "e007",
+     "from": 15
+    },
+    {
+     "id": "e034",
+     "from": 30
+    },
+    {
+     "id": "e035",
+     "from": 30
+    },
+    {
+     "id": "e004",
+     "from": 15
+    },
+    {
+     "id": "e032",
+     "from": 30
+    },
+    {
+     "id": "e027",
+     "from": 15
+    },
+    {
+     "id": "e042",
+     "from": 15
+    },
+    {
+     "id": "e041",
+     "from": 30
+    },
+    {
+     "id": "e048",
+     "from": 30
+    },
+    {
+     "id": "e050",
+     "from": 30
+    },
+    {
+     "id": "e064",
+     "from": 15
+    },
+    {
+     "id": "e005b",
+     "from": 30
+    },
+    {
+     "id": "e005",
+     "from": 15
+    }
+   ]
+  },
+  {
+   "id": "sleep",
+   "title": "Settle before sleep",
+   "line": "Slow, quiet movements that end lying down.",
+   "arc": [
+    {
+     "id": "e013",
+     "from": 30
+    },
+    {
+     "id": "e003",
+     "from": 15
+    },
+    {
+     "id": "e001",
+     "from": 15
+    },
+    {
+     "id": "e047",
+     "from": 15
+    },
+    {
+     "id": "e048",
+     "from": 30
+    },
+    {
+     "id": "e061",
+     "from": 30
+    },
+    {
+     "id": "e062",
+     "from": 15
+    },
+    {
+     "id": "e021",
+     "from": 30
+    },
+    {
+     "id": "e065",
+     "from": 30
+    },
+    {
+     "id": "e064",
+     "from": 30
+    },
+    {
+     "id": "e063",
+     "from": 15
+    },
+    {
+     "id": "e005a",
+     "from": 30
+    },
+    {
+     "id": "e005b",
+     "from": 15
+    },
+    {
+     "id": "e005",
+     "from": 15
+    }
+   ]
+  },
+  {
+   "id": "anger",
+   "title": "Let anger out",
+   "line": "Give it your fists, legs and voice, then let it settle.",
+   "arc": [
+    {
+     "id": "e018",
+     "from": 15
+    },
+    {
+     "id": "e015",
+     "from": 15
+    },
+    {
+     "id": "e013",
+     "from": 30
+    },
+    {
+     "id": "e043",
+     "from": 15
+    },
+    {
+     "id": "e044",
+     "from": 30
+    },
+    {
+     "id": "e045",
+     "from": 15
+    },
+    {
+     "id": "e046",
+     "from": 30
+    },
+    {
+     "id": "e082",
+     "from": 15
+    },
+    {
+     "id": "e081",
+     "from": 30
+    },
+    {
+     "id": "e079",
+     "from": 30
+    },
+    {
+     "id": "e074",
+     "from": 30
+    },
+    {
+     "id": "e062",
+     "from": 30
+    },
+    {
+     "id": "e001",
+     "from": 15
+    },
+    {
+     "id": "e005b",
+     "from": 30
+    },
+    {
+     "id": "e005",
+     "from": 15
+    }
+   ]
+  },
+  {
+   "id": "ground",
+   "title": "Find your feet",
+   "line": "For a busy head. Bring your weight down into your legs.",
+   "arc": [
+    {
+     "id": "e018",
+     "from": 15
+    },
+    {
+     "id": "e013",
+     "from": 15
+    },
+    {
+     "id": "e002",
+     "from": 15
+    },
+    {
+     "id": "e020",
+     "from": 30
+    },
+    {
+     "id": "e027",
+     "from": 30
+    },
+    {
+     "id": "e004",
+     "from": 15
+    },
+    {
+     "id": "e019",
+     "from": 30
+    },
+    {
+     "id": "e051",
+     "from": 15
+    },
+    {
+     "id": "e022",
+     "from": 30
+    },
+    {
+     "id": "e091",
+     "from": 30
+    },
+    {
+     "id": "e064",
+     "from": 15
+    },
+    {
+     "id": "e005b",
+     "from": 30
+    },
+    {
+     "id": "e005",
+     "from": 15
+    }
+   ]
+  },
+  {
+   "id": "wake",
+   "title": "Wake up gently",
+   "line": "Easy bouncing and swinging when you feel heavy.",
+   "arc": [
+    {
+     "id": "e018",
+     "from": 15
+    },
+    {
+     "id": "e015",
+     "from": 15
+    },
+    {
+     "id": "e016",
+     "from": 30
+    },
+    {
+     "id": "e014",
+     "from": 15
+    },
+    {
+     "id": "e007",
+     "from": 30
+    },
+    {
+     "id": "e040",
+     "from": 30
+    },
+    {
+     "id": "e041",
+     "from": 15
+    },
+    {
+     "id": "e004",
+     "from": 15
+    },
+    {
+     "id": "e027",
+     "from": 15
+    },
+    {
+     "id": "e028",
+     "from": 30
+    },
+    {
+     "id": "e046",
+     "from": 30
+    },
+    {
+     "id": "e062",
+     "from": 15
+    },
+    {
+     "id": "e054",
+     "from": 30
+    },
+    {
+     "id": "e005b",
+     "from": 30
+    },
+    {
+     "id": "e005",
+     "from": 15
+    }
+   ]
+  },
+  {
+   "id": "open",
+   "title": "Open your breath",
+   "line": "Soft stretches that make room in your chest and belly.",
+   "arc": [
+    {
+     "id": "e013",
+     "from": 30
+    },
+    {
+     "id": "e003",
+     "from": 15
+    },
+    {
+     "id": "e014",
+     "from": 15
+    },
+    {
+     "id": "e004",
+     "from": 15
+    },
+    {
+     "id": "e021",
+     "from": 30
+    },
+    {
+     "id": "e053",
+     "from": 30
+    },
+    {
+     "id": "e054",
+     "from": 30
+    },
+    {
+     "id": "e058",
+     "from": 30
+    },
+    {
+     "id": "e071",
+     "from": 15
+    },
+    {
+     "id": "e072",
+     "from": 30
+    },
+    {
+     "id": "e005a",
+     "from": 15
+    },
+    {
+     "id": "e005b",
+     "from": 30
+    },
+    {
+     "id": "e005",
+     "from": 15
+    }
+   ]
+  }
+ ],
+ "path": [
+  {
+   "title": "Feel your feet",
+   "line": "Notice the floor, and how you stand on it.",
+   "ids": [
+    "e018",
+    "e013",
+    "e005"
+   ]
+  },
+  {
+   "title": "Soft knees",
+   "line": "Your knees are springs. Let them give a little.",
+   "ids": [
+    "e018",
+    "e002",
+    "e001",
+    "e005"
+   ]
+  },
+  {
+   "title": "Let your legs tremble",
+   "line": "Trembling is your muscles letting go.",
+   "ids": [
+    "e018",
+    "e002",
+    "e001",
+    "e064",
+    "e005"
+   ]
+  },
+  {
+   "title": "Take your time",
+   "line": "Slow down with what you know so far.",
+   "ids": [
+    "e015",
+    "e013",
+    "e001",
+    "e051",
+    "e005"
+   ]
+  },
+  {
+   "title": "Let your belly out",
+   "line": "Breath needs room. Stop holding your belly in.",
+   "ids": [
+    "e018",
+    "e003",
+    "e063",
+    "e005"
+   ]
+  },
+  {
+   "title": "Rock with the breath",
+   "line": "Let your hips and your breath move together.",
+   "ids": [
+    "e003",
+    "e021",
+    "e005a",
+    "e005"
+   ]
+  },
+  {
+   "title": "A long breath out",
+   "line": "Let sound carry the breath all the way out.",
+   "ids": [
+    "e015",
+    "e001",
+    "e005b",
+    "e005"
+   ]
+  },
+  {
+   "title": "Loosen your hips",
+   "line": "Free hips let breath and feeling pass through.",
+   "ids": [
+    "e018",
+    "e007",
+    "e034",
+    "e001",
+    "e005"
+   ]
+  },
+  {
+   "title": "Drop your shoulders",
+   "line": "Put down what they have been carrying.",
+   "ids": [
+    "e015",
+    "e042",
+    "e014",
+    "e001",
+    "e005"
+   ]
+  },
+  {
+   "title": "Your first bow",
+   "line": "The best known stretch. Keep it small today.",
+   "ids": [
+    "e018",
+    "e002",
+    "e004",
+    "e005"
+   ]
+  },
+  {
+   "title": "The bow and the trembling",
+   "line": "Stretch, bend forward, then let your legs shake.",
+   "ids": [
+    "e015",
+    "e004",
+    "e064",
+    "e005"
+   ]
+  },
+  {
+   "title": "Your face and your voice",
+   "line": "Let your face move and your voice be heard.",
+   "ids": [
+    "e018",
+    "e062",
+    "e043",
+    "e001",
+    "e005b",
+    "e005"
+   ]
+  },
+  {
+   "title": "One leg at a time",
+   "line": "Give each leg your whole weight.",
+   "ids": [
+    "e018",
+    "e013",
+    "e019",
+    "e005"
+   ]
+  },
+  {
+   "title": "The whole circle",
+   "line": "Ground, breathe, stretch and rest, all together.",
+   "ids": [
+    "e018",
+    "e015",
+    "e007",
+    "e004",
+    "e042",
+    "e062",
+    "e064",
+    "e005"
+   ]
+  }
+ ]
+}

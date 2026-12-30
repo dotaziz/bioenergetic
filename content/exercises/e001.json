@@ -1,0 +1,611 @@
+{
+ "id": "e001",
+ "number": "1",
+ "title": "Forward bend",
+ "page": 21,
+ "section": "First steps",
+ "position": "standing",
+ "seconds": 60,
+ "purpose": "Brings feeling into your legs and feet. It also undoes any backward arch.",
+ "steps": [
+  "Stand with your feet about 25 cm apart and your toes turned slightly in.",
+  "Bend your knees a little and fold forward until your fingertips reach the floor.",
+  "Keep your weight on the balls of your feet. Your fingers only touch, they do not hold you up.",
+  "Let your head hang and breathe through an open mouth.",
+  "Slowly straighten your legs until they start to tremble, but do not lock your knees.",
+  "Roll up slowly when you are ready."
+ ],
+ "notice": [
+  "Is a fine trembling starting in your legs?",
+  "Is your neck really letting go?",
+  "Are you still breathing?"
+ ],
+ "cautions": [
+  "Bend your knees more if your back or the backs of your legs hurt.",
+  "Come up slowly. Skip this if bending forward makes you dizzy."
+ ],
+ "cues": [
+  {
+   "at": 0,
+   "say": "Feet a little apart, toes slightly in."
+  },
+  {
+   "at": 4,
+   "say": "Fold forward and let your fingertips meet the floor."
+  },
+  {
+   "at": 11,
+   "say": "Let your head hang. Breathe through your mouth."
+  },
+  {
+   "at": 19,
+   "say": "Slowly begin to straighten your legs, without locking your knees."
+  },
+  {
+   "at": 28,
+   "say": "If your legs tremble, let them. If they do not, that is fine too."
+  },
+  {
+   "at": 39,
+   "say": "Feel your weight on the balls of your feet."
+  },
+  {
+   "at": 50,
+   "say": "Bend your knees and slowly roll up."
+  }
+ ],
+ "clip": {
+  "end": 60,
+  "loopFrom": 0,
+  "camera": {
+   "target": [
+    0,
+    0.79,
+    0.105
+   ],
+   "turn": 50,
+   "lift": 6,
+   "distance": 2.72
+  },
+  "actors": [
+   {
+    "frames": [
+     {
+      "t": 0,
+      "base": "stand",
+      "set": {
+       "legL": {
+        "ball": [
+         0.125,
+         0,
+         0.12
+        ],
+        "out": -8
+       },
+       "legR": {
+        "ball": [
+         -0.125,
+         0,
+         0.12
+        ],
+        "out": -8
+       }
+      }
+     },
+     {
+      "t": 3,
+      "set": {}
+     },
+     {
+      "t": 9,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.775,
+         -0.17
+        ],
+        "rot": [
+         72,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        34,
+        0,
+        0
+       ],
+       "chest": [
+        24,
+        0,
+        0
+       ],
+       "neck": [
+        18,
+        0,
+        0
+       ],
+       "head": [
+        12,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.13,
+         0,
+         0.32
+        ],
+        "at": "tips",
+        "point": [
+         0,
+         -1,
+         0.12
+        ],
+        "palm": [
+         0,
+         -0.1,
+         -1
+        ],
+        "elbowTo": [
+         0.7,
+         0,
+         -0.6
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.13,
+         0,
+         0.32
+        ],
+        "at": "tips",
+        "point": [
+         0,
+         -1,
+         0.12
+        ],
+        "palm": [
+         0,
+         -0.1,
+         -1
+        ],
+        "elbowTo": [
+         -0.7,
+         0,
+         -0.6
+        ]
+       },
+       "legL": {
+        "ball": [
+         0.125,
+         0,
+         0.12
+        ],
+        "out": -8
+       },
+       "legR": {
+        "ball": [
+         -0.125,
+         0,
+         0.12
+        ],
+        "out": -8
+       },
+       "fingersL": [
+        0.045,
+        0.16
+       ],
+       "fingersR": [
+        0.045,
+        0.16
+       ]
+      }
+     },
+     {
+      "t": 19,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.775,
+         -0.17
+        ],
+        "rot": [
+         72,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        34,
+        0,
+        0
+       ],
+       "chest": [
+        24,
+        0,
+        0
+       ],
+       "neck": [
+        18,
+        0,
+        0
+       ],
+       "head": [
+        12,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.13,
+         0,
+         0.32
+        ],
+        "at": "tips",
+        "point": [
+         0,
+         -1,
+         0.12
+        ],
+        "palm": [
+         0,
+         -0.1,
+         -1
+        ],
+        "elbowTo": [
+         0.7,
+         0,
+         -0.6
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.13,
+         0,
+         0.32
+        ],
+        "at": "tips",
+        "point": [
+         0,
+         -1,
+         0.12
+        ],
+        "palm": [
+         0,
+         -0.1,
+         -1
+        ],
+        "elbowTo": [
+         -0.7,
+         0,
+         -0.6
+        ]
+       },
+       "legL": {
+        "ball": [
+         0.125,
+         0,
+         0.12
+        ],
+        "out": -8
+       },
+       "legR": {
+        "ball": [
+         -0.125,
+         0,
+         0.12
+        ],
+        "out": -8
+       }
+      }
+     },
+     {
+      "t": 27,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.83,
+         -0.185
+        ],
+        "rot": [
+         72,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        34,
+        0,
+        0
+       ],
+       "chest": [
+        24,
+        0,
+        0
+       ],
+       "neck": [
+        18,
+        0,
+        0
+       ],
+       "head": [
+        12,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.13,
+         0,
+         0.32
+        ],
+        "at": "tips",
+        "point": [
+         0,
+         -1,
+         0.12
+        ],
+        "palm": [
+         0,
+         -0.1,
+         -1
+        ],
+        "elbowTo": [
+         0.7,
+         0,
+         -0.6
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.13,
+         0,
+         0.32
+        ],
+        "at": "tips",
+        "point": [
+         0,
+         -1,
+         0.12
+        ],
+        "palm": [
+         0,
+         -0.1,
+         -1
+        ],
+        "elbowTo": [
+         -0.7,
+         0,
+         -0.6
+        ]
+       },
+       "legL": {
+        "ball": [
+         0.125,
+         0,
+         0.12
+        ],
+        "out": -8
+       },
+       "legR": {
+        "ball": [
+         -0.125,
+         0,
+         0.12
+        ],
+        "out": -8
+       },
+       "tremor": 0.5
+      }
+     },
+     {
+      "t": 34,
+      "set": {
+       "tremor": 1
+      }
+     },
+     {
+      "t": 48,
+      "set": {
+       "tremor": 1
+      }
+     },
+     {
+      "t": 51,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.775,
+         -0.17
+        ],
+        "rot": [
+         72,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        34,
+        0,
+        0
+       ],
+       "chest": [
+        24,
+        0,
+        0
+       ],
+       "neck": [
+        18,
+        0,
+        0
+       ],
+       "head": [
+        12,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.13,
+         0,
+         0.32
+        ],
+        "at": "tips",
+        "point": [
+         0,
+         -1,
+         0.12
+        ],
+        "palm": [
+         0,
+         -0.1,
+         -1
+        ],
+        "elbowTo": [
+         0.7,
+         0,
+         -0.6
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.13,
+         0,
+         0.32
+        ],
+        "at": "tips",
+        "point": [
+         0,
+         -1,
+         0.12
+        ],
+        "palm": [
+         0,
+         -0.1,
+         -1
+        ],
+        "elbowTo": [
+         -0.7,
+         0,
+         -0.6
+        ]
+       },
+       "legL": {
+        "ball": [
+         0.125,
+         0,
+         0.12
+        ],
+        "out": -8
+       },
+       "legR": {
+        "ball": [
+         -0.125,
+         0,
+         0.12
+        ],
+        "out": -8
+       },
+       "tremor": 0
+      }
+     },
+     {
+      "t": 55,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8,
+         -0.11
+        ],
+        "rot": [
+         28,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        30,
+        0,
+        0
+       ],
+       "chest": [
+        24,
+        0,
+        0
+       ],
+       "neck": [
+        20,
+        0,
+        0
+       ],
+       "head": [
+        10,
+        0,
+        0
+       ],
+       "armL": {
+        "swing": [
+         62,
+         4,
+         0
+        ],
+        "elbow": 6
+       },
+       "armR": {
+        "swing": [
+         62,
+         4,
+         0
+        ],
+        "elbow": 6
+       },
+       "fingersL": [
+        0.25,
+        0
+       ],
+       "fingersR": [
+        0.25,
+        0
+       ]
+      }
+     },
+     {
+      "t": 59,
+      "base": "stand",
+      "set": {
+       "legL": {
+        "ball": [
+         0.125,
+         0,
+         0.12
+        ],
+        "out": -8
+       },
+       "legR": {
+        "ball": [
+         -0.125,
+         0,
+         0.12
+        ],
+        "out": -8
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "why": "Bending over a soft knee stretches the backs of your legs. Held gently, that stretch can set off a fine trembling, which Lowen saw as tightness turning back into movement. It also reverses any backward arch.",
+ "feels": [
+  "A pull behind your knees and thighs",
+  "Trembling, from a faint hum to a real shake, or none at all",
+  "Your head getting heavier, your breath getting lower"
+ ],
+ "still": 27
+}

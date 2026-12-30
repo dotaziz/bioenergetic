@@ -1,0 +1,1777 @@
+{
+ "id": "e069",
+ "number": "69",
+ "title": "Inner thigh stretch",
+ "page": 105,
+ "section": "Lying down",
+ "position": "lying on your back",
+ "seconds": 83,
+ "purpose": "Stretches the insides of your thighs while your back and hips are supported.",
+ "why": "The muscles along the inside of the thighs help hold the legs together, and many people keep them tight all day. Lying back lets the weight of your legs do the stretching. Lowen saw easy, open legs as part of letting breath and feeling move through the lower body.",
+ "feels": [
+  "A stretch along the inside of each thigh",
+  "A pull behind your knees and calves",
+  "Fine trembling in your legs, or none at all"
+ ],
+ "steps": [
+  "Lie on a mat with a rolled blanket under your hips. Hold the ends of the roll with your hands.",
+  "Bring your knees in one at a time, then stretch both legs up.",
+  "Slowly open your legs out to the sides, as far as is comfortable.",
+  "Push your heels up towards the ceiling for a breath, then ease off. Repeat a few times.",
+  "Bring your legs together, bend your knees and lower your feet one at a time."
+ ],
+ "notice": [
+  "Is one side tighter than the other?",
+  "Are you holding your breath as your legs open?",
+  "Can your lower back stay heavy on the roll?"
+ ],
+ "cautions": [
+  "Keep the stretch mild. Do not bounce, and never let anyone press your legs wider.",
+  "Stop if you feel pain in your groin, hips or lower back. Bend your knees to make it easier.",
+  "Ask your doctor first if you have had a hip replacement or a recent groin or back injury, or are pregnant.",
+  "Ask your doctor first if you have glaucoma or uncontrolled high blood pressure."
+ ],
+ "equipment": [
+  "Mat",
+  "Rolled blanket"
+ ],
+ "still": 46,
+ "cues": [
+  {
+   "at": 0,
+   "say": "Lie with the rolled blanket under your hips, and hold its ends."
+  },
+  {
+   "at": 7.9,
+   "say": "Bring one knee in, then the other."
+  },
+  {
+   "at": 14,
+   "say": "Stretch both legs up."
+  },
+  {
+   "at": 19.5,
+   "say": "Slowly let your legs open out to the sides."
+  },
+  {
+   "at": 28,
+   "say": "Now push your heels up and away. Then ease off."
+  },
+  {
+   "at": 38.5,
+   "say": "Breathe into your belly."
+  },
+  {
+   "at": 48.5,
+   "say": "Go only as wide as feels right. If your legs shake, that is fine."
+  },
+  {
+   "at": 63.0,
+   "say": "Slowly bring your legs back together."
+  },
+  {
+   "at": 71.6,
+   "say": "Bend your knees, and set your feet down one by one."
+  }
+ ],
+ "clip": {
+  "loopFrom": 0,
+  "camera": {
+   "target": [
+    0,
+    0.42,
+    -0.08
+   ],
+   "turn": 130,
+   "lift": 22,
+   "distance": 2.75
+  },
+  "props": [
+   {
+    "kind": "mat",
+    "pos": [
+     0,
+     0,
+     -0.12
+    ]
+   },
+   {
+    "kind": "roll",
+    "pos": [
+     0,
+     0.012,
+     0
+    ],
+    "size": [
+     0.85,
+     0.62,
+     0.9
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "frames": [
+     {
+      "t": 0,
+      "base": "lie",
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.135,
+         0.015
+        ],
+        "rot": [
+         -110.22,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        8,
+        0,
+        0
+       ],
+       "chest": [
+        2,
+        0,
+        0
+       ],
+       "neck": [
+        6.12,
+        0,
+        0
+       ],
+       "head": [
+        6.12,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.27,
+         0.125,
+         0.0
+        ],
+        "at": "palm",
+        "point": [
+         -0.75,
+         -0.25,
+         0.6
+        ],
+        "palm": [
+         -0.15,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         0.1,
+         -0.6
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.27,
+         0.125,
+         0.0
+        ],
+        "at": "palm",
+        "point": [
+         0.75,
+         -0.25,
+         0.6
+        ],
+        "palm": [
+         0.15,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         0.1,
+         -0.6
+        ]
+       },
+       "fingersL": [
+        0.45,
+        0.05
+       ],
+       "fingersR": [
+        0.45,
+        0.05
+       ],
+       "legL": {
+        "ball": [
+         0.15,
+         0.015,
+         0.49
+        ],
+        "out": 4,
+        "kneeTo": [
+         0,
+         1,
+         0.3
+        ],
+        "heel": 0
+       },
+       "legR": {
+        "ball": [
+         -0.15,
+         0.015,
+         0.49
+        ],
+        "out": 4,
+        "kneeTo": [
+         0,
+         1,
+         0.3
+        ],
+        "heel": 0
+       },
+       "jaw": [
+        0,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 8.2,
+      "set": {}
+     },
+     {
+      "t": 10.8,
+      "set": {
+       "legR": {
+        "ball": [
+         -0.123,
+         0.583,
+         0.377
+        ],
+        "heel": -75,
+        "out": 2,
+        "kneeTo": [
+         0,
+         0.7,
+         -0.6
+        ]
+       }
+      }
+     },
+     {
+      "t": 11.4,
+      "set": {}
+     },
+     {
+      "t": 14,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.137,
+         0.02
+        ],
+        "rot": [
+         -115.81,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        14,
+        0,
+        0
+       ],
+       "chest": [
+        4,
+        0,
+        0
+       ],
+       "neck": [
+        3.42,
+        0,
+        0
+       ],
+       "head": [
+        3.42,
+        0,
+        0
+       ],
+       "legL": {
+        "ball": [
+         0.123,
+         0.583,
+         0.377
+        ],
+        "heel": -75,
+        "out": 2,
+        "kneeTo": [
+         0,
+         0.7,
+         -0.6
+        ]
+       }
+      }
+     },
+     {
+      "t": 14.6,
+      "set": {}
+     },
+     {
+      "t": 17.6,
+      "set": {
+       "legL": {
+        "ball": [
+         0.148,
+         1.049,
+         -0.025
+        ],
+        "heel": -160,
+        "out": 3,
+        "kneeTo": [
+         0,
+         0.3,
+         -1
+        ]
+       },
+       "legR": {
+        "ball": [
+         -0.148,
+         1.049,
+         -0.025
+        ],
+        "heel": -160,
+        "out": 3,
+        "kneeTo": [
+         0,
+         0.3,
+         -1
+        ]
+       }
+      }
+     },
+     {
+      "t": 18.4,
+      "set": {}
+     },
+     {
+      "t": 19.4,
+      "set": {
+       "legL": {
+        "swing": [
+         64.04,
+         14.78,
+         33.17
+        ],
+        "knee": 14,
+        "ankle": 8
+       },
+       "legR": {
+        "swing": [
+         64.04,
+         14.78,
+         33.17
+        ],
+        "knee": 14,
+        "ankle": 9
+       }
+      },
+      "ease": "soft"
+     },
+     {
+      "t": 20.89,
+      "set": {
+       "legL": {
+        "swing": [
+         63.72,
+         17.14,
+         35.24
+        ],
+        "knee": 13.9,
+        "ankle": 8.1
+       },
+       "legR": {
+        "swing": [
+         63.72,
+         17.14,
+         35.24
+        ],
+        "knee": 13.9,
+        "ankle": 9.1
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 21.78,
+      "set": {
+       "legL": {
+        "swing": [
+         62.68,
+         23.19,
+         40.46
+        ],
+        "knee": 13.7,
+        "ankle": 8.5
+       },
+       "legR": {
+        "swing": [
+         62.68,
+         23.19,
+         40.46
+        ],
+        "knee": 13.7,
+        "ankle": 9.5
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 22.67,
+      "set": {
+       "legL": {
+        "swing": [
+         60.8,
+         31.15,
+         47.16
+        ],
+        "knee": 13.5,
+        "ankle": 9.0
+       },
+       "legR": {
+        "swing": [
+         60.8,
+         31.15,
+         47.16
+        ],
+        "knee": 13.5,
+        "ankle": 10.0
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 23.56,
+      "set": {
+       "legL": {
+        "swing": [
+         58.09,
+         39.37,
+         53.76
+        ],
+        "knee": 13.2,
+        "ankle": 9.7
+       },
+       "legR": {
+        "swing": [
+         58.09,
+         39.37,
+         53.76
+        ],
+        "knee": 13.2,
+        "ankle": 10.7
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 24.44,
+      "set": {
+       "legL": {
+        "swing": [
+         54.81,
+         46.74,
+         59.25
+        ],
+        "knee": 12.8,
+        "ankle": 10.3
+       },
+       "legR": {
+        "swing": [
+         54.81,
+         46.74,
+         59.25
+        ],
+        "knee": 12.8,
+        "ankle": 11.3
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 25.33,
+      "set": {
+       "legL": {
+        "swing": [
+         51.4,
+         52.72,
+         63.28
+        ],
+        "knee": 12.5,
+        "ankle": 11.0
+       },
+       "legR": {
+        "swing": [
+         51.4,
+         52.72,
+         63.28
+        ],
+        "knee": 12.5,
+        "ankle": 12.0
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 26.22,
+      "set": {
+       "legL": {
+        "swing": [
+         48.35,
+         57.13,
+         65.93
+        ],
+        "knee": 12.3,
+        "ankle": 11.5
+       },
+       "legR": {
+        "swing": [
+         48.35,
+         57.13,
+         65.93
+        ],
+        "knee": 12.3,
+        "ankle": 12.5
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 27.11,
+      "set": {
+       "legL": {
+        "swing": [
+         46.18,
+         59.89,
+         67.4
+        ],
+        "knee": 12.1,
+        "ankle": 11.9
+       },
+       "legR": {
+        "swing": [
+         46.18,
+         59.89,
+         67.4
+        ],
+        "knee": 12.1,
+        "ankle": 12.9
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 28.0,
+      "set": {
+       "legL": {
+        "swing": [
+         45.36,
+         60.87,
+         67.89
+        ],
+        "knee": 12.0,
+        "ankle": 12.0
+       },
+       "legR": {
+        "swing": [
+         45.36,
+         60.87,
+         67.89
+        ],
+        "knee": 12.0,
+        "ankle": 13.0
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 29.5,
+      "set": {}
+     },
+     {
+      "t": 30.17,
+      "set": {
+       "legL": {
+        "swing": [
+         44.45,
+         60.43,
+         67.42
+        ],
+        "knee": 10.2,
+        "ankle": 5.8
+       },
+       "legR": {
+        "swing": [
+         44.45,
+         60.43,
+         67.42
+        ],
+        "knee": 10.2,
+        "ankle": 6.8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 30.83,
+      "set": {
+       "legL": {
+        "swing": [
+         42.75,
+         59.64,
+         66.62
+        ],
+        "knee": 6.8,
+        "ankle": -5.8
+       },
+       "legR": {
+        "swing": [
+         42.75,
+         59.64,
+         66.62
+        ],
+        "knee": 6.8,
+        "ankle": -4.8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 31.5,
+      "set": {
+       "legL": {
+        "swing": [
+         41.83,
+         59.23,
+         66.22
+        ],
+        "knee": 5.0,
+        "ankle": -12.0
+       },
+       "legR": {
+        "swing": [
+         41.83,
+         59.23,
+         66.22
+        ],
+        "knee": 5.0,
+        "ankle": -11.0
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 33.7,
+      "set": {
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 34.23,
+      "set": {
+       "legL": {
+        "swing": [
+         42.38,
+         60.12,
+         66.85
+        ],
+        "knee": 6.8,
+        "ankle": -5.8
+       },
+       "legR": {
+        "swing": [
+         42.38,
+         60.12,
+         66.85
+        ],
+        "knee": 6.8,
+        "ankle": -4.8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 34.77,
+      "set": {
+       "legL": {
+        "swing": [
+         43.37,
+         61.8,
+         68.09
+        ],
+        "knee": 10.2,
+        "ankle": 5.8
+       },
+       "legR": {
+        "swing": [
+         43.37,
+         61.8,
+         68.09
+        ],
+        "knee": 10.2,
+        "ankle": 6.8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 35.3,
+      "set": {
+       "legL": {
+        "swing": [
+         43.9,
+         62.73,
+         68.78
+        ],
+        "knee": 12.0,
+        "ankle": 12.0
+       },
+       "legR": {
+        "swing": [
+         43.9,
+         62.73,
+         68.78
+        ],
+        "knee": 12.0,
+        "ankle": 13.0
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 36.2,
+      "set": {
+       "jaw": [
+        2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 36.87,
+      "set": {
+       "legL": {
+        "swing": [
+         42.8,
+         62.5,
+         68.41
+        ],
+        "knee": 10.2,
+        "ankle": 5.0
+       },
+       "legR": {
+        "swing": [
+         42.8,
+         62.5,
+         68.41
+        ],
+        "knee": 10.2,
+        "ankle": 6.0
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 37.53,
+      "set": {
+       "legL": {
+        "swing": [
+         40.76,
+         62.11,
+         67.78
+        ],
+        "knee": 6.8,
+        "ankle": -8.0
+       },
+       "legR": {
+        "swing": [
+         40.76,
+         62.11,
+         67.78
+        ],
+        "knee": 6.8,
+        "ankle": -7.0
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 38.2,
+      "set": {
+       "legL": {
+        "swing": [
+         39.65,
+         61.92,
+         67.46
+        ],
+        "knee": 5.0,
+        "ankle": -15.0
+       },
+       "legR": {
+        "swing": [
+         39.65,
+         61.92,
+         67.46
+        ],
+        "knee": 5.0,
+        "ankle": -14.0
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 40.4,
+      "set": {
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 40.93,
+      "set": {
+       "legL": {
+        "swing": [
+         40.18,
+         62.79,
+         68.07
+        ],
+        "knee": 6.8,
+        "ankle": -8.0
+       },
+       "legR": {
+        "swing": [
+         40.18,
+         62.79,
+         68.07
+        ],
+        "knee": 6.8,
+        "ankle": -7.0
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 41.47,
+      "set": {
+       "legL": {
+        "swing": [
+         41.15,
+         64.45,
+         69.24
+        ],
+        "knee": 10.2,
+        "ankle": 5.0
+       },
+       "legR": {
+        "swing": [
+         41.15,
+         64.45,
+         69.24
+        ],
+        "knee": 10.2,
+        "ankle": 6.0
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 42.0,
+      "set": {
+       "legL": {
+        "swing": [
+         41.67,
+         65.36,
+         69.91
+        ],
+        "knee": 12.0,
+        "ankle": 12.0
+       },
+       "legR": {
+        "swing": [
+         41.67,
+         65.36,
+         69.91
+        ],
+        "knee": 12.0,
+        "ankle": 13.0
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 42.9,
+      "set": {
+       "jaw": [
+        2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 43.57,
+      "set": {
+       "legL": {
+        "swing": [
+         40.96,
+         64.67,
+         69.33
+        ],
+        "knee": 10.2,
+        "ankle": 5.3
+       },
+       "legR": {
+        "swing": [
+         40.96,
+         64.67,
+         69.33
+        ],
+        "knee": 10.2,
+        "ankle": 6.3
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 44.23,
+      "set": {
+       "legL": {
+        "swing": [
+         39.63,
+         63.42,
+         68.33
+        ],
+        "knee": 6.8,
+        "ankle": -7.3
+       },
+       "legR": {
+        "swing": [
+         39.63,
+         63.42,
+         68.33
+        ],
+        "knee": 6.8,
+        "ankle": -6.3
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 44.9,
+      "set": {
+       "legL": {
+        "swing": [
+         38.91,
+         62.78,
+         67.82
+        ],
+        "knee": 5.0,
+        "ankle": -14.0
+       },
+       "legR": {
+        "swing": [
+         38.91,
+         62.78,
+         67.82
+        ],
+        "knee": 5.0,
+        "ankle": -13.0
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 47.1,
+      "set": {
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 47.63,
+      "set": {
+       "legL": {
+        "swing": [
+         39.44,
+         63.64,
+         68.42
+        ],
+        "knee": 6.8,
+        "ankle": -7.3
+       },
+       "legR": {
+        "swing": [
+         39.44,
+         63.64,
+         68.42
+        ],
+        "knee": 6.8,
+        "ankle": -6.3
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 48.17,
+      "set": {
+       "legL": {
+        "swing": [
+         40.4,
+         65.29,
+         69.58
+        ],
+        "knee": 10.2,
+        "ankle": 5.3
+       },
+       "legR": {
+        "swing": [
+         40.4,
+         65.29,
+         69.58
+        ],
+        "knee": 10.2,
+        "ankle": 6.3
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 48.7,
+      "set": {
+       "legL": {
+        "swing": [
+         40.91,
+         66.2,
+         70.23
+        ],
+        "knee": 12.0,
+        "ankle": 12.0
+       },
+       "legR": {
+        "swing": [
+         40.91,
+         66.2,
+         70.23
+        ],
+        "knee": 12.0,
+        "ankle": 13.0
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 49.6,
+      "set": {
+       "jaw": [
+        2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 50.27,
+      "set": {
+       "legL": {
+        "swing": [
+         40.01,
+         65.72,
+         69.74
+        ],
+        "knee": 10.2,
+        "ankle": 4.7
+       },
+       "legR": {
+        "swing": [
+         40.01,
+         65.72,
+         69.74
+        ],
+        "knee": 10.2,
+        "ankle": 5.7
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 50.93,
+      "set": {
+       "legL": {
+        "swing": [
+         38.33,
+         64.88,
+         68.9
+        ],
+        "knee": 6.8,
+        "ankle": -8.7
+       },
+       "legR": {
+        "swing": [
+         38.33,
+         64.88,
+         68.9
+        ],
+        "knee": 6.8,
+        "ankle": -7.7
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 51.6,
+      "set": {
+       "legL": {
+        "swing": [
+         37.42,
+         64.44,
+         68.47
+        ],
+        "knee": 5.0,
+        "ankle": -16.0
+       },
+       "legR": {
+        "swing": [
+         37.42,
+         64.44,
+         68.47
+        ],
+        "knee": 5.0,
+        "ankle": -15.0
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 53.8,
+      "set": {
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 54.33,
+      "set": {
+       "legL": {
+        "swing": [
+         37.94,
+         65.3,
+         69.05
+        ],
+        "knee": 6.8,
+        "ankle": -8.7
+       },
+       "legR": {
+        "swing": [
+         37.94,
+         65.3,
+         69.05
+        ],
+        "knee": 6.8,
+        "ankle": -7.7
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 54.87,
+      "set": {
+       "legL": {
+        "swing": [
+         38.89,
+         66.93,
+         70.17
+        ],
+        "knee": 10.2,
+        "ankle": 4.7
+       },
+       "legR": {
+        "swing": [
+         38.89,
+         66.93,
+         70.17
+        ],
+        "knee": 10.2,
+        "ankle": 5.7
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 55.4,
+      "set": {
+       "legL": {
+        "swing": [
+         39.39,
+         67.82,
+         70.79
+        ],
+        "knee": 12.0,
+        "ankle": 12.0
+       },
+       "legR": {
+        "swing": [
+         39.39,
+         67.82,
+         70.79
+        ],
+        "knee": 12.0,
+        "ankle": 13.0
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 56.3,
+      "set": {
+       "jaw": [
+        2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 56.97,
+      "set": {
+       "legL": {
+        "swing": [
+         39.09,
+         66.72,
+         70.1
+        ],
+        "knee": 10.2,
+        "ankle": 5.3
+       },
+       "legR": {
+        "swing": [
+         39.09,
+         66.72,
+         70.1
+        ],
+        "knee": 10.2,
+        "ankle": 6.3
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 57.63,
+      "set": {
+       "legL": {
+        "swing": [
+         38.5,
+         64.69,
+         68.83
+        ],
+        "knee": 6.8,
+        "ankle": -7.3
+       },
+       "legR": {
+        "swing": [
+         38.5,
+         64.69,
+         68.83
+        ],
+        "knee": 6.8,
+        "ankle": -6.3
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 58.3,
+      "set": {
+       "legL": {
+        "swing": [
+         38.17,
+         63.62,
+         68.16
+        ],
+        "knee": 5.0,
+        "ankle": -14.0
+       },
+       "legR": {
+        "swing": [
+         38.17,
+         63.62,
+         68.16
+        ],
+        "knee": 5.0,
+        "ankle": -13.0
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 60.5,
+      "set": {
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 61.03,
+      "set": {
+       "legL": {
+        "swing": [
+         38.69,
+         64.48,
+         68.75
+        ],
+        "knee": 6.8,
+        "ankle": -7.3
+       },
+       "legR": {
+        "swing": [
+         38.69,
+         64.48,
+         68.75
+        ],
+        "knee": 6.8,
+        "ankle": -6.3
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 61.57,
+      "set": {
+       "legL": {
+        "swing": [
+         39.65,
+         66.12,
+         69.88
+        ],
+        "knee": 10.2,
+        "ankle": 5.3
+       },
+       "legR": {
+        "swing": [
+         39.65,
+         66.12,
+         69.88
+        ],
+        "knee": 10.2,
+        "ankle": 6.3
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 62.1,
+      "set": {
+       "legL": {
+        "swing": [
+         40.15,
+         67.02,
+         70.52
+        ],
+        "knee": 12.0,
+        "ankle": 12.0
+       },
+       "legR": {
+        "swing": [
+         40.15,
+         67.02,
+         70.52
+        ],
+        "knee": 12.0,
+        "ankle": 13.0
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 63.0,
+      "set": {
+       "jaw": [
+        2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 64.4,
+      "set": {
+       "legL": {
+        "swing": [
+         41.46,
+         65.72,
+         70.07
+        ],
+        "knee": 12.1,
+        "ankle": 11.8
+       },
+       "legR": {
+        "swing": [
+         41.46,
+         65.72,
+         70.07
+        ],
+        "knee": 12.1,
+        "ankle": 12.8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 65.2,
+      "set": {
+       "legL": {
+        "swing": [
+         44.84,
+         62.06,
+         68.55
+        ],
+        "knee": 12.3,
+        "ankle": 11.4
+       },
+       "legR": {
+        "swing": [
+         44.84,
+         62.06,
+         68.55
+        ],
+        "knee": 12.3,
+        "ankle": 12.4
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 66.0,
+      "set": {
+       "legL": {
+        "swing": [
+         49.45,
+         56.18,
+         65.46
+        ],
+        "knee": 12.6,
+        "ankle": 10.7
+       },
+       "legR": {
+        "swing": [
+         49.45,
+         56.18,
+         65.46
+        ],
+        "knee": 12.6,
+        "ankle": 11.7
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 66.8,
+      "set": {
+       "legL": {
+        "swing": [
+         54.39,
+         48.07,
+         60.22
+        ],
+        "knee": 13.0,
+        "ankle": 10.0
+       },
+       "legR": {
+        "swing": [
+         54.39,
+         48.07,
+         60.22
+        ],
+        "knee": 13.0,
+        "ankle": 11.0
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 67.6,
+      "set": {
+       "legL": {
+        "swing": [
+         58.77,
+         38.01,
+         52.71
+        ],
+        "knee": 13.4,
+        "ankle": 9.3
+       },
+       "legR": {
+        "swing": [
+         58.77,
+         38.01,
+         52.71
+        ],
+        "knee": 13.4,
+        "ankle": 10.3
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 68.4,
+      "set": {
+       "legL": {
+        "swing": [
+         61.88,
+         27.23,
+         43.9
+        ],
+        "knee": 13.7,
+        "ankle": 8.6
+       },
+       "legR": {
+        "swing": [
+         61.88,
+         27.23,
+         43.9
+        ],
+        "knee": 13.7,
+        "ankle": 9.6
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 69.2,
+      "set": {
+       "legL": {
+        "swing": [
+         63.55,
+         18.38,
+         36.32
+        ],
+        "knee": 13.9,
+        "ankle": 8.2
+       },
+       "legR": {
+        "swing": [
+         63.55,
+         18.38,
+         36.32
+        ],
+        "knee": 13.9,
+        "ankle": 9.2
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 70.0,
+      "set": {
+       "legL": {
+        "swing": [
+         64.04,
+         14.78,
+         33.17
+        ],
+        "knee": 14.0,
+        "ankle": 8.0
+       },
+       "legR": {
+        "swing": [
+         64.04,
+         14.78,
+         33.17
+        ],
+        "knee": 14.0,
+        "ankle": 9.0
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 70.6,
+      "set": {}
+     },
+     {
+      "t": 71.5,
+      "set": {
+       "legL": {
+        "ball": [
+         0.148,
+         1.049,
+         -0.025
+        ],
+        "heel": -160,
+        "out": 3,
+        "kneeTo": [
+         0,
+         0.3,
+         -1
+        ]
+       },
+       "legR": {
+        "ball": [
+         -0.148,
+         1.049,
+         -0.025
+        ],
+        "heel": -160,
+        "out": 3,
+        "kneeTo": [
+         0,
+         0.3,
+         -1
+        ]
+       }
+      }
+     },
+     {
+      "t": 74.5,
+      "set": {
+       "legL": {
+        "ball": [
+         0.123,
+         0.583,
+         0.377
+        ],
+        "heel": -75,
+        "out": 2,
+        "kneeTo": [
+         0,
+         0.7,
+         -0.6
+        ]
+       },
+       "legR": {
+        "ball": [
+         -0.123,
+         0.583,
+         0.377
+        ],
+        "heel": -75,
+        "out": 2,
+        "kneeTo": [
+         0,
+         0.7,
+         -0.6
+        ]
+       }
+      }
+     },
+     {
+      "t": 74.9,
+      "set": {}
+     },
+     {
+      "t": 77.5,
+      "set": {
+       "legR": {
+        "ball": [
+         -0.15,
+         0.015,
+         0.49
+        ],
+        "out": 4,
+        "kneeTo": [
+         0,
+         1,
+         0.3
+        ],
+        "heel": 0
+       },
+       "jaw": [
+        0,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 78.1,
+      "set": {}
+     },
+     {
+      "t": 80.7,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.135,
+         0.015
+        ],
+        "rot": [
+         -110.22,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        8,
+        0,
+        0
+       ],
+       "chest": [
+        2,
+        0,
+        0
+       ],
+       "neck": [
+        6.12,
+        0,
+        0
+       ],
+       "head": [
+        6.12,
+        0,
+        0
+       ],
+       "legL": {
+        "ball": [
+         0.15,
+         0.015,
+         0.49
+        ],
+        "out": 4,
+        "kneeTo": [
+         0,
+         1,
+         0.3
+        ],
+        "heel": 0
+       }
+      }
+     },
+     {
+      "t": 82.99,
+      "set": {}
+     }
+    ]
+   }
+  ],
+  "end": 83
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "id": "e002",
+ "number": "2",
+ "title": "Soft knees",
+ "page": 26,
+ "section": "First steps",
+ "position": "standing",
+ "seconds": 108,
+ "purpose": "Shows you how you usually stand, and teaches your knees to give.",
+ "why": "Your knees work like springs. When they are soft, a load can pass through your legs into the floor. Lowen taught that when they lock, your lower back takes the strain instead. He saw everyday pressure as a kind of weight too, and stiff knees as a way of bracing against it.",
+ "feels": [
+  "Your feet more clearly on the ground",
+  "Work in your thighs, or slightly shaky legs",
+  "A stance that seems odd at first"
+ ],
+ "steps": [
+  "Stand the way you always do, feet about 20 cm apart. Notice your knees, your feet and where your weight is.",
+  "Soften your knees and turn your feet until they are parallel.",
+  "Let your weight come forward over the balls of your feet. Your heels stay down.",
+  "Slowly bend and straighten your knees six times. Stop just before they lock.",
+  "Stay with soft knees for about thirty seconds and breathe easily.",
+  "Ease your weight back and stand as you like."
+ ],
+ "notice": [
+  "Were your knees locked when you began?",
+  "Does this way of standing feel strange or familiar?",
+  "Can you feel more of the floor under your feet?"
+ ],
+ "cautions": [
+  "Keep the bends small if your knees hurt, and stop if the pain stays.",
+  "Stand near a wall or a sturdy chair if you feel unsteady."
+ ],
+ "still": 59.8,
+ "cues": [
+  {
+   "at": 0,
+   "say": "Stand the way you always do. Just notice your knees and feet."
+  },
+  {
+   "at": 10,
+   "say": "Let your knees soften."
+  },
+  {
+   "at": 14,
+   "say": "Turn your feet until they point straight ahead."
+  },
+  {
+   "at": 21,
+   "say": "Let your weight come forward. Heels stay down."
+  },
+  {
+   "at": 29.5,
+   "say": "Slowly straighten, without locking. Then bend."
+  },
+  {
+   "at": 36,
+   "say": "Six times, at the pace of your breath."
+  },
+  {
+   "at": 48,
+   "say": "Let your knees do the work."
+  },
+  {
+   "at": 60,
+   "say": "Last one. Up, and slowly down."
+  },
+  {
+   "at": 67,
+   "say": "Now stay here, knees soft."
+  },
+  {
+   "at": 77,
+   "say": "Breathe easily. Your legs may shake a little, or not at all."
+  },
+  {
+   "at": 89,
+   "say": "Feel your feet on the floor."
+  },
+  {
+   "at": 98.5,
+   "say": "Ease back, and stand as you like."
+  }
+ ],
+ "clip": {
+  "end": 108,
+  "loopFrom": 0,
+  "camera": {"target": [0, 0.82, 0.03], "turn": 65, "lift": 5, "distance": 2.75},
+  "actors": [{"frames": [
+    {"t":0,"base":"stand","set":{"root":{"pos":[0,0.873,-0.068],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[4,7,10],"elbow":14},"armR":{"swing":[4,7,10],"elbow":14},"legL":{"ball":[0.1,0,0.12],"out":14},"legR":{"ball":[-0.1,0,0.12],"out":14}}},
+    {"t":3,"set":{"root":{"pos":[0.006,0.873,-0.06],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[6,0,0],"head":[2,0,0],"armL":{"swing":[4,7,10],"elbow":14},"armR":{"swing":[4,7,10],"elbow":14}}},
+    {"t":7,"set":{"root":{"pos":[-0.004,0.873,-0.07],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[6,0,0],"head":[2,0,0],"armL":{"swing":[4,7,10],"elbow":14},"armR":{"swing":[4,7,10],"elbow":14}}},
+    {"t":10,"set":{"root":{"pos":[0,0.873,-0.066],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[4,7,10],"elbow":14},"armR":{"swing":[4,7,10],"elbow":14}}},
+    {"t":14,"set":{"root":{"pos":[0,0.853,-0.066],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[4,7,10],"elbow":14},"armR":{"swing":[4,7,10],"elbow":14}}},
+    {"t":15,"set":{"root":{"pos":[-0.03,0.852,-0.062],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[4,7,10],"elbow":14},"armR":{"swing":[4,7,10],"elbow":14}}},
+    {"t":16,"set":{"root":{"pos":[-0.034,0.852,-0.06],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[4,7,10],"elbow":14},"armR":{"swing":[4,7,10],"elbow":14},"legL":{"ball":[0.1,0,0.12],"out":6,"heel":9}}},
+    {"t":17,"set":{"root":{"pos":[-0.02,0.852,-0.06],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[4,7,10],"elbow":14},"armR":{"swing":[4,7,10],"elbow":14},"legL":{"ball":[0.1,0,0.12]}}},
+    {"t":18.2,"set":{"root":{"pos":[0.03,0.852,-0.06],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[4,7,10],"elbow":14},"armR":{"swing":[4,7,10],"elbow":14}}},
+    {"t":19.2,"set":{"root":{"pos":[0.034,0.852,-0.06],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[4,7,10],"elbow":14},"armR":{"swing":[4,7,10],"elbow":14},"legR":{"ball":[-0.1,0,0.12],"out":6,"heel":9}}},
+    {"t":20.2,"set":{"root":{"pos":[0.02,0.852,-0.06],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[4,7,10],"elbow":14},"armR":{"swing":[4,7,10],"elbow":14},"legR":{"ball":[-0.1,0,0.12]}}},
+    {"t":21.2,"set":{"root":{"pos":[0,0.852,-0.058],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[4,7,10],"elbow":14},"armR":{"swing":[4,7,10],"elbow":14}}},
+    {"t":26,"set":{"root":{"pos":[0,0.853,0.018],"rot":[7,0,0]},"spine":[-2,0,0],"chest":[0,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[9,7,10],"elbow":14},"armR":{"swing":[9,7,10],"elbow":14}}},
+    {"t":30,"set":{"root":{"pos":[0,0.853,0.018],"rot":[7,0,0]},"spine":[-2,0,0],"chest":[0,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[9,7,10],"elbow":14},"armR":{"swing":[9,7,10],"elbow":14}}},
+    {"t":32.4,"set":{"root":{"pos":[0.002,0.868,0.018],"rot":[7,0,0]},"spine":[-2,0,0],"chest":[0,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[9,7,10],"elbow":14},"armR":{"swing":[9,7,10],"elbow":14}}},
+    {"t":35.4,"set":{"root":{"pos":[0,0.809,-0.002],"rot":[10,0,0]},"spine":[-4,0,0],"chest":[0,0,0],"neck":[-1,0,0],"head":[-5,0,0],"armL":{"swing":[12,7,10],"elbow":17},"armR":{"swing":[12.8,7,10],"elbow":17.8}}},
+    {"t":36,"set":{"root":{"pos":[0,0.809,-0.002],"rot":[10,0,0]},"spine":[-4,0,0],"chest":[0,0,0],"neck":[-1,0,0],"head":[-5,0,0],"armL":{"swing":[12,7,10],"elbow":17},"armR":{"swing":[12.8,7,10],"elbow":17.8}}},
+    {"t":38.4,"set":{"root":{"pos":[-0.002,0.867,0.018],"rot":[7,0,0]},"spine":[-2,0,0],"chest":[0,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[9,7,10],"elbow":14},"armR":{"swing":[9,7,10],"elbow":14}}},
+    {"t":41.4,"set":{"root":{"pos":[0,0.797,-0.002],"rot":[10,0,0]},"spine":[-4,0,0],"chest":[0,0,0],"neck":[-1,0,0],"head":[-5,0,0],"armL":{"swing":[12.8,7,10],"elbow":17.8},"armR":{"swing":[13.6,7,10],"elbow":18.6}}},
+    {"t":42,"set":{"root":{"pos":[0,0.797,-0.002],"rot":[10,0,0]},"spine":[-4,0,0],"chest":[0,0,0],"neck":[-1,0,0],"head":[-5,0,0],"armL":{"swing":[12.8,7,10],"elbow":17.8},"armR":{"swing":[13.6,7,10],"elbow":18.6}}},
+    {"t":44.4,"set":{"root":{"pos":[0.002,0.868,0.018],"rot":[7,0,0]},"spine":[-2,0,0],"chest":[0,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[9,7,10],"elbow":14},"armR":{"swing":[9,7,10],"elbow":14}}},
+    {"t":47.4,"set":{"root":{"pos":[0,0.794,-0.002],"rot":[10,0,0]},"spine":[-4,0,0],"chest":[0,0,0],"neck":[-1,0,0],"head":[-5,0,0],"armL":{"swing":[13.6,7,10],"elbow":18.6},"armR":{"swing":[12,7,10],"elbow":17}}},
+    {"t":48,"set":{"root":{"pos":[0,0.794,-0.002],"rot":[10,0,0]},"spine":[-4,0,0],"chest":[0,0,0],"neck":[-1,0,0],"head":[-5,0,0],"armL":{"swing":[13.6,7,10],"elbow":18.6},"armR":{"swing":[12,7,10],"elbow":17}}},
+    {"t":50.4,"set":{"root":{"pos":[-0.002,0.867,0.018],"rot":[7,0,0]},"spine":[-2,0,0],"chest":[0,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[9,7,10],"elbow":14},"armR":{"swing":[9,7,10],"elbow":14}}},
+    {"t":53.4,"set":{"root":{"pos":[0,0.8,-0.002],"rot":[10,0,0]},"spine":[-4,0,0],"chest":[0,0,0],"neck":[-1,0,0],"head":[-5,0,0],"armL":{"swing":[12,7,10],"elbow":17},"armR":{"swing":[12.8,7,10],"elbow":17.8}}},
+    {"t":54,"set":{"root":{"pos":[0,0.8,-0.002],"rot":[10,0,0]},"spine":[-4,0,0],"chest":[0,0,0],"neck":[-1,0,0],"head":[-5,0,0],"armL":{"swing":[12,7,10],"elbow":17},"armR":{"swing":[12.8,7,10],"elbow":17.8}}},
+    {"t":56.4,"set":{"root":{"pos":[0.002,0.868,0.018],"rot":[7,0,0]},"spine":[-2,0,0],"chest":[0,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[9,7,10],"elbow":14},"armR":{"swing":[9,7,10],"elbow":14}}},
+    {"t":59.4,"set":{"root":{"pos":[0,0.791,-0.002],"rot":[10,0,0]},"spine":[-4,0,0],"chest":[0,0,0],"neck":[-1,0,0],"head":[-5,0,0],"armL":{"swing":[12.8,7,10],"elbow":17.8},"armR":{"swing":[13.6,7,10],"elbow":18.6}}},
+    {"t":60,"set":{"root":{"pos":[0,0.791,-0.002],"rot":[10,0,0]},"spine":[-4,0,0],"chest":[0,0,0],"neck":[-1,0,0],"head":[-5,0,0],"armL":{"swing":[12.8,7,10],"elbow":17.8},"armR":{"swing":[13.6,7,10],"elbow":18.6}}},
+    {"t":62.4,"set":{"root":{"pos":[-0.002,0.867,0.018],"rot":[7,0,0]},"spine":[-2,0,0],"chest":[0,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[9,7,10],"elbow":14},"armR":{"swing":[9,7,10],"elbow":14}}},
+    {"t":65.4,"set":{"root":{"pos":[0,0.803,-0.002],"rot":[10,0,0]},"spine":[-4,0,0],"chest":[0,0,0],"neck":[-1,0,0],"head":[-5,0,0],"armL":{"swing":[13.6,7,10],"elbow":18.6},"armR":{"swing":[12,7,10],"elbow":17}}},
+    {"t":66,"set":{"root":{"pos":[0,0.803,-0.002],"rot":[10,0,0]},"spine":[-4,0,0],"chest":[0,0,0],"neck":[-1,0,0],"head":[-5,0,0],"armL":{"swing":[13.6,7,10],"elbow":18.6},"armR":{"swing":[12,7,10],"elbow":17}}},
+    {"t":69.5,"set":{"root":{"pos":[0,0.852,0.018],"rot":[7,0,0]},"spine":[-2,0,0],"chest":[0,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[9,7,10],"elbow":14},"armR":{"swing":[9,7,10],"elbow":14}}},
+    {"t":77,"set":{"root":{"pos":[0.005,0.849,0.022],"rot":[7,0,0]},"spine":[-2,0,0],"chest":[0,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[9,7,10],"elbow":14},"armR":{"swing":[9,7,10],"elbow":14}}},
+    {"t":85,"set":{"root":{"pos":[-0.004,0.852,0.015],"rot":[7,0,0]},"spine":[-2,0,0],"chest":[0,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[9,7,10],"elbow":14},"armR":{"swing":[9,7,10],"elbow":14},"tremor":0.15}},
+    {"t":93,"set":{"root":{"pos":[0.002,0.85,0.019],"rot":[7,0,0]},"spine":[-2,0,0],"chest":[0,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[9,7,10],"elbow":14},"armR":{"swing":[9,7,10],"elbow":14},"tremor":0.15}},
+    {"t":99,"set":{"root":{"pos":[0,0.852,0.018],"rot":[7,0,0]},"spine":[-2,0,0],"chest":[0,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[9,7,10],"elbow":14},"armR":{"swing":[9,7,10],"elbow":14},"tremor":0}},
+    {"t":102.5,"set":{"root":{"pos":[0,0.859,-0.06],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[4,7,10],"elbow":14},"armR":{"swing":[4,7,10],"elbow":14}}},
+    {"t":103.7,"set":{"root":{"pos":[-0.028,0.863,-0.062],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[4,7,10],"elbow":14},"armR":{"swing":[4,7,10],"elbow":14},"legL":{"ball":[0.1,0,0.12],"out":8,"heel":8}}},
+    {"t":104.9,"set":{"root":{"pos":[0,0.866,-0.062],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[4,7,10],"elbow":14},"armR":{"swing":[4,7,10],"elbow":14},"legL":{"ball":[0.1,0,0.12],"out":14}}},
+    {"t":106,"set":{"root":{"pos":[0.028,0.866,-0.064],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[4,7,10],"elbow":14},"armR":{"swing":[4,7,10],"elbow":14},"legR":{"ball":[-0.1,0,0.12],"out":8,"heel":8}}},
+    {"t":107,"set":{"root":{"pos":[0.008,0.871,-0.066],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[4,7,10],"elbow":14},"armR":{"swing":[4,7,10],"elbow":14},"legR":{"ball":[-0.1,0,0.12],"out":14}}},
+    {"t":107.9,"base":"stand","set":{"root":{"pos":[0,0.873,-0.068],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[4,7,10],"elbow":14},"armR":{"swing":[4,7,10],"elbow":14},"legL":{"ball":[0.1,0,0.12],"out":14},"legR":{"ball":[-0.1,0,0.12],"out":14}}}
+  ]}]
+ }
+}

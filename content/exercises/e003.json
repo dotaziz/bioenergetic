@@ -1,0 +1,118 @@
+{
+ "id": "e003",
+ "number": "3",
+ "title": "Let your belly out",
+ "page": 28,
+ "section": "First steps",
+ "position": "standing",
+ "seconds": 90,
+ "purpose": "Helps you notice how much you hold your belly in, and let it go.",
+ "why": "Many of us were taught to stand with a flat belly and a lifted chest. Lowen saw that as effort spent on looking right, and as something that keeps the breath high and shallow. A soft belly leaves room for the breath to move down. You also get to feel where your lower body stays tight.",
+ "feels": [
+  "Your breath moving lower",
+  "Your belly pulling itself in again",
+  "Feeling a bit slack or exposed",
+  "Legs that shake a little"
+ ],
+ "steps": [
+  "Stand with your feet about 20 cm apart and parallel.",
+  "Soften your knees.",
+  "Let your whole body come forward until the balls of your feet carry you. Keep your heels down.",
+  "Notice whether you are holding your lower belly in.",
+  "Let your belly come out. Do not push it.",
+  "Breathe easily for about a minute. Each time your belly pulls in, let it go again."
+ ],
+ "notice": [
+  "Does your belly stay soft, or does it creep back in?",
+  "How low does your breath reach?",
+  "How do you feel about standing this way?"
+ ],
+ "cautions": [
+  "Let the belly go rather than pushing it out or arching your lower back.",
+  "Step back and rest if you feel dizzy or unsteady."
+ ],
+ "still": 36,
+ "cues": [
+  {
+   "at": 0,
+   "say": "Feet a little apart, pointing straight ahead."
+  },
+  {
+   "at": 4.8,
+   "say": "Soften your knees."
+  },
+  {
+   "at": 7.4,
+   "say": "Let your body come forward. Heels stay down."
+  },
+  {
+   "at": 12.6,
+   "say": "Are you holding your belly in?"
+  },
+  {
+   "at": 17.5,
+   "say": "Now let it go. Let your belly come out."
+  },
+  {
+   "at": 25,
+   "say": "Nothing to push. Just stop holding."
+  },
+  {
+   "at": 35,
+   "say": "Let the breath move down, low into your belly."
+  },
+  {
+   "at": 48,
+   "say": "If your belly pulls in again, let it go again."
+  },
+  {
+   "at": 60,
+   "say": "Your shoulders and jaw can soften too."
+  },
+  {
+   "at": 71,
+   "say": "A few more easy breaths."
+  },
+  {
+   "at": 82.5,
+   "say": "Ease back, and stand as you like."
+  }
+ ],
+ "clip": {
+  "end": 90,
+  "loopFrom": 0,
+  "camera": {"target": [0, 0.83, 0.05], "turn": 76, "lift": 4, "distance": 2.45},
+  "actors": [{"frames": [
+    {"t":0,"base":"stand","set":{"root":{"pos":[0,0.869,-0.06],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[0,7,10],"elbow":9},"armR":{"swing":[0,7,10],"elbow":9},"legL":{"ball":[0.1,0,0.12]},"legR":{"ball":[-0.1,0,0.12]},"breath":0}},
+    {"t":2.5,"set":{"root":{"pos":[0,0.869,-0.06],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[0,7,10],"elbow":9},"armR":{"swing":[0,7,10],"elbow":9},"legL":{"ball":[0.1,0,0.12]},"legR":{"ball":[-0.1,0,0.12]},"breath":0.25}},
+    {"t":6,"set":{"root":{"pos":[0,0.852,-0.055],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[0,7,10],"elbow":10},"armR":{"swing":[0,7,10],"elbow":10},"breath":0.05}},
+    {"t":7,"set":{"root":{"pos":[0,0.852,-0.05],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[0,7,10],"elbow":10},"armR":{"swing":[0,7,10],"elbow":10},"breath":0.1}},
+    {"t":11,"set":{"root":{"pos":[0,0.853,0.018],"rot":[7,0,0]},"spine":[-2,0,0],"chest":[0,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[2,7,10],"elbow":9},"armR":{"swing":[2,7,10],"elbow":9},"breath":0.15}},
+    {"t":12,"set":{"root":{"pos":[0,0.853,0.018],"rot":[7,0,0]},"spine":[-2,0,0],"chest":[0,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[2,7,10],"elbow":9},"armR":{"swing":[2,7,10],"elbow":9},"breath":0}},
+    {"t":15,"set":{"root":{"pos":[0,0.846,0.018],"rot":[2,0,0]},"spine":[4,0,0],"chest":[-3,0,0],"neck":[0.5,0,0],"head":[-3.5,0,0],"armL":{"swing":[0,7,10],"elbow":9},"armR":{"swing":[0,7,10],"elbow":9},"shoulderL":[4,0],"shoulderR":[4,0],"breath":0}},
+    {"t":18,"set":{"root":{"pos":[0,0.846,0.018],"rot":[2,0,0]},"spine":[4,0,0],"chest":[-3,0,0],"neck":[0.5,0,0],"head":[-3.5,0,0],"armL":{"swing":[0,7,10],"elbow":9},"armR":{"swing":[0,7,10],"elbow":9},"shoulderL":[4,0],"shoulderR":[4,0],"breath":0}},
+    {"t":24,"set":{"root":{"pos":[0,0.852,0.018],"rot":[7.5,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[2,7,10],"elbow":9},"armR":{"swing":[2,7,10],"elbow":9},"shoulderL":[-2,0],"shoulderR":[-2,0],"breath":1,"jaw":[4,0,0]}},
+    {"t":27.4,"set":{"root":{"pos":[0.004,0.851,0.018],"rot":[8,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.75,0,0],"head":[-4.75,0,0],"armL":{"swing":[2.5,7,10],"elbow":9},"armR":{"swing":[2.5,7,10],"elbow":9},"breath":0.5}},
+    {"t":30,"set":{"root":{"pos":[0.002,0.852,0.018],"rot":[7.5,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[2,7,10],"elbow":9},"armR":{"swing":[2,7,10],"elbow":9},"breath":0.95}},
+    {"t":33.4,"set":{"root":{"pos":[-0.004,0.851,0.018],"rot":[8,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.75,0,0],"head":[-4.75,0,0],"armL":{"swing":[2.5,7,10],"elbow":9},"armR":{"swing":[2.5,7,10],"elbow":9},"breath":0.45}},
+    {"t":36,"set":{"root":{"pos":[-0.002,0.852,0.018],"rot":[7.5,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[2,7,10],"elbow":9},"armR":{"swing":[2,7,10],"elbow":9},"breath":1}},
+    {"t":39.4,"set":{"root":{"pos":[0.004,0.851,0.018],"rot":[8,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.75,0,0],"head":[-4.75,0,0],"armL":{"swing":[2.5,7,10],"elbow":9},"armR":{"swing":[2.5,7,10],"elbow":9},"breath":0.5}},
+    {"t":42,"set":{"root":{"pos":[0.002,0.852,0.018],"rot":[7.5,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[2,7,10],"elbow":9},"armR":{"swing":[2,7,10],"elbow":9},"breath":0.92}},
+    {"t":45.4,"set":{"root":{"pos":[-0.004,0.851,0.018],"rot":[8,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.75,0,0],"head":[-4.75,0,0],"armL":{"swing":[2.5,7,10],"elbow":9},"armR":{"swing":[2.5,7,10],"elbow":9},"breath":0.4}},
+    {"t":48,"set":{"root":{"pos":[-0.002,0.852,0.018],"rot":[7.5,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[2,7,10],"elbow":9},"armR":{"swing":[2,7,10],"elbow":9},"breath":1}},
+    {"t":51.4,"set":{"root":{"pos":[0.004,0.851,0.018],"rot":[8,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.75,0,0],"head":[-4.75,0,0],"armL":{"swing":[2.5,7,10],"elbow":9},"armR":{"swing":[2.5,7,10],"elbow":9},"breath":0.45}},
+    {"t":54,"set":{"root":{"pos":[0.002,0.852,0.018],"rot":[7.5,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[2,7,10],"elbow":9},"armR":{"swing":[2,7,10],"elbow":9},"breath":0.96}},
+    {"t":57.4,"set":{"root":{"pos":[-0.004,0.851,0.018],"rot":[8,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.75,0,0],"head":[-4.75,0,0],"armL":{"swing":[2.5,7,10],"elbow":9},"armR":{"swing":[2.5,7,10],"elbow":9},"breath":0.5}},
+    {"t":60,"set":{"root":{"pos":[-0.002,0.852,0.018],"rot":[7.5,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[2,7,10],"elbow":9},"armR":{"swing":[2,7,10],"elbow":9},"breath":1}},
+    {"t":63.4,"set":{"root":{"pos":[0.004,0.851,0.018],"rot":[8,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.75,0,0],"head":[-4.75,0,0],"armL":{"swing":[2.5,7,10],"elbow":9},"armR":{"swing":[2.5,7,10],"elbow":9},"breath":0.4}},
+    {"t":66,"set":{"root":{"pos":[0.002,0.852,0.018],"rot":[7.5,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[2,7,10],"elbow":9},"armR":{"swing":[2,7,10],"elbow":9},"breath":0.94}},
+    {"t":69.4,"set":{"root":{"pos":[-0.004,0.851,0.018],"rot":[8,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.75,0,0],"head":[-4.75,0,0],"armL":{"swing":[2.5,7,10],"elbow":9},"armR":{"swing":[2.5,7,10],"elbow":9},"breath":0.45}},
+    {"t":72,"set":{"root":{"pos":[-0.002,0.852,0.018],"rot":[7.5,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[2,7,10],"elbow":9},"armR":{"swing":[2,7,10],"elbow":9},"breath":1}},
+    {"t":75.4,"set":{"root":{"pos":[0.004,0.851,0.018],"rot":[8,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.75,0,0],"head":[-4.75,0,0],"armL":{"swing":[2.5,7,10],"elbow":9},"armR":{"swing":[2.5,7,10],"elbow":9},"breath":0.45}},
+    {"t":78,"set":{"root":{"pos":[0.002,0.852,0.018],"rot":[7.5,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[2,7,10],"elbow":9},"armR":{"swing":[2,7,10],"elbow":9},"breath":0.95}},
+    {"t":82,"set":{"root":{"pos":[0,0.854,0.018],"rot":[7.5,0,0]},"spine":[-4,0,0],"chest":[1.5,0,0],"neck":[-0.5,0,0],"head":[-4.5,0,0],"armL":{"swing":[2,7,10],"elbow":9},"armR":{"swing":[2,7,10],"elbow":9},"breath":0.1,"jaw":[2,0,0]}},
+    {"t":84,"set":{"root":{"pos":[0,0.858,-0.02],"rot":[5,0,0]},"spine":[-4,0,0],"chest":[0,0,0],"neck":[1.5,0,0],"head":[-2.5,0,0],"armL":{"swing":[1,7,10],"elbow":10},"armR":{"swing":[1,7,10],"elbow":10},"breath":0,"jaw":[0,0,0]}},
+    {"t":89.8,"base":"stand","set":{"root":{"pos":[0,0.869,-0.06],"rot":[3,0,0]},"spine":[-3,0,0],"chest":[0,0,0],"neck":[2,0,0],"head":[-2,0,0],"armL":{"swing":[0,7,10],"elbow":9},"armR":{"swing":[0,7,10],"elbow":9},"legL":{"ball":[0.1,0,0.12]},"legR":{"ball":[-0.1,0,0.12]}}}
+  ]}]
+ }
+}

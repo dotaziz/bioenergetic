@@ -1,0 +1,1050 @@
+{
+ "id": "e072",
+ "number": "72",
+ "title": "Reaching with your lips",
+ "page": 108,
+ "section": "Expressing yourself",
+ "position": "lying on your back",
+ "equipment": [
+  "Mat"
+ ],
+ "still": 63.5,
+ "purpose": "Softens your mouth and lets your lips reach, as a baby does when it wants milk.",
+ "why": "Reaching with the lips is one of the first things any of us did. Lowen saw a jutting or clamped jaw as one way to hide that wish. He used this movement to loosen the mouth, and to let a longing that is often held back be felt.",
+ "feels": [
+  "Trembling or tingling in your lips",
+  "A jaw that wants to push forward or close",
+  "Longing, sadness, or simply feeling silly"
+ ],
+ "steps": [
+  "Lie on a mat with your knees bent. Let your arms rest beside you.",
+  "Let your mouth open and your jaw hang.",
+  "As you breathe out, reach forward with your lips, as if to suck.",
+  "As you breathe in, draw your lips back.",
+  "Repeat slowly, four or five times. Then rest.",
+  "Go again, and stay with one long, soft reach.",
+  "Close your mouth gently and feel your face."
+ ],
+ "notice": [
+  "Does your jaw push forward with your lips, as if to say no?",
+  "Can you keep breathing low and easily?",
+  "Do your lips tremble or tingle?",
+  "What do you feel as you reach?"
+ ],
+ "cautions": [
+  "Keep the movement small if your jaw clicks or hurts.",
+  "Longing or tears may come. Stop whenever you want to, and talk to someone you trust if the feeling stays."
+ ],
+ "cues": [
+  {
+   "at": 0,
+   "say": "Lie back, knees bent. Rest your arms beside you."
+  },
+  {
+   "at": 5.8,
+   "say": "Let your mouth open and your jaw hang."
+  },
+  {
+   "at": 11,
+   "say": "Breathe out, and reach with your lips."
+  },
+  {
+   "at": 15.6,
+   "say": "Breathe in, and draw them back."
+  },
+  {
+   "at": 20.8,
+   "say": "Only your lips reach. Your jaw stays loose."
+  },
+  {
+   "at": 30.8,
+   "say": "Breathe out, and reach again."
+  },
+  {
+   "at": 37.1,
+   "say": "Rest, and let your breath sink into your belly."
+  },
+  {
+   "at": 44.7,
+   "say": "And again. Reach, then draw back."
+  },
+  {
+   "at": 59.0,
+   "say": "Now one long, soft reach. If your lips tremble, let them."
+  },
+  {
+   "at": 66.0,
+   "say": "Let go. Close your mouth, and rest."
+  }
+ ],
+ "seconds": 74,
+ "clip": {
+  "end": 74,
+  "loopFrom": 0,
+  "camera": {
+   "target": [
+    0,
+    0.235,
+    -0.655
+   ],
+   "turn": 82,
+   "lift": 36,
+   "distance": 0.62
+  },
+  "props": [
+   {
+    "kind": "mat",
+    "pos": [
+     0,
+     0,
+     -0.12
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "frames": [
+     {
+      "t": 0,
+      "base": "lie",
+      "set": {
+       "legL": {
+        "ball": [
+         0.2,
+         0.015,
+         0.5
+        ],
+        "out": 6,
+        "kneeTo": [
+         0.05,
+         1,
+         0.3
+        ]
+       },
+       "legR": {
+        "ball": [
+         -0.2,
+         0.015,
+         0.5
+        ],
+        "out": 6,
+        "kneeTo": [
+         -0.05,
+         1,
+         0.3
+        ]
+       },
+       "armL": {
+        "swing": [
+         -13,
+         19,
+         0
+        ],
+        "elbow": 8
+       },
+       "armR": {
+        "swing": [
+         -13,
+         19,
+         0
+        ],
+        "elbow": 8
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -9,
+        0,
+        0
+       ],
+       "breath": 0,
+       "face": {}
+      }
+     },
+     {
+      "t": 2.4,
+      "set": {
+       "breath": 0.8
+      }
+     },
+     {
+      "t": 5.8,
+      "set": {
+       "breath": 0
+      }
+     },
+     {
+      "t": 6.8,
+      "set": {}
+     },
+     {
+      "t": 8.8,
+      "set": {
+       "breath": 0.7,
+       "face": {},
+       "jaw": [
+        9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 10.4,
+      "set": {
+       "breath": 0.4,
+       "face": {},
+       "jaw": [
+        10,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 11,
+      "set": {
+       "face": {},
+       "jaw": [
+        10,
+        0,
+        0
+       ],
+       "breath": 0.4
+      }
+     },
+     {
+      "t": 13.7,
+      "set": {
+       "face": {
+        "lipsReach": 0.7,
+        "browsUp": 0.084
+       },
+       "jaw": [
+        11,
+        0,
+        0
+       ],
+       "breath": 0.2
+      }
+     },
+     {
+      "t": 14.5,
+      "set": {
+       "face": {
+        "lipsReach": 0.679,
+        "browsUp": 0.084
+       },
+       "jaw": [
+        11,
+        0,
+        0
+       ],
+       "breath": 0.05
+      }
+     },
+     {
+      "t": 15.1,
+      "set": {
+       "face": {
+        "lipsReach": 0.35
+       },
+       "jaw": [
+        10,
+        0,
+        0
+       ],
+       "breath": 0.1
+      }
+     },
+     {
+      "t": 17.2,
+      "set": {
+       "face": {
+        "lipsRetract": 0.6
+       },
+       "jaw": [
+        9,
+        0,
+        0
+       ],
+       "breath": 0.8
+      }
+     },
+     {
+      "t": 17.7,
+      "set": {
+       "face": {
+        "lipsRetract": 0.54
+       },
+       "jaw": [
+        10,
+        0,
+        0
+       ],
+       "breath": 0.75
+      }
+     },
+     {
+      "t": 20.4,
+      "set": {
+       "face": {
+        "lipsReach": 0.9,
+        "browsUp": 0.108
+       },
+       "jaw": [
+        11,
+        0,
+        0
+       ],
+       "breath": 0.2
+      }
+     },
+     {
+      "t": 21.2,
+      "set": {
+       "face": {
+        "lipsReach": 0.873,
+        "browsUp": 0.108
+       },
+       "jaw": [
+        11,
+        0,
+        0
+       ],
+       "breath": 0.05
+      }
+     },
+     {
+      "t": 21.8,
+      "set": {
+       "face": {
+        "lipsReach": 0.45
+       },
+       "jaw": [
+        10,
+        0,
+        0
+       ],
+       "breath": 0.1
+      }
+     },
+     {
+      "t": 23.9,
+      "set": {
+       "face": {
+        "lipsRetract": 0.75
+       },
+       "jaw": [
+        9,
+        0,
+        0
+       ],
+       "breath": 0.8
+      }
+     },
+     {
+      "t": 24.4,
+      "set": {
+       "face": {
+        "lipsRetract": 0.675
+       },
+       "jaw": [
+        10,
+        0,
+        0
+       ],
+       "breath": 0.75
+      }
+     },
+     {
+      "t": 27.1,
+      "set": {
+       "face": {
+        "lipsReach": 1,
+        "browsUp": 0.12
+       },
+       "jaw": [
+        11,
+        0,
+        0
+       ],
+       "breath": 0.2
+      }
+     },
+     {
+      "t": 27.9,
+      "set": {
+       "face": {
+        "lipsReach": 0.97,
+        "browsUp": 0.12
+       },
+       "jaw": [
+        11,
+        0,
+        0
+       ],
+       "breath": 0.05
+      }
+     },
+     {
+      "t": 28.5,
+      "set": {
+       "face": {
+        "lipsReach": 0.5
+       },
+       "jaw": [
+        10,
+        0,
+        0
+       ],
+       "breath": 0.1
+      }
+     },
+     {
+      "t": 30.6,
+      "set": {
+       "face": {
+        "lipsRetract": 0.75
+       },
+       "jaw": [
+        9,
+        0,
+        0
+       ],
+       "breath": 0.8
+      }
+     },
+     {
+      "t": 31.1,
+      "set": {
+       "face": {
+        "lipsRetract": 0.675
+       },
+       "jaw": [
+        10,
+        0,
+        0
+       ],
+       "breath": 0.75
+      }
+     },
+     {
+      "t": 33.8,
+      "set": {
+       "face": {
+        "lipsReach": 1,
+        "browsUp": 0.12
+       },
+       "jaw": [
+        11,
+        0,
+        0
+       ],
+       "breath": 0.2
+      }
+     },
+     {
+      "t": 34.6,
+      "set": {
+       "face": {
+        "lipsReach": 0.97,
+        "browsUp": 0.12
+       },
+       "jaw": [
+        11,
+        0,
+        0
+       ],
+       "breath": 0.05
+      }
+     },
+     {
+      "t": 35.2,
+      "set": {
+       "face": {
+        "lipsReach": 0.5
+       },
+       "jaw": [
+        10,
+        0,
+        0
+       ],
+       "breath": 0.1
+      }
+     },
+     {
+      "t": 36.7,
+      "set": {
+       "face": {},
+       "jaw": [
+        9,
+        0,
+        0
+       ],
+       "breath": 0.4
+      }
+     },
+     {
+      "t": 38.3,
+      "set": {
+       "face": {},
+       "jaw": [
+        3,
+        0,
+        0
+       ],
+       "breath": 0.8
+      }
+     },
+     {
+      "t": 38.9,
+      "set": {
+       "face": {},
+       "jaw": [
+        3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 39.03,
+      "set": {
+       "face": {
+        "blinkL": 1,
+        "blinkR": 1
+       },
+       "jaw": [
+        3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 39.1,
+      "set": {
+       "face": {
+        "blinkL": 1,
+        "blinkR": 1
+       },
+       "jaw": [
+        3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 39.35,
+      "set": {
+       "face": {},
+       "jaw": [
+        3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 41.7,
+      "set": {
+       "breath": 0
+      }
+     },
+     {
+      "t": 44.1,
+      "set": {
+       "breath": 0.8
+      }
+     },
+     {
+      "t": 45.1,
+      "set": {
+       "face": {},
+       "jaw": [
+        9,
+        0,
+        0
+       ],
+       "breath": 0.7
+      }
+     },
+     {
+      "t": 45.7,
+      "set": {
+       "face": {},
+       "jaw": [
+        10,
+        0,
+        0
+       ],
+       "breath": 0.4
+      }
+     },
+     {
+      "t": 48.4,
+      "set": {
+       "face": {
+        "lipsReach": 0.9,
+        "browsUp": 0.108
+       },
+       "jaw": [
+        11,
+        0,
+        0
+       ],
+       "breath": 0.2
+      }
+     },
+     {
+      "t": 49.2,
+      "set": {
+       "face": {
+        "lipsReach": 0.873,
+        "browsUp": 0.108
+       },
+       "jaw": [
+        11,
+        0,
+        0
+       ],
+       "breath": 0.05
+      }
+     },
+     {
+      "t": 49.8,
+      "set": {
+       "face": {
+        "lipsReach": 0.45
+       },
+       "jaw": [
+        10,
+        0,
+        0
+       ],
+       "breath": 0.1
+      }
+     },
+     {
+      "t": 51.9,
+      "set": {
+       "face": {
+        "lipsRetract": 0.7
+       },
+       "jaw": [
+        9,
+        0,
+        0
+       ],
+       "breath": 0.8
+      }
+     },
+     {
+      "t": 52.4,
+      "set": {
+       "face": {
+        "lipsRetract": 0.63
+       },
+       "jaw": [
+        10,
+        0,
+        0
+       ],
+       "breath": 0.75
+      }
+     },
+     {
+      "t": 55.1,
+      "set": {
+       "face": {
+        "lipsReach": 1,
+        "browsUp": 0.12
+       },
+       "jaw": [
+        11,
+        0,
+        0
+       ],
+       "breath": 0.2
+      }
+     },
+     {
+      "t": 55.9,
+      "set": {
+       "face": {
+        "lipsReach": 0.97,
+        "browsUp": 0.12
+       },
+       "jaw": [
+        11,
+        0,
+        0
+       ],
+       "breath": 0.05
+      }
+     },
+     {
+      "t": 56.5,
+      "set": {
+       "face": {
+        "lipsReach": 0.5
+       },
+       "jaw": [
+        10,
+        0,
+        0
+       ],
+       "breath": 0.1
+      }
+     },
+     {
+      "t": 58.0,
+      "set": {
+       "face": {},
+       "jaw": [
+        9,
+        0,
+        0
+       ],
+       "breath": 0.4
+      }
+     },
+     {
+      "t": 59.6,
+      "set": {
+       "face": {
+        "lipsRetract": 0.7
+       },
+       "jaw": [
+        9,
+        0,
+        0
+       ],
+       "breath": 0.8
+      }
+     },
+     {
+      "t": 62.4,
+      "set": {
+       "face": {
+        "lipsReach": 1,
+        "browsUp": 0.15
+       },
+       "jaw": [
+        11,
+        0,
+        0
+       ],
+       "breath": 0.45
+      }
+     },
+     {
+      "t": 62.57,
+      "set": {
+       "face": {
+        "lipsReach": 0.93,
+        "browsUp": 0.15
+       },
+       "jaw": [
+        11.0,
+        0,
+        0
+       ],
+       "breath": 0.45
+      }
+     },
+     {
+      "t": 62.762,
+      "set": {
+       "face": {
+        "lipsReach": 0.961,
+        "browsUp": 0.15
+       },
+       "jaw": [
+        11.379,
+        0,
+        0
+       ],
+       "breath": 0.42
+      }
+     },
+     {
+      "t": 62.903,
+      "set": {
+       "face": {
+        "lipsReach": 0.877,
+        "browsUp": 0.15
+       },
+       "jaw": [
+        10.755,
+        0,
+        0
+       ],
+       "breath": 0.39
+      }
+     },
+     {
+      "t": 63.09,
+      "set": {
+       "face": {
+        "lipsReach": 0.99,
+        "browsUp": 0.15
+       },
+       "jaw": [
+        10.78,
+        0,
+        0
+       ],
+       "breath": 0.36
+      }
+     },
+     {
+      "t": 63.267,
+      "set": {
+       "face": {
+        "lipsReach": 0.88,
+        "browsUp": 0.15
+       },
+       "jaw": [
+        11.387,
+        0,
+        0
+       ],
+       "breath": 0.33
+      }
+     },
+     {
+      "t": 63.41,
+      "set": {
+       "face": {
+        "lipsReach": 0.955,
+        "browsUp": 0.15
+       },
+       "jaw": [
+        10.97,
+        0,
+        0
+       ],
+       "breath": 0.3
+      }
+     },
+     {
+      "t": 63.609,
+      "set": {
+       "face": {
+        "lipsReach": 0.936,
+        "browsUp": 0.15
+       },
+       "jaw": [
+        10.632,
+        0,
+        0
+       ],
+       "breath": 0.27
+      }
+     },
+     {
+      "t": 63.767,
+      "set": {
+       "face": {
+        "lipsReach": 0.894,
+        "browsUp": 0.15
+       },
+       "jaw": [
+        11.268,
+        0,
+        0
+       ],
+       "breath": 0.24
+      }
+     },
+     {
+      "t": 63.924,
+      "set": {
+       "face": {
+        "lipsReach": 0.986,
+        "browsUp": 0.15
+       },
+       "jaw": [
+        11.195,
+        0,
+        0
+       ],
+       "breath": 0.21
+      }
+     },
+     {
+      "t": 64.123,
+      "set": {
+       "face": {
+        "lipsReach": 0.871,
+        "browsUp": 0.15
+       },
+       "jaw": [
+        10.606,
+        0,
+        0
+       ],
+       "breath": 0.18
+      }
+     },
+     {
+      "t": 64.268,
+      "set": {
+       "face": {
+        "lipsReach": 0.976,
+        "browsUp": 0.15
+       },
+       "jaw": [
+        11.06,
+        0,
+        0
+       ],
+       "breath": 0.15
+      }
+     },
+     {
+      "t": 64.443,
+      "set": {
+       "face": {
+        "lipsReach": 0.911,
+        "browsUp": 0.15
+       },
+       "jaw": [
+        11.355,
+        0,
+        0
+       ],
+       "breath": 0.12
+      }
+     },
+     {
+      "t": 64.631,
+      "set": {
+       "face": {
+        "lipsReach": 0.917,
+        "browsUp": 0.15
+       },
+       "jaw": [
+        10.711,
+        0,
+        0
+       ],
+       "breath": 0.09
+      }
+     },
+     {
+      "t": 64.771,
+      "set": {
+       "face": {
+        "lipsReach": 0.971,
+        "browsUp": 0.15
+       },
+       "jaw": [
+        10.832,
+        0,
+        0
+       ],
+       "breath": 0.06
+      }
+     },
+     {
+      "t": 66.371,
+      "set": {
+       "face": {},
+       "jaw": [
+        8,
+        0,
+        0
+       ],
+       "breath": 0.1
+      }
+     },
+     {
+      "t": 66.971,
+      "set": {
+       "face": {},
+       "jaw": [
+        7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 67.101,
+      "set": {
+       "face": {
+        "blinkL": 1,
+        "blinkR": 1
+       },
+       "jaw": [
+        7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 67.171,
+      "set": {
+       "face": {
+        "blinkL": 1,
+        "blinkR": 1
+       },
+       "jaw": [
+        7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 67.421,
+      "set": {
+       "face": {},
+       "jaw": [
+        7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 68.571,
+      "set": {
+       "face": {},
+       "jaw": [
+        2,
+        0,
+        0
+       ],
+       "breath": 0.8
+      }
+     },
+     {
+      "t": 72.171,
+      "set": {
+       "face": {},
+       "jaw": [
+        0,
+        0,
+        0
+       ],
+       "breath": 0
+      }
+     },
+     {
+      "t": 73.9,
+      "set": {}
+     }
+    ]
+   }
+  ]
+ }
+}

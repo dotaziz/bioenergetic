@@ -1,0 +1,190 @@
+{
+ "id": "e029",
+ "number": "29",
+ "title": "Soles of the feet",
+ "page": 80,
+ "section": "Legs and feet",
+ "position": "standing",
+ "seconds": 114,
+ "purpose": "Presses out tightness under your feet and wakes up the feeling in them.",
+ "why": "Shoes and years of holding on can leave the small muscles under your feet tight or sleepy. Lowen saw this as one reason we feel the ground so poorly. Slow pressure from a wooden rod, then lifting your heels, helps your soles soften, work and sense the floor again.",
+ "feels": [
+  "Strong pressure or a tender spot that slowly eases",
+  "Warmth or tingling under your feet",
+  "One foot lying flatter and wider than the other"
+ ],
+ "steps": [
+  "Lay a wooden dowel about 2.5 cm thick on a floor where it will not skid. A racket handle works too.",
+  "Put the ball of one foot on it, heel on the floor, and lean some weight in.",
+  "Move the foot slowly forward so the dowel presses under your arch, then under your heel.",
+  "Breathe, and give each spot a few seconds. Ease off if it is more than tender.",
+  "Do the other foot.",
+  "Then step back with your knees bent. Slowly lift both heels, lower them, and repeat."
+ ],
+ "notice": [
+  "Which part of your foot is most tender?",
+  "Does a sore spot ease when you breathe and wait?",
+  "Can you feel your soles working as your heels rise?"
+ ],
+ "cautions": [
+  "Hold a wall or a sturdy chair. The dowel can roll, so never stand on it with both feet.",
+  "Tender is fine, sharp pain is not. Take weight off straight away if it hurts.",
+  "Skip the dowel if you have a foot injury, numb feet, diabetes affecting your feet, or fragile bones."
+ ],
+ "equipment": [
+  "Wooden dowel"
+ ],
+ "still": 17.5,
+ "cues": [
+  {
+   "at": 0,
+   "say": "Stand behind the dowel, knees soft. Hold a wall if you like."
+  },
+  {
+   "at": 7.5,
+   "say": "Rest the ball of your left foot on it, heel down."
+  },
+  {
+   "at": 14.5,
+   "say": "Slide forward slowly, until it presses under your arch."
+  },
+  {
+   "at": 21,
+   "say": "Give it some weight. Keep breathing."
+  },
+  {
+   "at": 27.2,
+   "say": "Now a little further, until it is under your heel."
+  },
+  {
+   "at": 35,
+   "say": "Go back slowly through each spot."
+  },
+  {
+   "at": 42,
+   "say": "Step off. Compare your two feet."
+  },
+  {
+   "at": 49,
+   "say": "Now the ball of your right foot."
+  },
+  {
+   "at": 56,
+   "say": "Forward to the arch. Let the weight sink in."
+  },
+  {
+   "at": 68.7,
+   "say": "And on to the heel. Ease off if it is sharp."
+  },
+  {
+   "at": 76.5,
+   "say": "Slowly back again."
+  },
+  {
+   "at": 83.5,
+   "say": "Step off. Keep your knees bent, weight forward."
+  },
+  {
+   "at": 90,
+   "say": "Slowly lift both heels, then let them down."
+  },
+  {
+   "at": 99,
+   "say": "Again, slowly. Feel your soles working."
+  }
+ ],
+ "clip": {
+  "end": 114,
+  "loopFrom": 0,
+  "camera": {
+   "target": [
+    0,
+    0.78,
+    0.06
+   ],
+   "turn": 48,
+   "lift": 12,
+   "distance": 2.65
+  },
+  "props": [
+   {
+    "kind": "dowel",
+    "pos": [
+     0,
+     0,
+     0.22
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "frames": [
+     {"t": 0, "base": "stand", "set": {"root": {"pos": [0, 0.825, -0.135], "rot": [7, 0, 0]}, "spine": [-5, 0, 0], "chest": [-1, 0, 0], "legL": {"ball": [0.1, 0, 0.07]}, "legR": {"ball": [-0.1, 0, 0.07]}, "armL": {"swing": [2, 8, 8], "elbow": 12}, "armR": {"swing": [2, 8, 8], "elbow": 12}}},
+     {"t": 6, "base": "stand", "set": {"root": {"pos": [0, 0.825, -0.135], "rot": [7, 0, 0]}, "spine": [-5, 0, 0], "chest": [-1, 0, 0], "legL": {"ball": [0.1, 0, 0.07]}, "legR": {"ball": [-0.1, 0, 0.07]}, "armL": {"swing": [2, 8, 8], "elbow": 12}, "armR": {"swing": [2, 8, 8], "elbow": 12}}},
+     {"t": 8.3, "set": {"root": {"pos": [-0.08, 0.815, -0.1], "rot": [6, 0, 1]}, "spine": [-4, 0, 1], "armL": {"swing": [8, 20, 8], "elbow": 26}, "armR": {"swing": [8, 22, 8], "elbow": 26}, "neck": [16, 2, 0], "head": [12, 2, 0], "legL": {"ball": [0.1, 0, 0.07], "heel": 0}, "legR": {"ball": [-0.1, 0, 0.07]}}},
+     {"t": 9.2, "set": {"root": {"pos": [-0.095, 0.812, -0.095], "rot": [6, 0, 2]}, "legL": {"ball": [0.1, 0, 0.075], "heel": 30}}},
+     {"t": 10.2, "set": {"legL": {"ball": [0.1, 0.1, 0.17], "heel": 10}}},
+     {"t": 11.3, "set": {"legL": {"ball": [0.1, 0.03, 0.22], "heel": -9}, "root": {"pos": [-0.08, 0.812, -0.085], "rot": [7, 0, 2]}}},
+     {"t": 13.5, "set": {"legL": {"ball": [0.1, 0.027, 0.22], "heel": -9}, "root": {"pos": [0.015, 0.815, 0.03], "rot": [8, 0, 0]}, "spine": [-5, 0, 0], "chest": [-1, 0, 0], "legR": {"ball": [-0.1, 0, 0.07], "heel": 6}}},
+     {"t": 15.1, "set": {"neck": [14, 0, 0], "head": [10, 0, 0]}},
+     {"t": 17.9, "set": {"legL": {"ball": [0.1, 0.017, 0.29]}, "root": {"pos": [-0.005, 0.815, 0.03], "rot": [6, 0, 0]}}},
+     {"t": 20.1, "set": {"root": {"pos": [0.045, 0.815, 0.1], "rot": [7, 0, -1]}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 16}, "neck": [8, 0, 0], "head": [4, 0, 0]}},
+     {"t": 23, "set": {"root": {"pos": [0.055, 0.81, 0.105], "rot": [8, 0, -1]}, "jaw": [4, 0, 0]}},
+     {"t": 26, "set": {"root": {"pos": [0.045, 0.815, 0.095], "rot": [7, 0, -1]}}},
+     {"t": 27.7, "set": {"root": {"pos": [-0.005, 0.813, 0.035], "rot": [6, 0, 0]}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 8}, "neck": [14, 0, 0], "head": [10, 0, 0], "jaw": [0, 0, 0]}},
+     {"t": 30.1, "set": {"legL": {"ball": [0.1, 0.002, 0.355], "heel": 9}, "root": {"pos": [0.01, 0.81, 0.06], "rot": [6, 0, 0]}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 14}}},
+     {"t": 31.9, "set": {"root": {"pos": [0.045, 0.805, 0.105], "rot": [6, 0, -1]}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 22}}},
+     {"t": 34.3, "set": {"root": {"pos": [0.045, 0.803, 0.105], "rot": [6, 0, -1]}}},
+     {"t": 35.7, "set": {"root": {"pos": [0.01, 0.81, 0.06], "rot": [6, 0, 0]}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 14}}},
+     {"t": 38.3, "set": {"legL": {"ball": [0.1, 0.017, 0.29]}, "root": {"pos": [0.035, 0.815, 0.085], "rot": [7, 0, 0]}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 14}}},
+     {"t": 41.1, "set": {"legL": {"ball": [0.1, 0.027, 0.22], "heel": -9}, "root": {"pos": [0.005, 0.815, 0.02], "rot": [8, 0, 0]}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 5}}},
+     {"t": 42.5, "set": {"root": {"pos": [-0.085, 0.812, -0.085], "rot": [6, 0, 2]}, "legR": {"ball": [-0.1, 0, 0.07]}}},
+     {"t": 43.5, "set": {"legL": {"ball": [0.1, 0.1, 0.17], "heel": 10}, "root": {"pos": [-0.095, 0.812, -0.095], "rot": [6, 0, 2]}}},
+     {"t": 44.5, "set": {"legL": {"ball": [0.1, 0, 0.075], "heel": 12}}},
+     {"t": 46.3, "base": "stand", "set": {"root": {"pos": [0, 0.825, -0.135], "rot": [7, 0, 0]}, "spine": [-5, 0, 0], "chest": [-1, 0, 0], "legL": {"ball": [0.1, 0, 0.07]}, "legR": {"ball": [-0.1, 0, 0.07]}, "armL": {"swing": [8, 20, 8], "elbow": 26}, "armR": {"swing": [8, 22, 8], "elbow": 26}, "neck": [2, 0, 0], "head": [-2, 0, 0]}},
+     {"t": 47.8, "set": {}},
+     {"t": 49.8, "set": {"root": {"pos": [0.08, 0.815, -0.1], "rot": [6, 0, -1]}, "spine": [-4, 0, -1], "armR": {"swing": [8, 20, 8], "elbow": 26}, "armL": {"swing": [8, 22, 8], "elbow": 26}, "neck": [16, -2, 0], "head": [12, -2, 0], "legR": {"ball": [-0.1, 0, 0.07], "heel": 0}, "legL": {"ball": [0.1, 0, 0.07]}}},
+     {"t": 50.7, "set": {"root": {"pos": [0.095, 0.812, -0.095], "rot": [6, 0, -2]}, "legR": {"ball": [-0.1, 0, 0.075], "heel": 30}}},
+     {"t": 51.7, "set": {"legR": {"ball": [-0.1, 0.1, 0.17], "heel": 10}}},
+     {"t": 52.8, "set": {"legR": {"ball": [-0.1, 0.03, 0.22], "heel": -9}, "root": {"pos": [0.08, 0.812, -0.085], "rot": [7, 0, -2]}}},
+     {"t": 55, "set": {"legR": {"ball": [-0.1, 0.027, 0.22], "heel": -9}, "root": {"pos": [-0.015, 0.815, 0.03], "rot": [8, 0, 0]}, "spine": [-5, 0, 0], "chest": [-1, 0, 0], "legL": {"ball": [0.1, 0, 0.07], "heel": 6}}},
+     {"t": 56.6, "set": {"neck": [14, 0, 0], "head": [10, 0, 0]}},
+     {"t": 59.4, "set": {"legR": {"ball": [-0.1, 0.017, 0.29]}, "root": {"pos": [0.005, 0.815, 0.03], "rot": [6, 0, 0]}}},
+     {"t": 61.6, "set": {"root": {"pos": [-0.045, 0.815, 0.1], "rot": [7, 0, 1]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 16}, "neck": [8, 0, 0], "head": [4, 0, 0]}},
+     {"t": 64.5, "set": {"root": {"pos": [-0.055, 0.81, 0.105], "rot": [8, 0, 1]}, "jaw": [4, 0, 0]}},
+     {"t": 67.5, "set": {"root": {"pos": [-0.045, 0.815, 0.095], "rot": [7, 0, 1]}}},
+     {"t": 69.2, "set": {"root": {"pos": [0.005, 0.813, 0.035], "rot": [6, 0, 0]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 8}, "neck": [14, 0, 0], "head": [10, 0, 0], "jaw": [0, 0, 0]}},
+     {"t": 71.6, "set": {"legR": {"ball": [-0.1, 0.002, 0.355], "heel": 9}, "root": {"pos": [-0.01, 0.81, 0.06], "rot": [6, 0, 0]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 14}}},
+     {"t": 73.4, "set": {"root": {"pos": [-0.045, 0.805, 0.105], "rot": [6, 0, 1]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 22}}},
+     {"t": 75.8, "set": {"root": {"pos": [-0.045, 0.803, 0.105], "rot": [6, 0, 1]}}},
+     {"t": 77.2, "set": {"root": {"pos": [-0.01, 0.81, 0.06], "rot": [6, 0, 0]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 14}}},
+     {"t": 79.8, "set": {"legR": {"ball": [-0.1, 0.017, 0.29]}, "root": {"pos": [-0.035, 0.815, 0.085], "rot": [7, 0, 0]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 14}}},
+     {"t": 82.6, "set": {"legR": {"ball": [-0.1, 0.027, 0.22], "heel": -9}, "root": {"pos": [-0.005, 0.815, 0.02], "rot": [8, 0, 0]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 5}}},
+     {"t": 84, "set": {"root": {"pos": [0.085, 0.812, -0.085], "rot": [6, 0, -2]}, "legL": {"ball": [0.1, 0, 0.07]}}},
+     {"t": 85, "set": {"legR": {"ball": [-0.1, 0.1, 0.17], "heel": 10}, "root": {"pos": [0.095, 0.812, -0.095], "rot": [6, 0, -2]}}},
+     {"t": 86, "set": {"legR": {"ball": [-0.1, 0, 0.075], "heel": 12}}},
+     {"t": 87.8, "base": "stand", "set": {"root": {"pos": [0, 0.825, -0.135], "rot": [7, 0, 0]}, "spine": [-5, 0, 0], "chest": [-1, 0, 0], "legR": {"ball": [-0.1, 0, 0.07]}, "legL": {"ball": [0.1, 0, 0.07]}, "armR": {"swing": [8, 20, 8], "elbow": 26}, "armL": {"swing": [8, 22, 8], "elbow": 26}, "neck": [2, 0, 0], "head": [-2, 0, 0]}},
+     {"t": 88.8, "set": {"root": {"pos": [0, 0.818, -0.115], "rot": [7, 0, 0]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 0}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 0}, "armL": {"swing": [2, 8, 8], "elbow": 12}, "armR": {"swing": [2, 8, 8], "elbow": 12}}},
+     {"t": 90.4, "set": {"root": {"pos": [0, 0.815, -0.1], "rot": [7, 0, 0]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 0}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 0}}},
+     {"t": 92.3, "set": {"root": {"pos": [0, 0.861, -0.082], "rot": [7, 0, 0]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 24}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 24}, "armL": {"swing": [7, 16, 8], "elbow": 20}, "armR": {"swing": [7, 16, 8], "elbow": 20}}},
+     {"t": 93, "set": {"root": {"pos": [0, 0.862, -0.082], "rot": [7, 0, 0]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 24.5}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 24.5}}},
+     {"t": 95.1, "set": {"root": {"pos": [0, 0.815, -0.1], "rot": [7, 0, 0]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 0}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 0}, "armL": {"swing": [2, 8, 8], "elbow": 12}, "armR": {"swing": [2, 8, 8], "elbow": 12}}},
+     {"t": 95.55, "set": {}},
+     {"t": 97.45, "set": {"root": {"pos": [0, 0.869, -0.082], "rot": [7, 0, 0]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 28}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 28}, "armL": {"swing": [7, 16, 8], "elbow": 20}, "armR": {"swing": [7, 16, 8], "elbow": 20}}},
+     {"t": 98.15, "set": {"root": {"pos": [0, 0.87, -0.082], "rot": [7, 0, 0]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 28.5}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 28.5}}},
+     {"t": 100.25, "set": {"root": {"pos": [0, 0.815, -0.1], "rot": [7, 0, 0]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 0}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 0}, "armL": {"swing": [2, 8, 8], "elbow": 12}, "armR": {"swing": [2, 8, 8], "elbow": 12}}},
+     {"t": 100.7, "set": {}},
+     {"t": 102.6, "set": {"root": {"pos": [0, 0.871, -0.082], "rot": [7, 0, 0]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 29}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 29}, "armL": {"swing": [7, 16, 8], "elbow": 20}, "armR": {"swing": [7, 16, 8], "elbow": 20}}},
+     {"t": 103.3, "set": {"root": {"pos": [0, 0.872, -0.082], "rot": [7, 0, 0]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 29.5}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 29.5}}},
+     {"t": 105.4, "set": {"root": {"pos": [0, 0.815, -0.1], "rot": [7, 0, 0]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 0}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 0}, "armL": {"swing": [2, 8, 8], "elbow": 12}, "armR": {"swing": [2, 8, 8], "elbow": 12}}},
+     {"t": 105.85, "set": {}},
+     {"t": 107.75, "set": {"root": {"pos": [0, 0.867, -0.082], "rot": [7, 0, 0]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 27}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 27}, "armL": {"swing": [7, 16, 8], "elbow": 20}, "armR": {"swing": [7, 16, 8], "elbow": 20}}},
+     {"t": 108.45, "set": {"root": {"pos": [0, 0.868, -0.082], "rot": [7, 0, 0]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 27.5}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 27.5}}},
+     {"t": 110.55, "set": {"root": {"pos": [0, 0.815, -0.1], "rot": [7, 0, 0]}, "legL": {"ball": [0.1, 0, 0.07], "heel": 0}, "legR": {"ball": [-0.1, 0, 0.07], "heel": 0}, "armL": {"swing": [2, 8, 8], "elbow": 12}, "armR": {"swing": [2, 8, 8], "elbow": 12}}},
+     {"t": 111, "set": {}},
+     {"t": 113, "base": "stand", "set": {"root": {"pos": [0, 0.825, -0.135], "rot": [7, 0, 0]}, "spine": [-5, 0, 0], "chest": [-1, 0, 0], "legL": {"ball": [0.1, 0, 0.07]}, "legR": {"ball": [-0.1, 0, 0.07]}, "armL": {"swing": [2, 8, 8], "elbow": 12}, "armR": {"swing": [2, 8, 8], "elbow": 12}}}
+    ]
+   }
+  ]
+ }
+}

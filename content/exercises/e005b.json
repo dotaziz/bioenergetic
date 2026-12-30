@@ -1,0 +1,1452 @@
+{
+ "id": "e005b",
+ "number": "5-B",
+ "title": "Long breath out",
+ "page": 38,
+ "section": "First steps",
+ "position": "lying on your back",
+ "seconds": 82,
+ "purpose": "Uses a long, easy sound to show you how fully you can let the air go.",
+ "why": "Lowen saw breathing out as a way of letting go. Many of us keep a little air back without knowing it. A steady sound lets you hear how the breath leaves, and whether your throat stays open or starts to grip.",
+ "feels": [
+  "A soft hum in your chest and throat",
+  "Your belly sinking as the sound goes on",
+  "Your voice shaking near the end, or tears, or nothing much"
+ ],
+ "steps": [
+  "Lie on a mat with your knees bent, your feet flat and your hands on your belly.",
+  "Take an easy breath in through your open mouth.",
+  "Breathe out with an \"ah\" at an easy, clear volume.",
+  "Let the sound last while it stays easy. Stop before you have to squeeze.",
+  "Take a normal breath and begin again, four or five times in all."
+ ],
+ "notice": [
+  "Does the sound get longer without extra effort?",
+  "Does your throat stay soft to the end?",
+  "What happens in your belly as the sound fades?"
+ ],
+ "cautions": [
+  "Do not push the sound out. If your throat feels tight or sore, make it softer or stop.",
+  "If you feel dizzy or your hands tingle strongly, breathe normally until it passes."
+ ],
+ "cues": [
+  {
+   "at": 0,
+   "say": "Lie back, hands on your belly."
+  },
+  {
+   "at": 4.1,
+   "say": "Breathe in easily."
+  },
+  {
+   "at": 6.9,
+   "say": "Now an open \"ah\", for as long as it stays easy."
+  },
+  {
+   "at": 13.8,
+   "say": "Rest, then breathe in again."
+  },
+  {
+   "at": 17.8,
+   "say": "Ah. Let the sound carry the air out."
+  },
+  {
+   "at": 27.5,
+   "say": "No pushing. Stop before your throat gets tight."
+  },
+  {
+   "at": 35,
+   "say": "If your voice shakes, let it shake."
+  },
+  {
+   "at": 46.5,
+   "say": "If tears come, they are welcome. If not, that is fine too."
+  },
+  {
+   "at": 55.4,
+   "say": "One last sound, soft and long."
+  },
+  {
+   "at": 69,
+   "say": "Now let your breath come and go by itself."
+  }
+ ],
+ "equipment": [
+  "Mat"
+ ],
+ "still": 18.0,
+ "clip": {
+  "end": 82,
+  "loopFrom": 0,
+  "camera": {
+   "target": [
+    0,
+    0.2,
+    -0.14
+   ],
+   "turn": 108,
+   "lift": 24,
+   "distance": 2.3
+  },
+  "props": [
+   {
+    "kind": "mat",
+    "pos": [
+     0,
+     0,
+     -0.12
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "frames": [
+     {
+      "t": 0,
+      "base": "lie",
+      "set": {
+       "breath": 0,
+       "armL": {
+        "hand": [
+         0.055,
+         0.277,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.277,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "fingersL": [
+        0.12,
+        0.2
+       ],
+       "fingersR": [
+        0.12,
+        0.2
+       ]
+      }
+     },
+     {
+      "t": 4.5,
+      "set": {}
+     },
+     {
+      "t": 7.0,
+      "set": {
+       "breath": 1,
+       "jaw": [
+        8,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.303,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.303,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 7.9,
+      "set": {
+       "breath": 0.96,
+       "jaw": [
+        17,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.302,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.302,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 13.0,
+      "set": {
+       "breath": 0.05,
+       "jaw": [
+        14,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.278,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.278,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 14.0,
+      "set": {
+       "breath": 0,
+       "jaw": [
+        4,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.277,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.277,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 15.6,
+      "set": {}
+     },
+     {
+      "t": 18.1,
+      "set": {
+       "breath": 1,
+       "jaw": [
+        8,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.303,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.303,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 19.0,
+      "set": {
+       "breath": 0.96,
+       "jaw": [
+        18,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.302,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.302,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 25.1,
+      "set": {
+       "breath": 0.05,
+       "jaw": [
+        15,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.278,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.278,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 26.1,
+      "set": {
+       "breath": 0,
+       "jaw": [
+        4,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.277,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.277,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 27.7,
+      "set": {}
+     },
+     {
+      "t": 30.2,
+      "set": {
+       "breath": 1,
+       "jaw": [
+        8,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.303,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.303,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 31.1,
+      "set": {
+       "breath": 0.96,
+       "jaw": [
+        17,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.302,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.302,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 38.2,
+      "set": {
+       "breath": 0.05,
+       "jaw": [
+        14,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.278,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.278,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 39.2,
+      "set": {
+       "breath": 0,
+       "jaw": [
+        4,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.277,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.277,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 40.8,
+      "set": {}
+     },
+     {
+      "t": 43.3,
+      "set": {
+       "breath": 1,
+       "jaw": [
+        8,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.303,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.303,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 44.2,
+      "set": {
+       "breath": 0.96,
+       "jaw": [
+        18,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.302,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.302,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 51.9,
+      "set": {
+       "breath": 0.05,
+       "jaw": [
+        15,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.278,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.278,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 52.9,
+      "set": {
+       "breath": 0,
+       "jaw": [
+        4,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.277,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.277,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 54.5,
+      "set": {}
+     },
+     {
+      "t": 57.0,
+      "set": {
+       "breath": 1,
+       "jaw": [
+        8,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.303,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.303,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 57.9,
+      "set": {
+       "breath": 0.96,
+       "jaw": [
+        17,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.302,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.302,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 66.2,
+      "set": {
+       "breath": 0.05,
+       "jaw": [
+        14,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.278,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.278,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 67.2,
+      "set": {
+       "breath": 0,
+       "jaw": [
+        4,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.277,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.277,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 68.8,
+      "set": {}
+     },
+     {
+      "t": 71.4,
+      "set": {
+       "breath": 0.7,
+       "armL": {
+        "hand": [
+         0.055,
+         0.295,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.295,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 75.0,
+      "set": {
+       "breath": 0,
+       "jaw": [
+        2,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.055,
+         0.277,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         -0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         -0.2,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.055,
+         0.277,
+         -0.13
+        ],
+        "at": "palm",
+        "point": [
+         0.85,
+         0,
+         0.5
+        ],
+        "palm": [
+         0,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         -0.2,
+         -0.2
+        ]
+       }
+      }
+     },
+     {
+      "t": 82,
+      "set": {
+       "jaw": [
+        0,
+        0,
+        0
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

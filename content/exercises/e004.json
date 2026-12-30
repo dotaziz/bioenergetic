@@ -1,0 +1,474 @@
+{
+ "id": "e004",
+ "number": "4",
+ "title": "The bow",
+ "page": 30,
+ "section": "First steps",
+ "position": "standing",
+ "seconds": 60,
+ "purpose": "Opens your breath and brings your weight down into your legs.",
+ "steps": [
+  "Stand with your feet about 45 cm apart and your toes turned slightly in.",
+  "Put both fists in the small of your back, knuckles up.",
+  "Bend your knees as far as you can with your heels on the floor.",
+  "Arch back over your fists, keeping your weight on the balls of your feet.",
+  "Breathe down into your belly.",
+  "Follow with the forward bend."
+ ],
+ "notice": [
+  "Is your body one even curve, or do your hips stick out in front or behind?",
+  "Do your legs want to tremble?",
+  "Is there strain in your lower back? If so, arch less."
+ ],
+ "cautions": [
+  "Skip this if you have an acute back problem.",
+  "Stop if you feel sharp pain. Do not let your head drop back suddenly."
+ ],
+ "cues": [
+  {
+   "at": 0,
+   "say": "Stand with your feet wide, toes slightly in."
+  },
+  {
+   "at": 4,
+   "say": "Put your fists in the small of your back."
+  },
+  {
+   "at": 9,
+   "say": "Bend your knees. Keep your heels down."
+  },
+  {
+   "at": 14,
+   "say": "Arch back over your fists, weight on the balls of your feet."
+  },
+  {
+   "at": 22,
+   "say": "Breathe down into your belly."
+  },
+  {
+   "at": 32,
+   "say": "Let your legs tremble if they want to."
+  },
+  {
+   "at": 42,
+   "say": "One more easy breath, with a sigh."
+  },
+  {
+   "at": 50,
+   "say": "Come up slowly and let your arms hang."
+  }
+ ],
+ "clip": {
+  "end": 60,
+  "loopFrom": 0,
+  "camera": {
+   "target": [
+    0,
+    0.81,
+    0
+   ],
+   "turn": 55,
+   "lift": 5,
+   "distance": 2.76
+  },
+  "actors": [
+   {
+    "frames": [
+     {
+      "t": 0,
+      "base": "stand",
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.845,
+         -0.06
+        ],
+        "rot": [
+         3,
+         0,
+         0
+        ]
+       },
+       "legL": {
+        "ball": [
+         0.225,
+         0,
+         0.12
+        ],
+        "out": -8
+       },
+       "legR": {
+        "ball": [
+         -0.225,
+         0,
+         0.12
+        ],
+        "out": -8
+       }
+      }
+     },
+     {
+      "t": 4,
+      "set": {}
+     },
+     {
+      "t": 7,
+      "set": {
+       "armL": {
+        "hand": [
+         0.1,
+         0.99,
+         -0.16
+        ],
+        "point": [
+         -1,
+         0.1,
+         -0.15
+        ],
+        "palm": [
+         0,
+         -0.35,
+         -1
+        ],
+        "elbowTo": [
+         1,
+         0,
+         -1
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.1,
+         0.99,
+         -0.16
+        ],
+        "point": [
+         1,
+         0.1,
+         -0.15
+        ],
+        "palm": [
+         0,
+         -0.35,
+         -1
+        ],
+        "elbowTo": [
+         -1,
+         0,
+         -1
+        ]
+       },
+       "fingersL": [
+        1,
+        0
+       ],
+       "fingersR": [
+        1,
+        0
+       ]
+      }
+     },
+     {
+      "t": 9,
+      "set": {}
+     },
+     {
+      "t": 13,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.765,
+         -0.03
+        ],
+        "rot": [
+         -2,
+         0,
+         0
+        ]
+       },
+       "armL": {
+        "hand": [
+         0.1,
+         0.89,
+         -0.13
+        ],
+        "point": [
+         -1,
+         0.1,
+         -0.15
+        ],
+        "palm": [
+         0,
+         -0.35,
+         -1
+        ],
+        "elbowTo": [
+         1,
+         0,
+         -1
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.1,
+         0.89,
+         -0.13
+        ],
+        "point": [
+         1,
+         0.1,
+         -0.15
+        ],
+        "palm": [
+         0,
+         -0.35,
+         -1
+        ],
+        "elbowTo": [
+         -1,
+         0,
+         -1
+        ]
+       }
+      }
+     },
+     {
+      "t": 19,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.755,
+         0.05
+        ],
+        "rot": [
+         -10,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -9,
+        0,
+        0
+       ],
+       "chest": [
+        -10,
+        0,
+        0
+       ],
+       "neck": [
+        5,
+        0,
+        0
+       ],
+       "head": [
+        4,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.1,
+         0.86,
+         -0.09
+        ],
+        "point": [
+         -1,
+         0.1,
+         -0.15
+        ],
+        "palm": [
+         0,
+         -0.35,
+         -1
+        ],
+        "elbowTo": [
+         1,
+         0,
+         -1
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.1,
+         0.86,
+         -0.09
+        ],
+        "point": [
+         1,
+         0.1,
+         -0.15
+        ],
+        "palm": [
+         0,
+         -0.35,
+         -1
+        ],
+        "elbowTo": [
+         -1,
+         0,
+         -1
+        ]
+       },
+       "jaw": [
+        5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 30,
+      "set": {
+       "tremor": 0.3
+      }
+     },
+     {
+      "t": 36,
+      "set": {
+       "tremor": 0.9
+      }
+     },
+     {
+      "t": 49,
+      "set": {
+       "tremor": 0.9
+      }
+     },
+     {
+      "t": 54,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.82,
+         -0.05
+        ],
+        "rot": [
+         2,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -3,
+        0,
+        0
+       ],
+       "chest": [
+        0,
+        0,
+        0
+       ],
+       "neck": [
+        2,
+        0,
+        0
+       ],
+       "head": [
+        -2,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.1,
+         0.95,
+         -0.15
+        ],
+        "point": [
+         -1,
+         0.1,
+         -0.15
+        ],
+        "palm": [
+         0,
+         -0.35,
+         -1
+        ],
+        "elbowTo": [
+         1,
+         0,
+         -1
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.1,
+         0.95,
+         -0.15
+        ],
+        "point": [
+         1,
+         0.1,
+         -0.15
+        ],
+        "palm": [
+         0,
+         -0.35,
+         -1
+        ],
+        "elbowTo": [
+         -1,
+         0,
+         -1
+        ]
+       },
+       "jaw": [
+        0,
+        0,
+        0
+       ],
+       "tremor": 0
+      }
+     },
+     {
+      "t": 59,
+      "base": "stand",
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.845,
+         -0.06
+        ],
+        "rot": [
+         3,
+         0,
+         0
+        ]
+       },
+       "legL": {
+        "ball": [
+         0.225,
+         0,
+         0.12
+        ],
+        "out": -8
+       },
+       "legR": {
+        "ball": [
+         -0.225,
+         0,
+         0.12
+        ],
+        "out": -8
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "why": "The bow stretches the whole front of your body, from thighs to throat, where people often hold themselves in. With your weight forward and knees bent, your legs have to carry you, and your breath is drawn down.",
+ "feels": [
+  "Work in your thighs, ankles and feet",
+  "Your belly and chest opening",
+  "Shaky legs. Strain in your lower back means arch less"
+ ],
+ "followUp": "e001",
+ "still": 22
+}

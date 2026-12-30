@@ -1,0 +1,1498 @@
+{
+ "id": "e012",
+ "number": "12",
+ "title": "Backward stretch",
+ "page": 55,
+ "section": "First steps",
+ "position": "sitting",
+ "seconds": 90,
+ "purpose": "Wakes up your back by stretching it over the top of a chair.",
+ "why": "Most of us rarely feel our back, because life pulls us forward. Leaning over the chair gives your back something to press against, so you can sense where it is tight. Lowen saw a back you can feel as a support for standing your ground and for giving way when that fits.",
+ "feels": [
+  "The chair pressing into your upper back",
+  "A pull across your shoulders and chest",
+  "More ease the second time you lean back"
+ ],
+ "steps": [
+  "Sit on a sturdy chair with your feet flat and a hand of space behind your hips.",
+  "Lift both arms and clasp your hands above your head.",
+  "Lean back so your upper back arches over the top of the chair.",
+  "Open your mouth and breathe easily for up to thirty seconds.",
+  "Come up slowly, rest your hands on your thighs and feel how you sit now.",
+  "If it felt good, lean back once more."
+ ],
+ "notice": [
+  "Where does your back meet the chair, and does it feel tight or soft?",
+  "Do your shoulders hold on when your arms go back?",
+  "As you sit again, do you sink forward?"
+ ],
+ "cautions": [
+  "Use a heavy chair that cannot slide or tip, with clear space behind it for your head and arms. Keep both feet down.",
+  "Skip this with a back or neck injury, osteoporosis, a heart condition or pregnancy, unless your doctor agrees.",
+  "Lean only as far as you can breathe easily. Do not let your head drop back. Stop at sharp pain or dizziness."
+ ],
+ "equipment": [
+  "Sturdy chair"
+ ],
+ "followUp": "e001",
+ "still": 30,
+ "cues": [
+  {
+   "at": 0,
+   "say": "Sit a little forward, both feet flat."
+  },
+  {
+   "at": 5,
+   "say": "Lift your arms and clasp your hands."
+  },
+  {
+   "at": 11,
+   "say": "Lean back slowly over the top of the chair."
+  },
+  {
+   "at": 18,
+   "say": "Mouth open. Breathe slowly and easily."
+  },
+  {
+   "at": 28,
+   "say": "Feel the chair pressing into your back."
+  },
+  {
+   "at": 37,
+   "say": "Keep your feet heavy on the floor."
+  },
+  {
+   "at": 45,
+   "say": "Come up slowly, and lower your hands."
+  },
+  {
+   "at": 53,
+   "say": "Notice how you sit. Do you sink forward?"
+  },
+  {
+   "at": 60,
+   "say": "Once more, if you like. Arms up."
+  },
+  {
+   "at": 66,
+   "say": "Lean back, and see if it feels easier."
+  },
+  {
+   "at": 79,
+   "say": "Come up gently. Rest your hands on your thighs."
+  }
+ ],
+ "clip": {
+  "end": 90,
+  "loopFrom": 0,
+  "camera": {
+   "target": [
+    0,
+    0.745,
+    0.065
+   ],
+   "turn": 62,
+   "lift": 6,
+   "distance": 2.78
+  },
+  "props": [
+   {
+    "kind": "chair",
+    "turn": 180
+   }
+  ],
+  "actors": [
+   {
+    "frames": [
+     {
+      "t": 0,
+      "base": "stand",
+      "set": {
+       "legL": {
+        "ball": [
+         0.13,
+         0,
+         0.5
+        ],
+        "out": 4,
+        "kneeTo": [
+         0.1,
+         0.5,
+         1
+        ]
+       },
+       "legR": {
+        "ball": [
+         -0.13,
+         0,
+         0.5
+        ],
+        "out": 4,
+        "kneeTo": [
+         -0.1,
+         0.5,
+         1
+        ]
+       },
+       "root": {
+        "pos": [
+         0,
+         0.55,
+         0.03
+        ],
+        "rot": [
+         -4,
+         0,
+         0
+        ],
+        "settle": 0.47
+       },
+       "spine": [
+        3,
+        0,
+        0
+       ],
+       "chest": [
+        2,
+        0,
+        0
+       ],
+       "neck": [
+        2,
+        0,
+        0
+       ],
+       "head": [
+        -2,
+        0,
+        0
+       ],
+       "shoulderL": [
+        0,
+        0
+       ],
+       "shoulderR": [
+        0,
+        0
+       ],
+       "jaw": [
+        0,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.115,
+         0.68,
+         0.27
+        ],
+        "at": "palm",
+        "point": [
+         -0.15,
+         -0.21,
+         1
+        ],
+        "palm": [
+         0,
+         -1,
+         -0.1
+        ],
+        "elbowTo": [
+         0.8,
+         -0.4,
+         -0.7
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.115,
+         0.68,
+         0.27
+        ],
+        "at": "palm",
+        "point": [
+         0.15,
+         -0.21,
+         1
+        ],
+        "palm": [
+         0,
+         -1,
+         -0.1
+        ],
+        "elbowTo": [
+         -0.8,
+         -0.4,
+         -0.7
+        ]
+       },
+       "fingersL": [
+        0.15,
+        0
+       ],
+       "fingersR": [
+        0.15,
+        0
+       ]
+      }
+     },
+     {
+      "t": 5,
+      "set": {}
+     },
+     {
+      "t": 7,
+      "set": {
+       "armL": {
+        "hand": [
+         0.12,
+         0.97,
+         0.42
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         1,
+         -0.6,
+         0
+        ],
+        "point": [
+         -0.35,
+         0.3,
+         1
+        ],
+        "palm": [
+         -1,
+         -0.2,
+         0
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.12,
+         0.97,
+         0.42
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         -1,
+         -0.6,
+         0
+        ],
+        "point": [
+         0.35,
+         0.3,
+         1
+        ],
+        "palm": [
+         1,
+         -0.2,
+         0
+        ]
+       }
+      }
+     },
+     {
+      "t": 8.5,
+      "set": {
+       "armL": {
+        "hand": [
+         0.12,
+         1.27,
+         0.33
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         1,
+         -0.6,
+         0
+        ],
+        "point": [
+         -0.35,
+         0.3,
+         1
+        ],
+        "palm": [
+         -1,
+         -0.2,
+         0
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.12,
+         1.27,
+         0.33
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         -1,
+         -0.6,
+         0
+        ],
+        "point": [
+         0.35,
+         0.3,
+         1
+        ],
+        "palm": [
+         1,
+         -0.2,
+         0
+        ]
+       }
+      }
+     },
+     {
+      "t": 10,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.55,
+         0.03
+        ],
+        "rot": [
+         -4,
+         0,
+         0
+        ],
+        "settle": 0.47
+       },
+       "spine": [
+        1,
+        0,
+        0
+       ],
+       "chest": [
+        0,
+        0,
+        0
+       ],
+       "neck": [
+        2,
+        0,
+        0
+       ],
+       "head": [
+        -2,
+        0,
+        0
+       ],
+       "shoulderL": [
+        10,
+        0
+       ],
+       "shoulderR": [
+        10,
+        0
+       ],
+       "jaw": [
+        2,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.05,
+         1.46,
+         0.08
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         1,
+         0,
+         0.35
+        ],
+        "point": [
+         -0.55,
+         0.75,
+         -0.2
+        ],
+        "palm": [
+         -1,
+         -0.6,
+         0.1
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.05,
+         1.46,
+         0.08
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         -1,
+         0,
+         0.35
+        ],
+        "point": [
+         0.55,
+         0.75,
+         -0.2
+        ],
+        "palm": [
+         1,
+         -0.6,
+         0.1
+        ]
+       },
+       "fingersL": [
+        0.65,
+        0
+       ],
+       "fingersR": [
+        0.65,
+        0
+       ]
+      }
+     },
+     {
+      "t": 11.5,
+      "set": {}
+     },
+     {
+      "t": 17,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.55,
+         0.03
+        ],
+        "rot": [
+         -19,
+         0,
+         0
+        ],
+        "settle": 0.47
+       },
+       "spine": [
+        -9,
+        0,
+        0
+       ],
+       "chest": [
+        -14,
+        0,
+        0
+       ],
+       "neck": [
+        -2,
+        0,
+        0
+       ],
+       "head": [
+        -2,
+        0,
+        0
+       ],
+       "shoulderL": [
+        10,
+        0
+       ],
+       "shoulderR": [
+        10,
+        0
+       ],
+       "jaw": [
+        8,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.05,
+         1.325,
+         -0.4
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         1,
+         0,
+         0.35
+        ],
+        "point": [
+         -0.55,
+         0.75,
+         -0.2
+        ],
+        "palm": [
+         -1,
+         -0.6,
+         0.1
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.05,
+         1.325,
+         -0.4
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         -1,
+         0,
+         0.35
+        ],
+        "point": [
+         0.55,
+         0.75,
+         -0.2
+        ],
+        "palm": [
+         1,
+         -0.6,
+         0.1
+        ]
+       }
+      }
+     },
+     {
+      "t": 45,
+      "set": {}
+     },
+     {
+      "t": 49.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.55,
+         0.03
+        ],
+        "rot": [
+         -4,
+         0,
+         0
+        ],
+        "settle": 0.47
+       },
+       "spine": [
+        1,
+        0,
+        0
+       ],
+       "chest": [
+        0,
+        0,
+        0
+       ],
+       "neck": [
+        2,
+        0,
+        0
+       ],
+       "head": [
+        -2,
+        0,
+        0
+       ],
+       "shoulderL": [
+        10,
+        0
+       ],
+       "shoulderR": [
+        10,
+        0
+       ],
+       "jaw": [
+        2,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.05,
+         1.46,
+         0.08
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         1,
+         0,
+         0.35
+        ],
+        "point": [
+         -0.55,
+         0.75,
+         -0.2
+        ],
+        "palm": [
+         -1,
+         -0.6,
+         0.1
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.05,
+         1.46,
+         0.08
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         -1,
+         0,
+         0.35
+        ],
+        "point": [
+         0.55,
+         0.75,
+         -0.2
+        ],
+        "palm": [
+         1,
+         -0.6,
+         0.1
+        ]
+       }
+      }
+     },
+     {
+      "t": 51.3,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.55,
+         0.03
+        ],
+        "rot": [
+         -4,
+         0,
+         0
+        ],
+        "settle": 0.47
+       },
+       "spine": [
+        3,
+        0,
+        0
+       ],
+       "chest": [
+        2,
+        0,
+        0
+       ],
+       "neck": [
+        2,
+        0,
+        0
+       ],
+       "head": [
+        -2,
+        0,
+        0
+       ],
+       "shoulderL": [
+        0,
+        0
+       ],
+       "shoulderR": [
+        0,
+        0
+       ],
+       "jaw": [
+        0,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.12,
+         1,
+         0.42
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         1,
+         -0.6,
+         0
+        ],
+        "point": [
+         -0.35,
+         0.3,
+         1
+        ],
+        "palm": [
+         -1,
+         -0.2,
+         0
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.12,
+         1,
+         0.42
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         -1,
+         -0.6,
+         0
+        ],
+        "point": [
+         0.35,
+         0.3,
+         1
+        ],
+        "palm": [
+         1,
+         -0.2,
+         0
+        ]
+       },
+       "fingersL": [
+        0.3,
+        0
+       ],
+       "fingersR": [
+        0.3,
+        0
+       ]
+      }
+     },
+     {
+      "t": 53.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.55,
+         0.03
+        ],
+        "rot": [
+         -3,
+         0,
+         0
+        ],
+        "settle": 0.47
+       },
+       "spine": [
+        9,
+        0,
+        0
+       ],
+       "chest": [
+        10,
+        0,
+        0
+       ],
+       "neck": [
+        3,
+        0,
+        0
+       ],
+       "head": [
+        1,
+        0,
+        0
+       ],
+       "shoulderL": [
+        0,
+        7
+       ],
+       "shoulderR": [
+        0,
+        7
+       ],
+       "jaw": [
+        0,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.115,
+         0.68,
+         0.27
+        ],
+        "at": "palm",
+        "point": [
+         -0.15,
+         -0.21,
+         1
+        ],
+        "palm": [
+         0,
+         -1,
+         -0.1
+        ],
+        "elbowTo": [
+         0.8,
+         -0.4,
+         -0.7
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.115,
+         0.68,
+         0.27
+        ],
+        "at": "palm",
+        "point": [
+         0.15,
+         -0.21,
+         1
+        ],
+        "palm": [
+         0,
+         -1,
+         -0.1
+        ],
+        "elbowTo": [
+         -0.8,
+         -0.4,
+         -0.7
+        ]
+       },
+       "fingersL": [
+        0.15,
+        0
+       ],
+       "fingersR": [
+        0.15,
+        0
+       ]
+      }
+     },
+     {
+      "t": 57,
+      "set": {}
+     },
+     {
+      "t": 59.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.55,
+         0.03
+        ],
+        "rot": [
+         -4,
+         0,
+         0
+        ],
+        "settle": 0.47
+       },
+       "spine": [
+        3,
+        0,
+        0
+       ],
+       "chest": [
+        2,
+        0,
+        0
+       ],
+       "neck": [
+        2,
+        0,
+        0
+       ],
+       "head": [
+        -2,
+        0,
+        0
+       ],
+       "shoulderL": [
+        0,
+        0
+       ],
+       "shoulderR": [
+        0,
+        0
+       ],
+       "jaw": [
+        0,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 60.5,
+      "set": {}
+     },
+     {
+      "t": 62.3,
+      "set": {
+       "armL": {
+        "hand": [
+         0.12,
+         0.97,
+         0.42
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         1,
+         -0.6,
+         0
+        ],
+        "point": [
+         -0.35,
+         0.3,
+         1
+        ],
+        "palm": [
+         -1,
+         -0.2,
+         0
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.12,
+         0.97,
+         0.42
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         -1,
+         -0.6,
+         0
+        ],
+        "point": [
+         0.35,
+         0.3,
+         1
+        ],
+        "palm": [
+         1,
+         -0.2,
+         0
+        ]
+       }
+      }
+     },
+     {
+      "t": 63.7,
+      "set": {
+       "armL": {
+        "hand": [
+         0.12,
+         1.27,
+         0.33
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         1,
+         -0.6,
+         0
+        ],
+        "point": [
+         -0.35,
+         0.3,
+         1
+        ],
+        "palm": [
+         -1,
+         -0.2,
+         0
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.12,
+         1.27,
+         0.33
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         -1,
+         -0.6,
+         0
+        ],
+        "point": [
+         0.35,
+         0.3,
+         1
+        ],
+        "palm": [
+         1,
+         -0.2,
+         0
+        ]
+       }
+      }
+     },
+     {
+      "t": 65,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.55,
+         0.03
+        ],
+        "rot": [
+         -4,
+         0,
+         0
+        ],
+        "settle": 0.47
+       },
+       "spine": [
+        1,
+        0,
+        0
+       ],
+       "chest": [
+        0,
+        0,
+        0
+       ],
+       "neck": [
+        2,
+        0,
+        0
+       ],
+       "head": [
+        -2,
+        0,
+        0
+       ],
+       "shoulderL": [
+        10,
+        0
+       ],
+       "shoulderR": [
+        10,
+        0
+       ],
+       "jaw": [
+        2,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.05,
+         1.46,
+         0.08
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         1,
+         0,
+         0.35
+        ],
+        "point": [
+         -0.55,
+         0.75,
+         -0.2
+        ],
+        "palm": [
+         -1,
+         -0.6,
+         0.1
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.05,
+         1.46,
+         0.08
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         -1,
+         0,
+         0.35
+        ],
+        "point": [
+         0.55,
+         0.75,
+         -0.2
+        ],
+        "palm": [
+         1,
+         -0.6,
+         0.1
+        ]
+       },
+       "fingersL": [
+        0.65,
+        0
+       ],
+       "fingersR": [
+        0.65,
+        0
+       ]
+      }
+     },
+     {
+      "t": 66,
+      "set": {}
+     },
+     {
+      "t": 71,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.55,
+         0.03
+        ],
+        "rot": [
+         -20.2,
+         0,
+         0
+        ],
+        "settle": 0.47
+       },
+       "spine": [
+        -9.96,
+        0,
+        0
+       ],
+       "chest": [
+        -15.2,
+        0,
+        0
+       ],
+       "neck": [
+        -2.32,
+        0,
+        0
+       ],
+       "head": [
+        -2.08,
+        0,
+        0
+       ],
+       "shoulderL": [
+        10,
+        0
+       ],
+       "shoulderR": [
+        10,
+        0
+       ],
+       "jaw": [
+        8.48,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.05,
+         1.31,
+         -0.415
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         1,
+         0,
+         0.35
+        ],
+        "point": [
+         -0.55,
+         0.75,
+         -0.2
+        ],
+        "palm": [
+         -1,
+         -0.6,
+         0.1
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.05,
+         1.31,
+         -0.415
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         -1,
+         0,
+         0.35
+        ],
+        "point": [
+         0.55,
+         0.75,
+         -0.2
+        ],
+        "palm": [
+         1,
+         -0.6,
+         0.1
+        ]
+       }
+      }
+     },
+     {
+      "t": 79,
+      "set": {}
+     },
+     {
+      "t": 83.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.55,
+         0.03
+        ],
+        "rot": [
+         -4,
+         0,
+         0
+        ],
+        "settle": 0.47
+       },
+       "spine": [
+        1,
+        0,
+        0
+       ],
+       "chest": [
+        0,
+        0,
+        0
+       ],
+       "neck": [
+        2,
+        0,
+        0
+       ],
+       "head": [
+        -2,
+        0,
+        0
+       ],
+       "shoulderL": [
+        10,
+        0
+       ],
+       "shoulderR": [
+        10,
+        0
+       ],
+       "jaw": [
+        2,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.05,
+         1.46,
+         0.08
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         1,
+         0,
+         0.35
+        ],
+        "point": [
+         -0.55,
+         0.75,
+         -0.2
+        ],
+        "palm": [
+         -1,
+         -0.6,
+         0.1
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.05,
+         1.46,
+         0.08
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         -1,
+         0,
+         0.35
+        ],
+        "point": [
+         0.55,
+         0.75,
+         -0.2
+        ],
+        "palm": [
+         1,
+         -0.6,
+         0.1
+        ]
+       }
+      }
+     },
+     {
+      "t": 85.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.55,
+         0.03
+        ],
+        "rot": [
+         -4,
+         0,
+         0
+        ],
+        "settle": 0.47
+       },
+       "spine": [
+        3,
+        0,
+        0
+       ],
+       "chest": [
+        2,
+        0,
+        0
+       ],
+       "neck": [
+        2,
+        0,
+        0
+       ],
+       "head": [
+        -2,
+        0,
+        0
+       ],
+       "shoulderL": [
+        0,
+        0
+       ],
+       "shoulderR": [
+        0,
+        0
+       ],
+       "jaw": [
+        0,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.12,
+         1,
+         0.42
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         1,
+         -0.6,
+         0
+        ],
+        "point": [
+         -0.35,
+         0.3,
+         1
+        ],
+        "palm": [
+         -1,
+         -0.2,
+         0
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.12,
+         1,
+         0.42
+        ],
+        "at": "wrist",
+        "elbowTo": [
+         -1,
+         -0.6,
+         0
+        ],
+        "point": [
+         0.35,
+         0.3,
+         1
+        ],
+        "palm": [
+         1,
+         -0.2,
+         0
+        ]
+       },
+       "fingersL": [
+        0.3,
+        0
+       ],
+       "fingersR": [
+        0.3,
+        0
+       ]
+      }
+     },
+     {
+      "t": 88.3,
+      "set": {
+       "armL": {
+        "hand": [
+         0.115,
+         0.68,
+         0.27
+        ],
+        "at": "palm",
+        "point": [
+         -0.15,
+         -0.21,
+         1
+        ],
+        "palm": [
+         0,
+         -1,
+         -0.1
+        ],
+        "elbowTo": [
+         0.8,
+         -0.4,
+         -0.7
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.115,
+         0.68,
+         0.27
+        ],
+        "at": "palm",
+        "point": [
+         0.15,
+         -0.21,
+         1
+        ],
+        "palm": [
+         0,
+         -1,
+         -0.1
+        ],
+        "elbowTo": [
+         -0.8,
+         -0.4,
+         -0.7
+        ]
+       },
+       "fingersL": [
+        0.15,
+        0
+       ],
+       "fingersR": [
+        0.15,
+        0
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

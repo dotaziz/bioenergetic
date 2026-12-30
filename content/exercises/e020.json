@@ -1,0 +1,992 @@
+{
+ "id": "e020",
+ "number": "20",
+ "title": "Deep crouch",
+ "page": 72,
+ "section": "Legs and feet",
+ "position": "crouching",
+ "seconds": 72,
+ "still": 30,
+ "purpose": "Brings you low to the ground, with your weight over the balls of your feet.",
+ "why": "Folding this low bends your ankles, knees and hips together, and it can show you where they are stiff. Lowen placed it after the standing work as a way of coming nearer to the floor. While you stay low, your breath has room to move down into your belly and lower back.",
+ "feels": [
+  "Work in your thighs, ankles and feet",
+  "A stretch or tightness across your lower back",
+  "Your breath moving low in your body"
+ ],
+ "steps": [
+  "Stand with your feet hip width apart. Keep something steady nearby if you need it.",
+  "Bend your knees slowly and reach your arms ahead of you for balance.",
+  "Go as low as your knees allow. Halfway down is fine.",
+  "Let your heels come up a little. Reach forward and down, like a swimmer on the starting block.",
+  "Stay for a few slow breaths, up to a minute, and let your shoulders be soft.",
+  "Bring your heels down, let your head hang, and slowly roll up."
+ ],
+ "notice": [
+  "Can you sense your breath moving low in your hips?",
+  "Does your lower back feel tight?",
+  "Are your shoulders working harder than they need to?"
+ ],
+ "cautions": [
+  "Skip the deep crouch if you have knee, hip or ankle trouble. Stay high, or do it holding a sturdy chair.",
+  "Come up if you feel pain in a knee. Stiff ankles need time, not force.",
+  "Rise slowly, as your head has been low and you may feel dizzy."
+ ],
+ "cues": [
+  {
+   "at": 0,
+   "say": "Stand easy, feet under your hips."
+  },
+  {
+   "at": 4.3,
+   "say": "Bend your knees and reach your arms ahead."
+  },
+  {
+   "at": 12,
+   "say": "Sink lower, only as far as your knees like."
+  },
+  {
+   "at": 18,
+   "say": "Heels lift a little. Lean forward, as if about to dive."
+  },
+  {
+   "at": 26.5,
+   "say": "Breathe slowly, down into your belly."
+  },
+  {
+   "at": 36,
+   "say": "Let your shoulders go soft."
+  },
+  {
+   "at": 44,
+   "say": "One more slow breath down here."
+  },
+  {
+   "at": 51.5,
+   "say": "Heels down. Lift your hips and let your head hang."
+  },
+  {
+   "at": 61,
+   "say": "Roll up slowly, with soft knees."
+  }
+ ],
+ "clip": {
+  "end": 72,
+  "loopFrom": 0,
+  "camera": {
+   "target": [
+    0,
+    0.79,
+    0.15
+   ],
+   "turn": 55,
+   "lift": 7,
+   "distance": 2.76
+  },
+  "actors": [
+   {
+    "frames": [
+     {
+      "t": 0,
+      "base": "stand",
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.852,
+         -0.065
+        ],
+        "rot": [
+         4,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -3,
+        0,
+        0
+       ],
+       "chest": [
+        0,
+        0,
+        0
+       ],
+       "neck": [
+        2,
+        0,
+        0
+       ],
+       "head": [
+        -1,
+        0,
+        0
+       ],
+       "armL": {
+        "swing": [
+         4,
+         7,
+         10
+        ],
+        "elbow": 14
+       },
+       "armR": {
+        "swing": [
+         4,
+         7,
+         10
+        ],
+        "elbow": 14
+       },
+       "legL": {
+        "ball": [
+         0.12,
+         0,
+         0.12
+        ],
+        "heel": 0,
+        "out": 4,
+        "kneeTo": [
+         0.12,
+         0,
+         1
+        ]
+       },
+       "legR": {
+        "ball": [
+         -0.12,
+         0,
+         0.12
+        ],
+        "heel": 0,
+        "out": 4,
+        "kneeTo": [
+         -0.12,
+         0,
+         1
+        ]
+       },
+       "fingersL": [
+        0.25,
+        0
+       ],
+       "fingersR": [
+        0.25,
+        0
+       ],
+       "tremor": 0,
+       "jaw": [
+        0,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 3,
+      "set": {}
+     },
+     {
+      "t": 8,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.7,
+         -0.17
+        ],
+        "rot": [
+         34,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        8,
+        0,
+        0
+       ],
+       "chest": [
+        6,
+        0,
+        0
+       ],
+       "neck": [
+        4,
+        0,
+        0
+       ],
+       "head": [
+        2,
+        0,
+        0
+       ],
+       "armL": {
+        "swing": [
+         74,
+         6,
+         10
+        ],
+        "elbow": 10
+       },
+       "armR": {
+        "swing": [
+         74,
+         6,
+         10
+        ],
+        "elbow": 10
+       }
+      }
+     },
+     {
+      "t": 12,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.69,
+         -0.165
+        ],
+        "rot": [
+         35,
+         0,
+         0
+        ]
+       }
+      }
+     },
+     {
+      "t": 18,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.54,
+         -0.165
+        ],
+        "rot": [
+         54,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        16,
+        0,
+        0
+       ],
+       "chest": [
+        14,
+        0,
+        0
+       ],
+       "neck": [
+        6,
+        0,
+        0
+       ],
+       "armL": {
+        "swing": [
+         113,
+         5,
+         10
+        ],
+        "elbow": 8
+       },
+       "armR": {
+        "swing": [
+         113,
+         5,
+         10
+        ],
+        "elbow": 8
+       },
+       "legL": {
+        "ball": [
+         0.12,
+         0,
+         0.12
+        ],
+        "heel": 26,
+        "out": 4,
+        "kneeTo": [
+         0.12,
+         0,
+         1
+        ]
+       },
+       "legR": {
+        "ball": [
+         -0.12,
+         0,
+         0.12
+        ],
+        "heel": 26,
+        "out": 4,
+        "kneeTo": [
+         -0.12,
+         0,
+         1
+        ]
+       },
+       "fingersL": [
+        0.1,
+        0.1
+       ],
+       "fingersR": [
+        0.1,
+        0.1
+       ],
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 21.6,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.535,
+         -0.165
+        ],
+        "rot": [
+         54,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        17,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 24,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.547,
+         -0.139
+        ],
+        "rot": [
+         56,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        14,
+        0,
+        0
+       ],
+       "legL": {
+        "ball": [
+         0.12,
+         0,
+         0.12
+        ],
+        "heel": 31,
+        "out": 4,
+        "kneeTo": [
+         0.12,
+         0,
+         1
+        ]
+       },
+       "legR": {
+        "ball": [
+         -0.12,
+         0,
+         0.12
+        ],
+        "heel": 31,
+        "out": 4,
+        "kneeTo": [
+         -0.12,
+         0,
+         1
+        ]
+       }
+      }
+     },
+     {
+      "t": 27.6,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.535,
+         -0.169
+        ],
+        "rot": [
+         54,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        17,
+        0,
+        0
+       ],
+       "legL": {
+        "ball": [
+         0.12,
+         0,
+         0.12
+        ],
+        "heel": 26,
+        "out": 4,
+        "kneeTo": [
+         0.12,
+         0,
+         1
+        ]
+       },
+       "legR": {
+        "ball": [
+         -0.12,
+         0,
+         0.12
+        ],
+        "heel": 26,
+        "out": 4,
+        "kneeTo": [
+         -0.12,
+         0,
+         1
+        ]
+       }
+      }
+     },
+     {
+      "t": 30,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.547,
+         -0.14
+        ],
+        "rot": [
+         56,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        14,
+        0,
+        0
+       ],
+       "legL": {
+        "ball": [
+         0.12,
+         0,
+         0.12
+        ],
+        "heel": 31,
+        "out": 4,
+        "kneeTo": [
+         0.12,
+         0,
+         1
+        ]
+       },
+       "legR": {
+        "ball": [
+         -0.12,
+         0,
+         0.12
+        ],
+        "heel": 31,
+        "out": 4,
+        "kneeTo": [
+         -0.12,
+         0,
+         1
+        ]
+       }
+      }
+     },
+     {
+      "t": 33.6,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.535,
+         -0.163
+        ],
+        "rot": [
+         54,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        17,
+        0,
+        0
+       ],
+       "legL": {
+        "ball": [
+         0.12,
+         0,
+         0.12
+        ],
+        "heel": 26,
+        "out": 4,
+        "kneeTo": [
+         0.12,
+         0,
+         1
+        ]
+       },
+       "legR": {
+        "ball": [
+         -0.12,
+         0,
+         0.12
+        ],
+        "heel": 26,
+        "out": 4,
+        "kneeTo": [
+         -0.12,
+         0,
+         1
+        ]
+       }
+      }
+     },
+     {
+      "t": 36,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.547,
+         -0.145
+        ],
+        "rot": [
+         56,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        14,
+        0,
+        0
+       ],
+       "legL": {
+        "ball": [
+         0.12,
+         0,
+         0.12
+        ],
+        "heel": 31,
+        "out": 4,
+        "kneeTo": [
+         0.12,
+         0,
+         1
+        ]
+       },
+       "legR": {
+        "ball": [
+         -0.12,
+         0,
+         0.12
+        ],
+        "heel": 31,
+        "out": 4,
+        "kneeTo": [
+         -0.12,
+         0,
+         1
+        ]
+       },
+       "tremor": 0.25
+      }
+     },
+     {
+      "t": 39.6,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.535,
+         -0.159
+        ],
+        "rot": [
+         54,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        17,
+        0,
+        0
+       ],
+       "legL": {
+        "ball": [
+         0.12,
+         0,
+         0.12
+        ],
+        "heel": 26,
+        "out": 4,
+        "kneeTo": [
+         0.12,
+         0,
+         1
+        ]
+       },
+       "legR": {
+        "ball": [
+         -0.12,
+         0,
+         0.12
+        ],
+        "heel": 26,
+        "out": 4,
+        "kneeTo": [
+         -0.12,
+         0,
+         1
+        ]
+       }
+      }
+     },
+     {
+      "t": 42,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.547,
+         -0.149
+        ],
+        "rot": [
+         56,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        14,
+        0,
+        0
+       ],
+       "legL": {
+        "ball": [
+         0.12,
+         0,
+         0.12
+        ],
+        "heel": 31,
+        "out": 4,
+        "kneeTo": [
+         0.12,
+         0,
+         1
+        ]
+       },
+       "legR": {
+        "ball": [
+         -0.12,
+         0,
+         0.12
+        ],
+        "heel": 31,
+        "out": 4,
+        "kneeTo": [
+         -0.12,
+         0,
+         1
+        ]
+       }
+      }
+     },
+     {
+      "t": 45.6,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.535,
+         -0.16
+        ],
+        "rot": [
+         54,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        17,
+        0,
+        0
+       ],
+       "legL": {
+        "ball": [
+         0.12,
+         0,
+         0.12
+        ],
+        "heel": 26,
+        "out": 4,
+        "kneeTo": [
+         0.12,
+         0,
+         1
+        ]
+       },
+       "legR": {
+        "ball": [
+         -0.12,
+         0,
+         0.12
+        ],
+        "heel": 26,
+        "out": 4,
+        "kneeTo": [
+         -0.12,
+         0,
+         1
+        ]
+       }
+      }
+     },
+     {
+      "t": 52,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.54,
+         -0.165
+        ],
+        "rot": [
+         54,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        16,
+        0,
+        0
+       ],
+       "tremor": 0
+      }
+     },
+     {
+      "t": 58,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.74,
+         -0.17
+        ],
+        "rot": [
+         70,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        32,
+        0,
+        0
+       ],
+       "chest": [
+        24,
+        0,
+        0
+       ],
+       "neck": [
+        16,
+        0,
+        0
+       ],
+       "head": [
+        10,
+        0,
+        0
+       ],
+       "armL": {
+        "swing": [
+         112,
+         7,
+         10
+        ],
+        "elbow": 42
+       },
+       "armR": {
+        "swing": [
+         112,
+         7,
+         10
+        ],
+        "elbow": 42
+       },
+       "legL": {
+        "ball": [
+         0.12,
+         0,
+         0.12
+        ],
+        "heel": 0,
+        "out": 4,
+        "kneeTo": [
+         0.12,
+         0,
+         1
+        ]
+       },
+       "legR": {
+        "ball": [
+         -0.12,
+         0,
+         0.12
+        ],
+        "heel": 0,
+        "out": 4,
+        "kneeTo": [
+         -0.12,
+         0,
+         1
+        ]
+       }
+      }
+     },
+     {
+      "t": 62,
+      "set": {}
+     },
+     {
+      "t": 66.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8,
+         -0.11
+        ],
+        "rot": [
+         28,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        30,
+        0,
+        0
+       ],
+       "neck": [
+        20,
+        0,
+        0
+       ],
+       "armL": {
+        "swing": [
+         62,
+         4,
+         10
+        ],
+        "elbow": 6
+       },
+       "armR": {
+        "swing": [
+         62,
+         4,
+         10
+        ],
+        "elbow": 6
+       },
+       "jaw": [
+        0,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 71,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.852,
+         -0.065
+        ],
+        "rot": [
+         4,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -3,
+        0,
+        0
+       ],
+       "chest": [
+        0,
+        0,
+        0
+       ],
+       "neck": [
+        2,
+        0,
+        0
+       ],
+       "head": [
+        -1,
+        0,
+        0
+       ],
+       "armL": {
+        "swing": [
+         4,
+         7,
+         10
+        ],
+        "elbow": 14
+       },
+       "armR": {
+        "swing": [
+         4,
+         7,
+         10
+        ],
+        "elbow": 14
+       },
+       "fingersL": [
+        0.25,
+        0
+       ],
+       "fingersR": [
+        0.25,
+        0
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

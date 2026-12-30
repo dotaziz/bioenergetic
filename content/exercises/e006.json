@@ -1,0 +1,699 @@
+{
+ "id": "e006",
+ "number": "6",
+ "title": "Legs up, heels to the sky",
+ "page": 38,
+ "section": "First steps",
+ "position": "lying on your back",
+ "seconds": 80,
+ "purpose": "Lets the trembling in your raised legs wake up a deeper breath.",
+ "why": "Pushing your heels up stretches the backs of your legs, and that stretch often starts a fine trembling. Lowen saw that this trembling can set off a fuller breath without you trying to breathe. The floor holds your back, so your belly is free to move.",
+ "feels": [
+  "A fine shaking in your thighs or calves",
+  "A stretch behind your knees",
+  "Your breath getting fuller by itself"
+ ],
+ "steps": [
+  "Lie on a mat with your knees bent and your arms beside you.",
+  "Bring one knee towards your chest, then the other, and raise both legs.",
+  "Keep your knees slightly bent. Pull your toes towards you and push your heels up.",
+  "Stay for up to a minute. Let your legs tremble and keep your hips on the mat.",
+  "Bend your knees, lower one foot, then the other, and rest."
+ ],
+ "notice": [
+  "Is your belly tight? Can it soften while your hips stay down?",
+  "Does your breath change when your legs tremble?",
+  "How do you breathe once your feet are back on the floor?"
+ ],
+ "cautions": [
+  "Come down whenever you want to. Bend your knees first and lower one foot at a time.",
+  "Bend your knees more if the backs of your legs or your lower back hurt.",
+  "Ask your doctor first if you have glaucoma or uncontrolled high blood pressure."
+ ],
+ "cues": [
+  {
+   "at": 0,
+   "say": "Bring one knee in, then the other."
+  },
+  {
+   "at": 7.4,
+   "say": "Raise your legs, knees a little bent."
+  },
+  {
+   "at": 12.5,
+   "say": "Pull your toes towards you. Push your heels to the sky."
+  },
+  {
+   "at": 21,
+   "say": "Trembling may start. Let it."
+  },
+  {
+   "at": 29,
+   "say": "Keep your hips heavy on the mat, and your belly soft."
+  },
+  {
+   "at": 39,
+   "say": "Your breath may deepen by itself."
+  },
+  {
+   "at": 46,
+   "say": "No trembling is fine too."
+  },
+  {
+   "at": 53,
+   "say": "Now bend your knees, and come down one foot at a time."
+  },
+  {
+   "at": 66,
+   "say": "Rest. How is your breath now?"
+  }
+ ],
+ "equipment": [
+  "Mat"
+ ],
+ "still": 38.0,
+ "clip": {
+  "end": 80,
+  "loopFrom": 0,
+  "camera": {
+   "target": [
+    0,
+    0.46,
+    -0.12
+   ],
+   "turn": 78,
+   "lift": 8,
+   "distance": 2.9
+  },
+  "props": [
+   {
+    "kind": "mat",
+    "pos": [
+     0,
+     0,
+     -0.12
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "frames": [
+     {
+      "t": 0,
+      "base": "lie",
+      "set": {
+       "breath": 0,
+       "jaw": [
+        3,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.285,
+         0.054,
+         0.028
+        ],
+        "at": "palm",
+        "point": [
+         0.1,
+         0.085,
+         1
+        ],
+        "palm": [
+         -0.24,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         0.15,
+         -0.1
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.285,
+         0.054,
+         0.028
+        ],
+        "at": "palm",
+        "point": [
+         -0.1,
+         0.085,
+         1
+        ],
+        "palm": [
+         0.24,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         0.15,
+         -0.1
+        ]
+       },
+       "legL": {
+        "ball": [
+         0.19,
+         0.015,
+         0.52
+        ],
+        "out": 8,
+        "kneeTo": [
+         0,
+         1,
+         0.3
+        ]
+       },
+       "legR": {
+        "ball": [
+         -0.19,
+         0.015,
+         0.52
+        ],
+        "out": 8,
+        "kneeTo": [
+         0,
+         1,
+         0.3
+        ]
+       },
+       "fingersL": [
+        0.025,
+        0.18
+       ],
+       "fingersR": [
+        0.025,
+        0.18
+       ]
+      }
+     },
+     {
+      "t": 2.0,
+      "set": {
+       "breath": 0.3
+      }
+     },
+     {
+      "t": 4.6,
+      "set": {
+       "legL": {
+        "swing": [
+         108,
+         9,
+         0
+        ],
+        "knee": 118,
+        "ankle": 0
+       },
+       "breath": 0.8
+      }
+     },
+     {
+      "t": 5.2,
+      "set": {}
+     },
+     {
+      "t": 7.6,
+      "set": {
+       "legR": {
+        "swing": [
+         108,
+         9,
+         0
+        ],
+        "knee": 118,
+        "ankle": 0
+       },
+       "breath": 0.2
+      }
+     },
+     {
+      "t": 8.2,
+      "set": {}
+     },
+     {
+      "t": 11.4,
+      "set": {
+       "legL": {
+        "swing": [
+         104,
+         7,
+         0
+        ],
+        "knee": 24,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         104,
+         7,
+         0
+        ],
+        "knee": 24,
+        "ankle": -20
+       },
+       "breath": 0.4,
+       "jaw": [
+        6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 13.2,
+      "set": {
+       "legL": {
+        "swing": [
+         103,
+         7,
+         0
+        ],
+        "knee": 22,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         104,
+         7,
+         0
+        ],
+        "knee": 24,
+        "ankle": -19
+       },
+       "breath": 0.55,
+       "tremor": 0.25
+      }
+     },
+     {
+      "t": 14.7,
+      "set": {
+       "legL": {
+        "swing": [
+         105,
+         7,
+         0
+        ],
+        "knee": 27,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         103.5,
+         7,
+         0
+        ],
+        "knee": 25.5,
+        "ankle": -19
+       },
+       "breath": 0.15,
+       "tremor": 0.35
+      }
+     },
+     {
+      "t": 17.1,
+      "set": {
+       "legL": {
+        "swing": [
+         103,
+         7,
+         0
+        ],
+        "knee": 21,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         103.5,
+         7,
+         0
+        ],
+        "knee": 22,
+        "ankle": -19
+       },
+       "breath": 0.7,
+       "tremor": 0.45
+      }
+     },
+     {
+      "t": 20.6,
+      "set": {
+       "legL": {
+        "swing": [
+         104,
+         7,
+         0
+        ],
+        "knee": 25,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         105,
+         7,
+         0
+        ],
+        "knee": 27,
+        "ankle": -19
+       },
+       "breath": 0.1,
+       "tremor": 0.55
+      }
+     },
+     {
+      "t": 23.1,
+      "set": {
+       "legL": {
+        "swing": [
+         104,
+         7,
+         0
+        ],
+        "knee": 20,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         102.5,
+         7,
+         0
+        ],
+        "knee": 18.5,
+        "ankle": -19
+       },
+       "breath": 0.8,
+       "tremor": 0.65
+      }
+     },
+     {
+      "t": 26.9,
+      "set": {
+       "legL": {
+        "swing": [
+         103,
+         7,
+         0
+        ],
+        "knee": 24,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         103.5,
+         7,
+         0
+        ],
+        "knee": 25,
+        "ankle": -19
+       },
+       "breath": 0.05,
+       "tremor": 0.75
+      }
+     },
+     {
+      "t": 29.5,
+      "set": {
+       "legL": {
+        "swing": [
+         105,
+         7,
+         0
+        ],
+        "knee": 21,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         106,
+         7,
+         0
+        ],
+        "knee": 23,
+        "ankle": -19
+       },
+       "breath": 0.9,
+       "tremor": 0.85
+      }
+     },
+     {
+      "t": 33.5,
+      "set": {
+       "legL": {
+        "swing": [
+         104,
+         7,
+         0
+        ],
+        "knee": 25,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         102.5,
+         7,
+         0
+        ],
+        "knee": 23.5,
+        "ankle": -19
+       },
+       "breath": 0,
+       "tremor": 0.85
+      }
+     },
+     {
+      "t": 36.2,
+      "set": {
+       "legL": {
+        "swing": [
+         103,
+         7,
+         0
+        ],
+        "knee": 20,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         103.5,
+         7,
+         0
+        ],
+        "knee": 21,
+        "ankle": -19
+       },
+       "breath": 1,
+       "tremor": 0.85
+      }
+     },
+     {
+      "t": 40.3,
+      "set": {
+       "legL": {
+        "swing": [
+         104,
+         7,
+         0
+        ],
+        "knee": 24,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         105,
+         7,
+         0
+        ],
+        "knee": 26,
+        "ankle": -19
+       },
+       "breath": 0,
+       "tremor": 0.85
+      }
+     },
+     {
+      "t": 43.0,
+      "set": {
+       "legL": {
+        "swing": [
+         104,
+         7,
+         0
+        ],
+        "knee": 21,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         102.5,
+         7,
+         0
+        ],
+        "knee": 19.5,
+        "ankle": -19
+       },
+       "breath": 1,
+       "tremor": 0.85
+      }
+     },
+     {
+      "t": 47.2,
+      "set": {
+       "legL": {
+        "swing": [
+         103,
+         7,
+         0
+        ],
+        "knee": 24,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         103.5,
+         7,
+         0
+        ],
+        "knee": 25,
+        "ankle": -19
+       },
+       "breath": 0,
+       "tremor": 0.85
+      }
+     },
+     {
+      "t": 50.0,
+      "set": {
+       "legL": {
+        "swing": [
+         104,
+         7,
+         0
+        ],
+        "knee": 22,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         105,
+         7,
+         0
+        ],
+        "knee": 24,
+        "ankle": -19
+       },
+       "breath": 1,
+       "tremor": 0.85
+      }
+     },
+     {
+      "t": 52.7,
+      "set": {
+       "breath": 0.3,
+       "tremor": 0.2
+      }
+     },
+     {
+      "t": 55.0,
+      "set": {
+       "legL": {
+        "swing": [
+         108,
+         9,
+         0
+        ],
+        "knee": 118,
+        "ankle": 0
+       },
+       "legR": {
+        "swing": [
+         108,
+         9,
+         0
+        ],
+        "knee": 118,
+        "ankle": 0
+       },
+       "tremor": 0
+      }
+     },
+     {
+      "t": 55.6,
+      "set": {}
+     },
+     {
+      "t": 58.2,
+      "set": {
+       "legL": {
+        "ball": [
+         0.19,
+         0.015,
+         0.52
+        ],
+        "out": 8,
+        "kneeTo": [
+         0,
+         1,
+         0.3
+        ]
+       }
+      }
+     },
+     {
+      "t": 58.8,
+      "set": {}
+     },
+     {
+      "t": 61.4,
+      "set": {
+       "legR": {
+        "ball": [
+         -0.19,
+         0.015,
+         0.52
+        ],
+        "out": 8,
+        "kneeTo": [
+         0,
+         1,
+         0.3
+        ]
+       }
+      }
+     },
+     {
+      "t": 63.4,
+      "set": {
+       "breath": 1
+      }
+     },
+     {
+      "t": 67.4,
+      "set": {
+       "breath": 0
+      }
+     },
+     {
+      "t": 70.0,
+      "set": {
+       "breath": 0.9
+      }
+     },
+     {
+      "t": 80,
+      "set": {
+       "breath": 0,
+       "jaw": [
+        3,
+        0,
+        0
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

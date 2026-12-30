@@ -1,0 +1,810 @@
+{
+ "id": "e005a",
+ "number": "5-A",
+ "title": "Rocking with the breath",
+ "page": 37,
+ "section": "First steps",
+ "position": "lying on your back",
+ "seconds": 70,
+ "purpose": "Joins a small rocking of your pelvis to your breath, so both can move more freely.",
+ "why": "Lowen saw that the pelvis moves with each breath in a relaxed body, a little back as air comes in and a little forward as it leaves. Many of us hold it still. Rocking it gently helps your belly move more and may let your breath go deeper.",
+ "feels": [
+  "Your lower back lifting a little, then settling into the mat",
+  "More movement in your belly",
+  "Light tingling in your hands or face"
+ ],
+ "steps": [
+  "Lie on a mat with your knees bent and your feet flat, about 40 cm apart.",
+  "Rest your arms beside you and let your mouth open a little.",
+  "Breathe in, let your belly rise and tip your pelvis back. Your lower back lifts slightly.",
+  "Breathe out and tip your pelvis forward. Your lower back settles into the mat.",
+  "Keep the rocking small and slow for about a minute, then lie still."
+ ],
+ "notice": [
+  "Does your belly move more when your pelvis joins in?",
+  "Can your legs and shoulders stay loose?",
+  "Which way does your pelvis tip more easily?"
+ ],
+ "cautions": [
+  "If your hands or face tingle strongly or your hands cramp, stop and breathe normally until it passes.",
+  "Keep the rocking small. Stop if your lower back hurts."
+ ],
+ "cues": [
+  {
+   "at": 0,
+   "say": "Lie back, knees bent, arms resting beside you."
+  },
+  {
+   "at": 5.6,
+   "say": "Breathe in, and let your lower back lift a little."
+  },
+  {
+   "at": 14.6,
+   "say": "Out, and it sinks back down."
+  },
+  {
+   "at": 18.8,
+   "say": "In, belly full."
+  },
+  {
+   "at": 21.6,
+   "say": "Out, belly soft."
+  },
+  {
+   "at": 32,
+   "say": "Keep it small. Your hips stay on the mat."
+  },
+  {
+   "at": 43,
+   "say": "Let your breath lead, and your pelvis follow."
+  },
+  {
+   "at": 54,
+   "say": "If your hands tingle strongly, stop and breathe normally."
+  },
+  {
+   "at": 63,
+   "say": "Now let the rocking fade, and rest."
+  }
+ ],
+ "equipment": [
+  "Mat"
+ ],
+ "still": 32.0,
+ "clip": {
+  "end": 70,
+  "loopFrom": 0,
+  "camera": {
+   "target": [
+    0,
+    0.22,
+    -0.09
+   ],
+   "turn": 84,
+   "lift": 9,
+   "distance": 2.48
+  },
+  "props": [
+   {
+    "kind": "mat",
+    "pos": [
+     0,
+     0,
+     -0.12
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "frames": [
+     {
+      "t": 0,
+      "base": "lie",
+      "set": {
+       "breath": 0,
+       "jaw": [
+        4,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.285,
+         0.054,
+         0.028
+        ],
+        "at": "palm",
+        "point": [
+         0.1,
+         0.085,
+         1
+        ],
+        "palm": [
+         -0.24,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         0.15,
+         -0.1
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.285,
+         0.054,
+         0.028
+        ],
+        "at": "palm",
+        "point": [
+         -0.1,
+         0.085,
+         1
+        ],
+        "palm": [
+         0.24,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         0.15,
+         -0.1
+        ]
+       },
+       "root": {
+        "pos": [
+         0,
+         0.11,
+         0
+        ],
+        "rot": [
+         -90,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        2.0,
+        0,
+        0
+       ],
+       "chest": [
+        0.0,
+        0,
+        0
+       ],
+       "fingersL": [
+        0.025,
+        0.18
+       ],
+       "fingersR": [
+        0.025,
+        0.18
+       ]
+      }
+     },
+     {
+      "t": 3,
+      "set": {}
+     },
+     {
+      "t": 6.0,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.11,
+         0
+        ],
+        "rot": [
+         -90,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        2.0,
+        0,
+        0
+       ],
+       "chest": [
+        0.0,
+        0,
+        0
+       ],
+       "breath": 0
+      }
+     },
+     {
+      "t": 8.7,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.11,
+         0
+        ],
+        "rot": [
+         -84.6,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        -4.75,
+        0,
+        0
+       ],
+       "chest": [
+        1.35,
+        0,
+        0
+       ],
+       "breath": 0.78,
+       "jaw": [
+        7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 12.3,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.11,
+         0
+        ],
+        "rot": [
+         -94.4,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        6.8,
+        0,
+        0
+       ],
+       "chest": [
+        -1.6,
+        0,
+        0
+       ],
+       "breath": 0,
+       "jaw": [
+        9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 15.1,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.11,
+         0
+        ],
+        "rot": [
+         -81.6,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        -8.5,
+        0,
+        0
+       ],
+       "chest": [
+        2.1,
+        0,
+        0
+       ],
+       "breath": 0.88,
+       "jaw": [
+        7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 18.9,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.11,
+         0
+        ],
+        "rot": [
+         -97.15,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        9.8,
+        0,
+        0
+       ],
+       "chest": [
+        -2.6,
+        0,
+        0
+       ],
+       "breath": 0,
+       "jaw": [
+        9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 21.8,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.11,
+         0
+        ],
+        "rot": [
+         -78,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        -13.0,
+        0,
+        0
+       ],
+       "chest": [
+        3.0,
+        0,
+        0
+       ],
+       "breath": 1.0,
+       "jaw": [
+        7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 25.8,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.11,
+         0
+        ],
+        "rot": [
+         -99.9,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        12.8,
+        0,
+        0
+       ],
+       "chest": [
+        -3.6,
+        0,
+        0
+       ],
+       "breath": 0,
+       "jaw": [
+        9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 28.6,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.11,
+         0
+        ],
+        "rot": [
+         -78.96,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        -11.8,
+        0,
+        0
+       ],
+       "chest": [
+        2.76,
+        0,
+        0
+       ],
+       "breath": 0.97,
+       "jaw": [
+        7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 32.7,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.11,
+         0
+        ],
+        "rot": [
+         -101.0,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        14.0,
+        0,
+        0
+       ],
+       "chest": [
+        -4.0,
+        0,
+        0
+       ],
+       "breath": 0,
+       "jaw": [
+        9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 35.7,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.11,
+         0
+        ],
+        "rot": [
+         -78,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        -13.0,
+        0,
+        0
+       ],
+       "chest": [
+        3.0,
+        0,
+        0
+       ],
+       "breath": 1.0,
+       "jaw": [
+        7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 39.6,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.11,
+         0
+        ],
+        "rot": [
+         -100.45,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        13.4,
+        0,
+        0
+       ],
+       "chest": [
+        -3.8,
+        0,
+        0
+       ],
+       "breath": 0,
+       "jaw": [
+        9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 42.4,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.11,
+         0
+        ],
+        "rot": [
+         -78.6,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        -12.25,
+        0,
+        0
+       ],
+       "chest": [
+        2.85,
+        0,
+        0
+       ],
+       "breath": 0.98,
+       "jaw": [
+        7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 46.6,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.11,
+         0
+        ],
+        "rot": [
+         -101.0,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        14.0,
+        0,
+        0
+       ],
+       "chest": [
+        -4.0,
+        0,
+        0
+       ],
+       "breath": 0,
+       "jaw": [
+        9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 49.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.11,
+         0
+        ],
+        "rot": [
+         -78,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        -13.0,
+        0,
+        0
+       ],
+       "chest": [
+        3.0,
+        0,
+        0
+       ],
+       "breath": 1.0,
+       "jaw": [
+        7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 53.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.11,
+         0
+        ],
+        "rot": [
+         -99.9,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        12.8,
+        0,
+        0
+       ],
+       "chest": [
+        -3.6,
+        0,
+        0
+       ],
+       "breath": 0,
+       "jaw": [
+        9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 56.2,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.11,
+         0
+        ],
+        "rot": [
+         -79.2,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        -11.5,
+        0,
+        0
+       ],
+       "chest": [
+        2.7,
+        0,
+        0
+       ],
+       "breath": 0.96,
+       "jaw": [
+        7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 60.1,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.11,
+         0
+        ],
+        "rot": [
+         -100.45,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        13.4,
+        0,
+        0
+       ],
+       "chest": [
+        -3.8,
+        0,
+        0
+       ],
+       "breath": 0,
+       "jaw": [
+        9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 63.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.11,
+         0
+        ],
+        "rot": [
+         -90,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        2.0,
+        0,
+        0
+       ],
+       "chest": [
+        0.0,
+        0,
+        0
+       ],
+       "breath": 0.5,
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 70,
+      "set": {
+       "breath": 0
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

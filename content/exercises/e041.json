@@ -1,0 +1,10423 @@
+{
+ "id": "e041",
+ "number": "41",
+ "title": "Flying",
+ "page": 89,
+ "section": "Arms and shoulders",
+ "position": "standing",
+ "seconds": 66,
+ "purpose": "Opens your arms into wings and lets your shoulders and chest move freely.",
+ "why": "Flapping with long arms brings in the shoulder blades, ribs and back, which can stay still for most of a day. Leaning forward puts your weight into your legs, so your arms can be light. There is some play in it too. Lowen valued movement that has feeling in it, and pretending to fly can bring some out.",
+ "feels": [
+  "Warm, tired shoulders",
+  "Your shoulder blades gliding",
+  "Lightness or an urge to laugh",
+  "Tingling arms when you rest"
+ ],
+ "steps": [
+  "Stand with your feet parallel, knees soft and weight over the balls of your feet.",
+  "Stretch both arms out wide to the sides.",
+  "Flap them slowly up and down. Keep them out to the sides, long but not stiff.",
+  "Bend forward a little from your hips and let the flapping grow quicker, like a bird about to leave the ground.",
+  "When you have had enough, let your arms drop and rest."
+ ],
+ "notice": [
+  "Do your shoulder blades join in?",
+  "Are you holding your breath as you speed up?",
+  "How do your arms feel once they hang?"
+ ],
+ "cautions": [
+  "Make the flaps smaller or slower if your shoulders pinch.",
+  "Keep your knees soft and your heels down so you do not tip forward.",
+  "Come up slowly if you feel dizzy, and leave clear space on both sides."
+ ],
+ "still": 34.16,
+ "cues": [
+  {
+   "at": 0,
+   "say": "Stand with soft knees, weight a little forward."
+  },
+  {
+   "at": 5.3,
+   "say": "Stretch your arms out wide."
+  },
+  {
+   "at": 9.3,
+   "say": "Flap slowly, up and down."
+  },
+  {
+   "at": 14.5,
+   "say": "Long arms, soft elbows."
+  },
+  {
+   "at": 19.3,
+   "say": "Now lean forward a little."
+  },
+  {
+   "at": 26,
+   "say": "Flap a bit quicker. Keep breathing."
+  },
+  {
+   "at": 34.5,
+   "say": "Quicker, like a bird about to take off."
+  },
+  {
+   "at": 45.3,
+   "say": "Let your arms fall."
+  },
+  {
+   "at": 49.1,
+   "say": "Come up slowly and rest."
+  },
+  {
+   "at": 56.1,
+   "say": "Feel your arms and shoulders."
+  }
+ ],
+ "clip": {
+  "end": 66,
+  "loopFrom": 0,
+  "camera": {
+   "target": [
+    0,
+    0.845,
+    0.08
+   ],
+   "turn": 28,
+   "lift": 6,
+   "distance": 2.96
+  },
+  "actors": [
+   {
+    "frames": [
+     {
+      "t": 0.0,
+      "base": "stand",
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.868,
+         -0.06
+        ],
+        "rot": [
+         3,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -3,
+        0,
+        0
+       ],
+       "chest": [
+        0,
+        0,
+        0
+       ],
+       "neck": [
+        2,
+        0,
+        0
+       ],
+       "head": [
+        -2,
+        0,
+        0
+       ],
+       "shoulderL": [
+        0,
+        0
+       ],
+       "armL": {
+        "swing": [
+         4,
+         6.8,
+         9.6
+        ],
+        "elbow": 14
+       },
+       "fingersL": [
+        0.25,
+        0
+       ],
+       "shoulderR": [
+        0,
+        0
+       ],
+       "armR": {
+        "swing": [
+         4,
+         6.8,
+         9.6
+        ],
+        "elbow": 14
+       },
+       "fingersR": [
+        0.25,
+        0
+       ],
+       "jaw": [
+        0,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0,
+        "showTeeth": 0
+       },
+       "tremor": 0,
+       "legL": {
+        "ball": [
+         0.1,
+         0,
+         0.12
+        ],
+        "out": 0
+       },
+       "legR": {
+        "ball": [
+         -0.1,
+         0,
+         0.12
+        ],
+        "out": 0
+       }
+      }
+     },
+     {
+      "t": 1.85,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8676,
+         -0.0582
+        ],
+        "rot": [
+         3.3,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -3.2,
+        0,
+        0
+       ],
+       "neck": [
+        1.9,
+        0,
+        0
+       ],
+       "head": [
+        -2.1,
+        0,
+        0
+       ]
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 2.65,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.864,
+         -0.0438
+        ],
+        "rot": [
+         5.3,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -4.8,
+        0,
+        0
+       ],
+       "chest": [
+        0.3,
+        0,
+        0
+       ],
+       "neck": [
+        1.5,
+        0,
+        0
+       ],
+       "head": [
+        -2.5,
+        0,
+        0
+       ]
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 4.25,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8539,
+         -0.0036
+        ],
+        "rot": [
+         10.9,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -9.2,
+        0,
+        0
+       ],
+       "chest": [
+        0.9,
+        0,
+        0
+       ],
+       "neck": [
+        0.2,
+        0,
+        0
+       ],
+       "head": [
+        -3.8,
+        0,
+        0
+       ]
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 4.95,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.852,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -10,
+        0,
+        0
+       ],
+       "chest": [
+        1,
+        0,
+        0
+       ],
+       "neck": [
+        0,
+        0,
+        0
+       ],
+       "head": [
+        -4,
+        0,
+        0
+       ]
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 5.75,
+      "set": {
+       "shoulderL": [
+        0.5,
+        -0.2
+       ],
+       "armL": {
+        "swing": [
+         4.4,
+         14.4,
+         8.5
+        ],
+        "elbow": 13.1
+       },
+       "fingersL": [
+        0.23,
+        0.04
+       ],
+       "shoulderR": [
+        0.5,
+        -0.2
+       ],
+       "armR": {
+        "swing": [
+         4.4,
+         14.4,
+         8.5
+        ],
+        "elbow": 13.1
+       },
+       "fingersR": [
+        0.23,
+        0.04
+       ]
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 6.45,
+      "set": {
+       "shoulderL": [
+        1.5,
+        -0.7
+       ],
+       "armL": {
+        "swing": [
+         5.1,
+         36.6,
+         6.4
+        ],
+        "elbow": 11
+       },
+       "fingersL": [
+        0.19,
+        0.11
+       ],
+       "shoulderR": [
+        1.5,
+        -0.7
+       ],
+       "armR": {
+        "swing": [
+         5.1,
+         36.6,
+         6.4
+        ],
+        "elbow": 11
+       },
+       "fingersR": [
+        0.19,
+        0.11
+       ]
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 7.45,
+      "set": {
+       "shoulderL": [
+        3.1,
+        -1.6
+       ],
+       "armL": {
+        "swing": [
+         4.3,
+         78.7,
+         5.7
+        ],
+        "elbow": 7.7
+       },
+       "fingersL": [
+        0.13,
+        0.24
+       ],
+       "shoulderR": [
+        3.1,
+        -1.6
+       ],
+       "armR": {
+        "swing": [
+         4.3,
+         78.7,
+         5.7
+        ],
+        "elbow": 7.7
+       },
+       "fingersR": [
+        0.13,
+        0.24
+       ]
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 8.2,
+      "set": {
+       "shoulderL": [
+        3.9,
+        -2
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         92.8,
+         6.7
+        ],
+        "elbow": 6.2
+       },
+       "fingersL": [
+        0.1,
+        0.29
+       ],
+       "shoulderR": [
+        3.9,
+        -2
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         92.8,
+         6.7
+        ],
+        "elbow": 6.2
+       },
+       "fingersR": [
+        0.1,
+        0.29
+       ]
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 9.6,
+      "set": {
+       "shoulderL": [
+        4.1,
+        -2
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         94.4,
+         6.8
+        ],
+        "elbow": 6.4,
+        "wrist": [
+         0.7,
+         0
+        ]
+       },
+       "fingersL": [
+        0.1,
+        0.3
+       ],
+       "shoulderR": [
+        4.1,
+        -2
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         94.4,
+         6.8
+        ],
+        "elbow": 6.4,
+        "wrist": [
+         0.7,
+         0
+        ]
+       },
+       "fingersR": [
+        0.1,
+        0.3
+       ]
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 10.2,
+      "set": {
+       "shoulderL": [
+        8.3,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         106.9,
+         6.5
+        ],
+        "elbow": 13.7,
+        "wrist": [
+         15.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        8.3,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         105.5,
+         6.6
+        ],
+        "elbow": 13.7,
+        "wrist": [
+         15.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 10.75,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8553,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        13.5,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         119.6,
+         5.9
+        ],
+        "elbow": 11.9,
+        "wrist": [
+         13.2,
+         0
+        ]
+       },
+       "shoulderR": [
+        13.5,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         118,
+         6
+        ],
+        "elbow": 11.9,
+        "wrist": [
+         13.2,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 11.15,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.858,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        16,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         125.3,
+         5.6
+        ],
+        "elbow": 9.1,
+        "wrist": [
+         8.1,
+         0
+        ]
+       },
+       "shoulderR": [
+        16,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         123.8,
+         5.7
+        ],
+        "elbow": 9.1,
+        "wrist": [
+         8.1,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 11.4,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8572,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        13.9,
+        -0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         120.5,
+         4.3
+        ],
+        "elbow": 7.6,
+        "wrist": [
+         1.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        13.9,
+        -0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         119,
+         4.4
+        ],
+        "elbow": 7.6,
+        "wrist": [
+         1.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 11.85,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8534,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        5.3,
+        -0.2
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         98.1,
+         -1.9
+        ],
+        "elbow": 5.3,
+        "wrist": [
+         -13.9,
+         0
+        ]
+       },
+       "shoulderR": [
+        5.3,
+        -0.2
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         96.6,
+         -1.9
+        ],
+        "elbow": 5.3,
+        "wrist": [
+         -13.9,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 12.15,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8509,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        1.9,
+        0.2
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         85.6,
+         -2.9
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        1.9,
+        0.2
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         84.1,
+         -2.9
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 12.85,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8445,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.7,
+        0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         56.1,
+         -2.4
+        ],
+        "elbow": 7.2,
+        "wrist": [
+         -7,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.7,
+        0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         54.6,
+         -2.3
+        ],
+        "elbow": 7.2,
+        "wrist": [
+         -7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 13.1,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8441,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.8,
+        1
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         54.8,
+         -2.2
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.6,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.8,
+        1
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         53.3,
+         -2.1
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.6,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 13.35,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8461,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        0.2,
+        0.3
+       ],
+       "armL": {
+        "swing": [
+         3.7,
+         69.4,
+         0.4
+        ],
+        "elbow": 10.5,
+        "wrist": [
+         4.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        0.2,
+        0.3
+       ],
+       "armR": {
+        "swing": [
+         3.8,
+         68.7,
+         0.4
+        ],
+        "elbow": 10.5,
+        "wrist": [
+         4.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 13.7,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8505,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        6.9,
+        -0.8
+       ],
+       "armL": {
+        "swing": [
+         3.6,
+         100.5,
+         5.9
+        ],
+        "elbow": 13.6,
+        "wrist": [
+         14.6,
+         0
+        ]
+       },
+       "shoulderR": [
+        6.9,
+        -0.8
+       ],
+       "armR": {
+        "swing": [
+         3.6,
+         101.7,
+         5.9
+        ],
+        "elbow": 13.6,
+        "wrist": [
+         14.6,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 14.05,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8539,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        11.3,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         112.3,
+         6.3
+        ],
+        "elbow": 13.4,
+        "wrist": [
+         15.3,
+         0
+        ]
+       },
+       "shoulderR": [
+        11.3,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         113.6,
+         6.3
+        ],
+        "elbow": 13.4,
+        "wrist": [
+         15.3,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 14.55,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8578,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.8,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         121.5,
+         5.8
+        ],
+        "elbow": 9.7,
+        "wrist": [
+         9.6,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.8,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         122.8,
+         5.7
+        ],
+        "elbow": 9.7,
+        "wrist": [
+         9.6,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 14.8,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8577,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.2,
+        -0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         120.1,
+         5.3
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         4.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.2,
+        -0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         121.4,
+         5.2
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         4.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 15.35,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8531,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        4.7,
+        -0.2
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         94.7,
+         -2.2
+        ],
+        "elbow": 5.2,
+        "wrist": [
+         -14.6,
+         0
+        ]
+       },
+       "shoulderR": [
+        4.7,
+        -0.2
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         96.1,
+         -2.2
+        ],
+        "elbow": 5.2,
+        "wrist": [
+         -14.6,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 15.7,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8499,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        1,
+        0.3
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         80.3,
+         -2.8
+        ],
+        "elbow": 5.2,
+        "wrist": [
+         -15,
+         0
+        ]
+       },
+       "shoulderR": [
+        1,
+        0.3
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         81.6,
+         -2.8
+        ],
+        "elbow": 5.2,
+        "wrist": [
+         -15,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 16.25,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8445,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.7,
+        0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         57.8,
+         -2.4
+        ],
+        "elbow": 7.2,
+        "wrist": [
+         -7.2,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.7,
+        0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         59.1,
+         -2.5
+        ],
+        "elbow": 7.2,
+        "wrist": [
+         -7.2,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 16.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8441,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.8,
+        1
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         56.6,
+         -2.2
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.5,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.8,
+        1
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         58,
+         -2.2
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.5,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 16.7,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8458,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -0.2,
+        0.4
+       ],
+       "armL": {
+        "swing": [
+         3.7,
+         68.1,
+         0
+        ],
+        "elbow": 10.3,
+        "wrist": [
+         3.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        -0.2,
+        0.4
+       ],
+       "armR": {
+        "swing": [
+         3.7,
+         70.3,
+         0
+        ],
+        "elbow": 10.3,
+        "wrist": [
+         3.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 17.05,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8506,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        7,
+        -0.8
+       ],
+       "armL": {
+        "swing": [
+         3.6,
+         99.6,
+         6
+        ],
+        "elbow": 13.6,
+        "wrist": [
+         14.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        7,
+        -0.8
+       ],
+       "armR": {
+        "swing": [
+         3.6,
+         104.1,
+         5.9
+        ],
+        "elbow": 13.6,
+        "wrist": [
+         14.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 17.4,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8543,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        11.7,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         111.5,
+         6.4
+        ],
+        "elbow": 13.2,
+        "wrist": [
+         15.1,
+         0
+        ]
+       },
+       "shoulderR": [
+        11.7,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         116,
+         6.1
+        ],
+        "elbow": 13.2,
+        "wrist": [
+         15.1,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 17.85,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8579,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.9,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         119.9,
+         5.9
+        ],
+        "elbow": 9.5,
+        "wrist": [
+         9.3,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.9,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         124.5,
+         5.6
+        ],
+        "elbow": 9.5,
+        "wrist": [
+         9.3,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 18.05,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8577,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.2,
+        -0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         118.5,
+         5.4
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         5,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.2,
+        -0.9
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         123.1,
+         5.2
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         5,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 18.45,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8542,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        6.9,
+        -0.3
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         98.7,
+         -0.8
+        ],
+        "elbow": 5.6,
+        "wrist": [
+         -11.6,
+         0
+        ]
+       },
+       "shoulderR": [
+        6.9,
+        -0.3
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         103.3,
+         -0.8
+        ],
+        "elbow": 5.6,
+        "wrist": [
+         -11.6,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 18.65,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8522,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        3.2,
+        0
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         88.5,
+         -2.8
+        ],
+        "elbow": 5,
+        "wrist": [
+         -16,
+         0
+        ]
+       },
+       "shoulderR": [
+        3.2,
+        0
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         93.1,
+         -2.8
+        ],
+        "elbow": 5,
+        "wrist": [
+         -16,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 19.15,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8466,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -1.4,
+        0.7
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         64.5,
+         -2.6
+        ],
+        "elbow": 6.1,
+        "wrist": [
+         -11.3,
+         0
+        ]
+       },
+       "shoulderR": [
+        -1.4,
+        0.7
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         69,
+         -2.7
+        ],
+        "elbow": 6.1,
+        "wrist": [
+         -11.3,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 19.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.844,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -3,
+        1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         53.9,
+         -2.3
+        ],
+        "elbow": 7.8,
+        "wrist": [
+         -4.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        -3,
+        1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         58.5,
+         -2.4
+        ],
+        "elbow": 7.8,
+        "wrist": [
+         -4.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 19.7,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8442,
+         0.0017
+        ],
+        "rot": [
+         12.7,
+         0,
+         0
+        ]
+       },
+       "chest": [
+        0.9,
+        0,
+        0
+       ],
+       "neck": [
+        -0.2,
+        0,
+        0
+       ],
+       "head": [
+        -4.2,
+        0,
+        0
+       ],
+       "shoulderL": [
+        -1.7,
+        0.7
+       ],
+       "armL": {
+        "swing": [
+         3.6,
+         59.5,
+         -1.3
+        ],
+        "elbow": 9.3,
+        "wrist": [
+         0.6,
+         0
+        ]
+       },
+       "shoulderR": [
+        -1.7,
+        0.7
+       ],
+       "armR": {
+        "swing": [
+         3.6,
+         64,
+         -1.4
+        ],
+        "elbow": 9.3,
+        "wrist": [
+         0.6,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 20.1,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8463,
+         -0.0111
+        ],
+        "rot": [
+         16.8,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -9.8,
+        0,
+        0
+       ],
+       "chest": [
+        0.1,
+        0,
+        0
+       ],
+       "neck": [
+        -1.4,
+        0,
+        0
+       ],
+       "head": [
+        -5.4,
+        0,
+        0
+       ],
+       "shoulderL": [
+        6.9,
+        -0.8
+       ],
+       "armL": {
+        "swing": [
+         3.6,
+         99.2,
+         6
+        ],
+        "elbow": 13.6,
+        "wrist": [
+         14.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        6.9,
+        -0.8
+       ],
+       "armR": {
+        "swing": [
+         3.6,
+         103.4,
+         5.9
+        ],
+        "elbow": 13.6,
+        "wrist": [
+         14.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 20.4,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8486,
+         -0.0125
+        ],
+        "rot": [
+         17.2,
+         0,
+         0
+        ]
+       },
+       "chest": [
+        0,
+        0,
+        0
+       ],
+       "neck": [
+        -1.5,
+        0,
+        0
+       ],
+       "head": [
+        -5.5,
+        0,
+        0
+       ],
+       "shoulderL": [
+        11.5,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         112.2,
+         6.3
+        ],
+        "elbow": 13.3,
+        "wrist": [
+         15.2,
+         0
+        ]
+       },
+       "shoulderR": [
+        11.5,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         116.1,
+         6.1
+        ],
+        "elbow": 13.3,
+        "wrist": [
+         15.2,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 20.8,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8528,
+         -0.0125
+        ],
+        "rot": [
+         17.2,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.8,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         122.9,
+         5.7
+        ],
+        "elbow": 9.7,
+        "wrist": [
+         9.6,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.8,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         127,
+         5.5
+        ],
+        "elbow": 9.7,
+        "wrist": [
+         9.6,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 21.0,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8527,
+         -0.0125
+        ],
+        "rot": [
+         17.2,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.2,
+        -0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         121.6,
+         5.2
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         4.9,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.2,
+        -0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         125.7,
+         5
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         4.9,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 21.35,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8493,
+         -0.0125
+        ],
+        "rot": [
+         17.2,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        7.1,
+        -0.4
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         100.7,
+         -0.6
+        ],
+        "elbow": 5.6,
+        "wrist": [
+         -11.2,
+         0
+        ]
+       },
+       "shoulderR": [
+        7.1,
+        -0.4
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         104.8,
+         -0.6
+        ],
+        "elbow": 5.6,
+        "wrist": [
+         -11.2,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 21.55,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8471,
+         -0.0125
+        ],
+        "rot": [
+         17.2,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        3.1,
+        0
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         88.4,
+         -2.9
+        ],
+        "elbow": 5,
+        "wrist": [
+         -16,
+         0
+        ]
+       },
+       "shoulderR": [
+        3.1,
+        0
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         92.5,
+         -2.9
+        ],
+        "elbow": 5,
+        "wrist": [
+         -16,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 22.0,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8414,
+         -0.0125
+        ],
+        "rot": [
+         17.2,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -1.5,
+        0.7
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         61.9,
+         -2.5
+        ],
+        "elbow": 6.2,
+        "wrist": [
+         -11.1,
+         0
+        ]
+       },
+       "shoulderR": [
+        -1.5,
+        0.7
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         65.8,
+         -2.6
+        ],
+        "elbow": 6.2,
+        "wrist": [
+         -11.1,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 22.3,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.839,
+         -0.0125
+        ],
+        "rot": [
+         17.2,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -3,
+        1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         50.7,
+         -2.2
+        ],
+        "elbow": 7.8,
+        "wrist": [
+         -4.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        -3,
+        1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         54.8,
+         -2.3
+        ],
+        "elbow": 7.8,
+        "wrist": [
+         -4.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 22.45,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8391,
+         -0.0138
+        ],
+        "rot": [
+         17.7,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -9.7,
+        0,
+        0
+       ],
+       "chest": [
+        -0.1,
+        0,
+        0
+       ],
+       "neck": [
+        -1.6,
+        0,
+        0
+       ],
+       "head": [
+        -5.6,
+        0,
+        0
+       ],
+       "shoulderL": [
+        -2.3,
+        0.8
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         54,
+         -1.7
+        ],
+        "elbow": 8.9,
+        "wrist": [
+         -0.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.3,
+        0.8
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         58,
+         -1.8
+        ],
+        "elbow": 8.9,
+        "wrist": [
+         -0.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 22.65,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.84,
+         -0.0206
+        ],
+        "rot": [
+         19.8,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -9.6,
+        0,
+        0
+       ],
+       "chest": [
+        -0.5,
+        0,
+        0
+       ],
+       "neck": [
+        -2.2,
+        0,
+        0
+       ],
+       "head": [
+        -6.2,
+        0,
+        0
+       ],
+       "shoulderL": [
+        1.8,
+        0
+       ],
+       "armL": {
+        "swing": [
+         3.8,
+         74.4,
+         1.8
+        ],
+        "elbow": 11.4,
+        "wrist": [
+         7.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        1.8,
+        0
+       ],
+       "armR": {
+        "swing": [
+         3.8,
+         78.3,
+         1.9
+        ],
+        "elbow": 11.4,
+        "wrist": [
+         7.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 22.9,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8415,
+         -0.0284
+        ],
+        "rot": [
+         22.3,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -9.5,
+        0,
+        0
+       ],
+       "chest": [
+        -1,
+        0,
+        0
+       ],
+       "neck": [
+        -2.9,
+        0,
+        0
+       ],
+       "head": [
+        -6.9,
+        0,
+        0
+       ],
+       "shoulderL": [
+        7.8,
+        -0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         102.4,
+         6.4
+        ],
+        "elbow": 13.8,
+        "wrist": [
+         15.5,
+         0
+        ]
+       },
+       "shoulderR": [
+        7.8,
+        -0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         106.2,
+         6.3
+        ],
+        "elbow": 13.8,
+        "wrist": [
+         15.5,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 23.3,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8457,
+         -0.029
+        ],
+        "rot": [
+         22.5,
+         0,
+         0
+        ]
+       },
+       "neck": [
+        -3,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ],
+       "shoulderL": [
+        13.8,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         118,
+         6
+        ],
+        "elbow": 11.9,
+        "wrist": [
+         13.3,
+         0
+        ]
+       },
+       "shoulderR": [
+        13.8,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         121.6,
+         5.8
+        ],
+        "elbow": 11.9,
+        "wrist": [
+         13.3,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 23.6,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.848,
+         -0.029
+        ],
+        "rot": [
+         22.5,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        16,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         123.5,
+         5.7
+        ],
+        "elbow": 9,
+        "wrist": [
+         8,
+         0
+        ]
+       },
+       "shoulderR": [
+        16,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         127.3,
+         5.4
+        ],
+        "elbow": 9,
+        "wrist": [
+         8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 23.8,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.847,
+         -0.029
+        ],
+        "rot": [
+         22.5,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        13.3,
+        -0.8
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         116.9,
+         4
+        ],
+        "elbow": 7.4,
+        "wrist": [
+         0.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        13.3,
+        -0.8
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         120.6,
+         3.9
+        ],
+        "elbow": 7.4,
+        "wrist": [
+         0.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 24.1,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8434,
+         -0.029
+        ],
+        "rot": [
+         22.5,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        5.2,
+        -0.2
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         95.1,
+         -1.9
+        ],
+        "elbow": 5.3,
+        "wrist": [
+         -14,
+         0
+        ]
+       },
+       "shoulderR": [
+        5.2,
+        -0.2
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         98.8,
+         -1.9
+        ],
+        "elbow": 5.3,
+        "wrist": [
+         -14,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 24.3,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8411,
+         -0.029
+        ],
+        "rot": [
+         22.5,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        2,
+        0.1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         84.2,
+         -2.9
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        2,
+        0.1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         87.9,
+         -2.9
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 24.8,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8346,
+         -0.029
+        ],
+        "rot": [
+         22.5,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.6,
+        0.9
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         59.1,
+         -2.5
+        ],
+        "elbow": 7.1,
+        "wrist": [
+         -7.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.6,
+        0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         62.8,
+         -2.5
+        ],
+        "elbow": 7.1,
+        "wrist": [
+         -7.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 25.0,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.834,
+         -0.0293
+        ],
+        "rot": [
+         22.6,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.8,
+        1
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         57.6,
+         -2.2
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.6,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.8,
+        1
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         61.2,
+         -2.3
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.6,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 25.15,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8345,
+         -0.0335
+        ],
+        "rot": [
+         23.9,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -9.4,
+        0,
+        0
+       ],
+       "chest": [
+        -1.3,
+        0,
+        0
+       ],
+       "neck": [
+        -3.4,
+        0,
+        0
+       ],
+       "head": [
+        -7.4,
+        0,
+        0
+       ],
+       "shoulderL": [
+        -0.4,
+        0.5
+       ],
+       "armL": {
+        "swing": [
+         3.7,
+         68.9,
+         -0.2
+        ],
+        "elbow": 10.2,
+        "wrist": [
+         3.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        -0.4,
+        0.5
+       ],
+       "armR": {
+        "swing": [
+         3.6,
+         70.8,
+         -0.2
+        ],
+        "elbow": 10.2,
+        "wrist": [
+         3.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 25.45,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8364,
+         -0.0446
+        ],
+        "rot": [
+         27.5,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -9.3,
+        0,
+        0
+       ],
+       "chest": [
+        -1.9,
+        0,
+        0
+       ],
+       "neck": [
+        -4.4,
+        0,
+        0
+       ],
+       "head": [
+        -8.4,
+        0,
+        0
+       ],
+       "shoulderL": [
+        7.5,
+        -0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         105.6,
+         6.1
+        ],
+        "elbow": 13.7,
+        "wrist": [
+         15.2,
+         0
+        ]
+       },
+       "shoulderR": [
+        7.5,
+        -0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         101.4,
+         6.2
+        ],
+        "elbow": 13.7,
+        "wrist": [
+         15.2,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 25.75,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8396,
+         -0.0455
+        ],
+        "rot": [
+         27.8,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -9.2,
+        0,
+        0
+       ],
+       "chest": [
+        -2,
+        0,
+        0
+       ],
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -8.5,
+        0,
+        0
+       ],
+       "shoulderL": [
+        12.6,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         118.3,
+         6
+        ],
+        "elbow": 12.7,
+        "wrist": [
+         14.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        12.6,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         113.9,
+         6.3
+        ],
+        "elbow": 12.7,
+        "wrist": [
+         14.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 26.05,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8429,
+         -0.0455
+        ],
+        "rot": [
+         27.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.9,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         125.8,
+         5.5
+        ],
+        "elbow": 9.4,
+        "wrist": [
+         9,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.9,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         121.3,
+         5.8
+        ],
+        "elbow": 9.4,
+        "wrist": [
+         9,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 26.2,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8427,
+         -0.0455
+        ],
+        "rot": [
+         27.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.2,
+        -0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         124.1,
+         5
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         4.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.2,
+        -0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         119.6,
+         5.3
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         4.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 26.55,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8386,
+         -0.0455
+        ],
+        "rot": [
+         27.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        5.7,
+        -0.3
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         100.4,
+         -1.6
+        ],
+        "elbow": 5.3,
+        "wrist": [
+         -13.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        5.7,
+        -0.3
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         95.9,
+         -1.6
+        ],
+        "elbow": 5.3,
+        "wrist": [
+         -13.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 26.7,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8368,
+         -0.0455
+        ],
+        "rot": [
+         27.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        2.7,
+        0
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         91.2,
+         -2.9
+        ],
+        "elbow": 5,
+        "wrist": [
+         -16,
+         0
+        ]
+       },
+       "shoulderR": [
+        2.7,
+        0
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         86.7,
+         -2.9
+        ],
+        "elbow": 5,
+        "wrist": [
+         -16,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 27.1,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8309,
+         -0.0455
+        ],
+        "rot": [
+         27.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -1.9,
+        0.8
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         66.6,
+         -2.6
+        ],
+        "elbow": 6.4,
+        "wrist": [
+         -10.2,
+         0
+        ]
+       },
+       "shoulderR": [
+        -1.9,
+        0.8
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         62.3,
+         -2.5
+        ],
+        "elbow": 6.4,
+        "wrist": [
+         -10.2,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 27.35,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.829,
+         -0.0455
+        ],
+        "rot": [
+         27.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -3,
+        1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         59.3,
+         -2.5
+        ],
+        "elbow": 8,
+        "wrist": [
+         -4,
+         0
+        ]
+       },
+       "shoulderR": [
+        -3,
+        1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         54.8,
+         -2.3
+        ],
+        "elbow": 8,
+        "wrist": [
+         -4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 27.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8294,
+         -0.0487
+        ],
+        "rot": [
+         28.8,
+         0,
+         0
+        ]
+       },
+       "chest": [
+        -2.2,
+        0,
+        0
+       ],
+       "neck": [
+        -4.8,
+        0,
+        0
+       ],
+       "head": [
+        -8.8,
+        0,
+        0
+       ],
+       "shoulderL": [
+        -1.2,
+        0.6
+       ],
+       "armL": {
+        "swing": [
+         3.6,
+         67.2,
+         -0.9
+        ],
+        "elbow": 9.7,
+        "wrist": [
+         1.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        -1.2,
+        0.6
+       ],
+       "armR": {
+        "swing": [
+         3.6,
+         62.7,
+         -0.9
+        ],
+        "elbow": 9.7,
+        "wrist": [
+         1.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 27.8,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8314,
+         -0.061
+        ],
+        "rot": [
+         32.7,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -9,
+        0,
+        0
+       ],
+       "chest": [
+        -2.9,
+        0,
+        0
+       ],
+       "neck": [
+        -5.9,
+        0,
+        0
+       ],
+       "head": [
+        -9.9,
+        0,
+        0
+       ],
+       "shoulderL": [
+        7.3,
+        -0.9
+       ],
+       "armL": {
+        "swing": [
+         3.6,
+         105,
+         6
+        ],
+        "elbow": 13.7,
+        "wrist": [
+         15,
+         0
+        ]
+       },
+       "shoulderR": [
+        7.3,
+        -0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         100.1,
+         6.2
+        ],
+        "elbow": 13.7,
+        "wrist": [
+         15,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 28.05,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.834,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "chest": [
+        -3,
+        0,
+        0
+       ],
+       "neck": [
+        -6,
+        0,
+        0
+       ],
+       "head": [
+        -10,
+        0,
+        0
+       ],
+       "shoulderL": [
+        12,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         118.1,
+         6
+        ],
+        "elbow": 13.1,
+        "wrist": [
+         14.9,
+         0
+        ]
+       },
+       "shoulderR": [
+        12,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         113.5,
+         6.3
+        ],
+        "elbow": 13.1,
+        "wrist": [
+         14.9,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 28.35,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8378,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.9,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         128.6,
+         5.3
+        ],
+        "elbow": 9.6,
+        "wrist": [
+         9.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.9,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         123.8,
+         5.7
+        ],
+        "elbow": 9.6,
+        "wrist": [
+         9.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 28.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8377,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.2,
+        -0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         126.9,
+         4.9
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         4.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.2,
+        -0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         122.2,
+         5.2
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         4.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 28.85,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8332,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        4.9,
+        -0.2
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         98.7,
+         -2.1
+        ],
+        "elbow": 5.2,
+        "wrist": [
+         -14.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        4.9,
+        -0.2
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         93.9,
+         -2.1
+        ],
+        "elbow": 5.2,
+        "wrist": [
+         -14.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 29.05,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8304,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        1.5,
+        0.2
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         85.2,
+         -2.9
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        1.5,
+        0.2
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         80.5,
+         -2.8
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 29.45,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8245,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.7,
+        0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         59.5,
+         -2.5
+        ],
+        "elbow": 7.2,
+        "wrist": [
+         -7,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.7,
+        0.9
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         54.8,
+         -2.3
+        ],
+        "elbow": 7.2,
+        "wrist": [
+         -7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 29.6,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8241,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.8,
+        1
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         58.3,
+         -2.3
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.8,
+        1
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         53.6,
+         -2.2
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 29.75,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8261,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        0.3,
+        0.3
+       ],
+       "armL": {
+        "swing": [
+         3.7,
+         72.2,
+         0.5
+        ],
+        "elbow": 10.6,
+        "wrist": [
+         4.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        0.3,
+        0.3
+       ],
+       "armR": {
+        "swing": [
+         3.8,
+         69.5,
+         0.5
+        ],
+        "elbow": 10.6,
+        "wrist": [
+         4.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 29.95,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8304,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        6.8,
+        -0.8
+       ],
+       "armL": {
+        "swing": [
+         3.6,
+         100.2,
+         5.9
+        ],
+        "elbow": 13.5,
+        "wrist": [
+         14.5,
+         0
+        ]
+       },
+       "shoulderR": [
+        6.8,
+        -0.8
+       ],
+       "armR": {
+        "swing": [
+         3.6,
+         101.9,
+         5.8
+        ],
+        "elbow": 13.5,
+        "wrist": [
+         14.5,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 30.15,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8337,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        11.1,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         111.5,
+         6.4
+        ],
+        "elbow": 13.5,
+        "wrist": [
+         15.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        11.1,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         113.6,
+         6.3
+        ],
+        "elbow": 13.5,
+        "wrist": [
+         15.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 30.45,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8378,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.8,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         120.8,
+         5.9
+        ],
+        "elbow": 9.8,
+        "wrist": [
+         9.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.8,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         122.9,
+         5.7
+        ],
+        "elbow": 9.8,
+        "wrist": [
+         9.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 30.6,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8377,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.2,
+        -0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         119.6,
+         5.3
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         4.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.2,
+        -0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         121.7,
+         5.2
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         4.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 30.9,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8335,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        5.4,
+        -0.2
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         96.1,
+         -1.8
+        ],
+        "elbow": 5.3,
+        "wrist": [
+         -13.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        5.4,
+        -0.2
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         98.2,
+         -1.8
+        ],
+        "elbow": 5.3,
+        "wrist": [
+         -13.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 31.05,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8313,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        2.2,
+        0.1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         85.9,
+         -2.9
+        ],
+        "elbow": 5,
+        "wrist": [
+         -15.9,
+         0
+        ]
+       },
+       "shoulderR": [
+        2.2,
+        0.1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         88,
+         -2.9
+        ],
+        "elbow": 5,
+        "wrist": [
+         -15.9,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 31.4,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8252,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.3,
+        0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         62.1,
+         -2.5
+        ],
+        "elbow": 6.8,
+        "wrist": [
+         -8.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.3,
+        0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         64.2,
+         -2.6
+        ],
+        "elbow": 6.8,
+        "wrist": [
+         -8.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 31.6,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8241,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.8,
+        1
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         58.7,
+         -2.3
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.6,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.8,
+        1
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         60.8,
+         -2.3
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.6,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 31.75,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8265,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        0.8,
+        0.2
+       ],
+       "armL": {
+        "swing": [
+         3.7,
+         74.7,
+         1
+        ],
+        "elbow": 10.9,
+        "wrist": [
+         5.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        0.8,
+        0.2
+       ],
+       "armR": {
+        "swing": [
+         3.7,
+         76.7,
+         1
+        ],
+        "elbow": 10.9,
+        "wrist": [
+         5.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 31.95,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8311,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        7.8,
+        -0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         103.6,
+         6.3
+        ],
+        "elbow": 13.8,
+        "wrist": [
+         15.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        7.8,
+        -0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         105.5,
+         6.3
+        ],
+        "elbow": 13.8,
+        "wrist": [
+         15.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 32.2,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8356,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        13.3,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         116.4,
+         6.1
+        ],
+        "elbow": 12.3,
+        "wrist": [
+         13.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        13.3,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         118.2,
+         6
+        ],
+        "elbow": 12.3,
+        "wrist": [
+         13.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 32.4,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8379,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.9,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         122.1,
+         5.8
+        ],
+        "elbow": 9.3,
+        "wrist": [
+         8.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.9,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         124,
+         5.7
+        ],
+        "elbow": 9.3,
+        "wrist": [
+         8.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 32.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8377,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.2,
+        -0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         120.5,
+         5.3
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         4.9,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.2,
+        -0.9
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         122.4,
+         5.2
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         4.9,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 32.7,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8348,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        8.2,
+        -0.4
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         103.8,
+         0.2
+        ],
+        "elbow": 5.9,
+        "wrist": [
+         -9.5,
+         0
+        ]
+       },
+       "shoulderR": [
+        8.2,
+        -0.4
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         105.6,
+         0.2
+        ],
+        "elbow": 5.9,
+        "wrist": [
+         -9.5,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 32.85,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8322,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        3.2,
+        0
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         89.8,
+         -2.9
+        ],
+        "elbow": 5,
+        "wrist": [
+         -16,
+         0
+        ]
+       },
+       "shoulderR": [
+        3.2,
+        0
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         91.7,
+         -2.9
+        ],
+        "elbow": 5,
+        "wrist": [
+         -16,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 33.1,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8273,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -0.9,
+        0.6
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         67.2,
+         -2.6
+        ],
+        "elbow": 5.9,
+        "wrist": [
+         -12.3,
+         0
+        ]
+       },
+       "shoulderR": [
+        -0.9,
+        0.6
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         69,
+         -2.7
+        ],
+        "elbow": 5.9,
+        "wrist": [
+         -12.3,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 33.3,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8242,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.9,
+        1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         53,
+         -2.3
+        ],
+        "elbow": 7.5,
+        "wrist": [
+         -6,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.9,
+        1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         54.9,
+         -2.3
+        ],
+        "elbow": 7.5,
+        "wrist": [
+         -6,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 33.4,
+      "set": {
+       "shoulderL": [
+        -2.7,
+        0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         53.1,
+         -2.1
+        ],
+        "elbow": 8.5,
+        "wrist": [
+         -2.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.7,
+        0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         55,
+         -2.1
+        ],
+        "elbow": 8.5,
+        "wrist": [
+         -2.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 33.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8257,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -0.3,
+        0.4
+       ],
+       "armL": {
+        "swing": [
+         3.7,
+         64.9,
+         -0.1
+        ],
+        "elbow": 10.2,
+        "wrist": [
+         3.6,
+         0
+        ]
+       },
+       "shoulderR": [
+        -0.3,
+        0.4
+       ],
+       "armR": {
+        "swing": [
+         3.7,
+         66.2,
+         -0.1
+        ],
+        "elbow": 10.2,
+        "wrist": [
+         3.6,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 33.7,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8308,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        7.3,
+        -0.9
+       ],
+       "armL": {
+        "swing": [
+         3.6,
+         102.5,
+         6.1
+        ],
+        "elbow": 13.7,
+        "wrist": [
+         15,
+         0
+        ]
+       },
+       "shoulderR": [
+        7.3,
+        -0.9
+       ],
+       "armR": {
+        "swing": [
+         3.6,
+         101.8,
+         6.1
+        ],
+        "elbow": 13.7,
+        "wrist": [
+         15,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 33.9,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8347,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        12.3,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         117.7,
+         6.1
+        ],
+        "elbow": 12.9,
+        "wrist": [
+         14.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        12.3,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         116.9,
+         6.1
+        ],
+        "elbow": 12.9,
+        "wrist": [
+         14.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 34.1,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8378,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.7,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         128.1,
+         5.4
+        ],
+        "elbow": 9.8,
+        "wrist": [
+         9.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.7,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         127.3,
+         5.4
+        ],
+        "elbow": 9.8,
+        "wrist": [
+         9.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 34.2,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8379,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "armL": {
+        "swing": [
+         3.4,
+         128.1,
+         5.2
+        ],
+        "elbow": 8.5,
+        "wrist": [
+         6.3,
+         0
+        ]
+       },
+       "armR": {
+        "swing": [
+         3.4,
+         127.3,
+         5.2
+        ],
+        "elbow": 8.5,
+        "wrist": [
+         6.3,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 34.35,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8359,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        10.6,
+        -0.6
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         114.2,
+         2
+        ],
+        "elbow": 6.5,
+        "wrist": [
+         -5.1,
+         0
+        ]
+       },
+       "shoulderR": [
+        10.6,
+        -0.6
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         113.4,
+         2
+        ],
+        "elbow": 6.5,
+        "wrist": [
+         -5.1,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 34.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8329,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        4.3,
+        -0.1
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         95.1,
+         -2.4
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15.1,
+         0
+        ]
+       },
+       "shoulderR": [
+        4.3,
+        -0.1
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         94.3,
+         -2.4
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15.1,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 34.7,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.829,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        0.3,
+        0.4
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         76.2,
+         -2.8
+        ],
+        "elbow": 5.4,
+        "wrist": [
+         -14.3,
+         0
+        ]
+       },
+       "shoulderR": [
+        0.3,
+        0.4
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         75.4,
+         -2.8
+        ],
+        "elbow": 5.4,
+        "wrist": [
+         -14.3,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 34.95,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8243,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.8,
+        1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         55.3,
+         -2.4
+        ],
+        "elbow": 7.3,
+        "wrist": [
+         -6.5,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.8,
+        1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         54.5,
+         -2.3
+        ],
+        "elbow": 7.3,
+        "wrist": [
+         -6.5,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 35.05,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8241,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "armL": {
+        "swing": [
+         3.5,
+         54.6,
+         -2.2
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.7,
+         0
+        ]
+       },
+       "armR": {
+        "swing": [
+         3.5,
+         53.8,
+         -2.2
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 35.15,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8258,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -0.2,
+        0.4
+       ],
+       "armL": {
+        "swing": [
+         3.7,
+         67.1,
+         0
+        ],
+        "elbow": 10.3,
+        "wrist": [
+         3.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        -0.2,
+        0.4
+       ],
+       "armR": {
+        "swing": [
+         3.7,
+         66.4,
+         0
+        ],
+        "elbow": 10.3,
+        "wrist": [
+         3.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 35.3,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8301,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        6.3,
+        -0.7
+       ],
+       "armL": {
+        "swing": [
+         3.6,
+         98.5,
+         5.6
+        ],
+        "elbow": 13.4,
+        "wrist": [
+         14,
+         0
+        ]
+       },
+       "shoulderR": [
+        6.3,
+        -0.7
+       ],
+       "armR": {
+        "swing": [
+         3.6,
+         98,
+         5.6
+        ],
+        "elbow": 13.4,
+        "wrist": [
+         14,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 35.4,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8324,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        9.5,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         109.6,
+         6.4
+        ],
+        "elbow": 14,
+        "wrist": [
+         16,
+         0
+        ]
+       },
+       "shoulderR": [
+        9.5,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         109.1,
+         6.5
+        ],
+        "elbow": 14,
+        "wrist": [
+         16,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 35.65,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8374,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.3,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         125.4,
+         5.6
+        ],
+        "elbow": 10.4,
+        "wrist": [
+         10.9,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.3,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         124.9,
+         5.6
+        ],
+        "elbow": 10.4,
+        "wrist": [
+         10.9,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 35.75,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.838,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        16,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         127.3,
+         5.4
+        ],
+        "elbow": 8.9,
+        "wrist": [
+         7.6,
+         0
+        ]
+       },
+       "shoulderR": [
+        16,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         126.8,
+         5.5
+        ],
+        "elbow": 8.9,
+        "wrist": [
+         7.6,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 35.85,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8371,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        13.6,
+        -0.8
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         121.1,
+         4
+        ],
+        "elbow": 7.5,
+        "wrist": [
+         0.9,
+         0
+        ]
+       },
+       "shoulderR": [
+        13.6,
+        -0.8
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         120.7,
+         4
+        ],
+        "elbow": 7.5,
+        "wrist": [
+         0.9,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 36.05,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.833,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        4.5,
+        -0.1
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         95.3,
+         -2.3
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -14.9,
+         0
+        ]
+       },
+       "shoulderR": [
+        4.5,
+        -0.1
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         94.8,
+         -2.3
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -14.9,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 36.2,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8298,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        0.9,
+        0.3
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         80.4,
+         -2.8
+        ],
+        "elbow": 5.2,
+        "wrist": [
+         -15,
+         0
+        ]
+       },
+       "shoulderR": [
+        0.9,
+        0.3
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         79.9,
+         -2.8
+        ],
+        "elbow": 5.2,
+        "wrist": [
+         -15,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 36.45,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8244,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.8,
+        1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         57,
+         -2.4
+        ],
+        "elbow": 7.3,
+        "wrist": [
+         -6.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.8,
+        1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         56.5,
+         -2.4
+        ],
+        "elbow": 7.3,
+        "wrist": [
+         -6.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 36.55,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8241,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "armL": {
+        "swing": [
+         3.5,
+         56.1,
+         -2.2
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.6,
+         0
+        ]
+       },
+       "armR": {
+        "swing": [
+         3.5,
+         55.7,
+         -2.2
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.6,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 36.65,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.826,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        0.1,
+        0.3
+       ],
+       "armL": {
+        "swing": [
+         3.7,
+         69.5,
+         0.3
+        ],
+        "elbow": 10.5,
+        "wrist": [
+         4.5,
+         0
+        ]
+       },
+       "shoulderR": [
+        0.1,
+        0.3
+       ],
+       "armR": {
+        "swing": [
+         3.8,
+         70,
+         0.3
+        ],
+        "elbow": 10.5,
+        "wrist": [
+         4.5,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 36.8,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8305,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        6.9,
+        -0.8
+       ],
+       "armL": {
+        "swing": [
+         3.6,
+         100.1,
+         6
+        ],
+        "elbow": 13.6,
+        "wrist": [
+         14.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        6.9,
+        -0.8
+       ],
+       "armR": {
+        "swing": [
+         3.6,
+         102.9,
+         5.9
+        ],
+        "elbow": 13.6,
+        "wrist": [
+         14.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 36.95,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8341,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        11.5,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         111.9,
+         6.3
+        ],
+        "elbow": 13.3,
+        "wrist": [
+         15.2,
+         0
+        ]
+       },
+       "shoulderR": [
+        11.5,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         114.8,
+         6.2
+        ],
+        "elbow": 13.3,
+        "wrist": [
+         15.2,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 37.15,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8378,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.8,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         120.7,
+         5.9
+        ],
+        "elbow": 9.6,
+        "wrist": [
+         9.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.8,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         123.6,
+         5.7
+        ],
+        "elbow": 9.6,
+        "wrist": [
+         9.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 37.25,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8377,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.1,
+        -0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         119.2,
+         5.3
+        ],
+        "elbow": 8.1,
+        "wrist": [
+         4.6,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.1,
+        -0.9
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         122.1,
+         5.1
+        ],
+        "elbow": 8.1,
+        "wrist": [
+         4.6,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 37.45,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8337,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        5.9,
+        -0.3
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         97.2,
+         -1.5
+        ],
+        "elbow": 5.4,
+        "wrist": [
+         -13.2,
+         0
+        ]
+       },
+       "shoulderR": [
+        5.9,
+        -0.3
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         100.1,
+         -1.5
+        ],
+        "elbow": 5.4,
+        "wrist": [
+         -13.2,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 37.55,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8316,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        2.6,
+        0.1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         86.6,
+         -2.9
+        ],
+        "elbow": 5,
+        "wrist": [
+         -15.9,
+         0
+        ]
+       },
+       "shoulderR": [
+        2.6,
+        0.1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         89.6,
+         -2.9
+        ],
+        "elbow": 5,
+        "wrist": [
+         -15.9,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 37.8,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8253,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.2,
+        0.8
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         57.2,
+         -2.4
+        ],
+        "elbow": 6.7,
+        "wrist": [
+         -9.1,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.2,
+        0.8
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         60.1,
+         -2.5
+        ],
+        "elbow": 6.7,
+        "wrist": [
+         -9.1,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 37.9,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.824,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -3,
+        1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         51.2,
+         -2.2
+        ],
+        "elbow": 7.8,
+        "wrist": [
+         -4.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        -3,
+        1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         54.1,
+         -2.3
+        ],
+        "elbow": 7.8,
+        "wrist": [
+         -4.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 37.95,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8241,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.8,
+        1
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         52,
+         -2.1
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.5,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.8,
+        1
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         54.9,
+         -2.1
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.5,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 38.05,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8262,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        0.4,
+        0.3
+       ],
+       "armL": {
+        "swing": [
+         3.8,
+         67.9,
+         0.6
+        ],
+        "elbow": 10.7,
+        "wrist": [
+         5.1,
+         0
+        ]
+       },
+       "shoulderR": [
+        0.4,
+        0.3
+       ],
+       "armR": {
+        "swing": [
+         3.8,
+         70.5,
+         0.6
+        ],
+        "elbow": 10.7,
+        "wrist": [
+         5.1,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 38.2,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.831,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        7.6,
+        -0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         102.5,
+         6.3
+        ],
+        "elbow": 13.8,
+        "wrist": [
+         15.3,
+         0
+        ]
+       },
+       "shoulderR": [
+        7.6,
+        -0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         104.4,
+         6.2
+        ],
+        "elbow": 13.8,
+        "wrist": [
+         15.3,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 38.35,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8347,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        12.3,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         116.1,
+         6.1
+        ],
+        "elbow": 12.9,
+        "wrist": [
+         14.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        12.3,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         117.9,
+         6
+        ],
+        "elbow": 12.9,
+        "wrist": [
+         14.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 38.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8377,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.7,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         125.6,
+         5.6
+        ],
+        "elbow": 9.9,
+        "wrist": [
+         9.9,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.7,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         127.5,
+         5.4
+        ],
+        "elbow": 9.9,
+        "wrist": [
+         9.9,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 38.6,
+      "set": {
+       "shoulderL": [
+        15.3,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         124.6,
+         5.1
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         5,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.3,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         126.5,
+         5
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         5,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 38.8,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8334,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        5.2,
+        -0.2
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         96.5,
+         -1.9
+        ],
+        "elbow": 5.3,
+        "wrist": [
+         -14,
+         0
+        ]
+       },
+       "shoulderR": [
+        5.2,
+        -0.2
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         98.4,
+         -1.9
+        ],
+        "elbow": 5.3,
+        "wrist": [
+         -14,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 38.9,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8311,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        2,
+        0.1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         84.8,
+         -2.9
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        2,
+        0.1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         86.6,
+         -2.9
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 39.15,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8246,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.7,
+        0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         56.8,
+         -2.4
+        ],
+        "elbow": 7.2,
+        "wrist": [
+         -7.2,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.7,
+        0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         58.7,
+         -2.4
+        ],
+        "elbow": 7.2,
+        "wrist": [
+         -7.2,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 39.25,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8242,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "armL": {
+        "swing": [
+         3.5,
+         55.6,
+         -2.1
+        ],
+        "elbow": 8.5,
+        "wrist": [
+         -2.3,
+         0
+        ]
+       },
+       "armR": {
+        "swing": [
+         3.5,
+         57.4,
+         -2.2
+        ],
+        "elbow": 8.5,
+        "wrist": [
+         -2.3,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 39.3,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.825,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -1.4,
+        0.6
+       ],
+       "armL": {
+        "swing": [
+         3.6,
+         61.8,
+         -1
+        ],
+        "elbow": 9.6,
+        "wrist": [
+         1.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        -1.4,
+        0.6
+       ],
+       "armR": {
+        "swing": [
+         3.6,
+         63.6,
+         -1
+        ],
+        "elbow": 9.6,
+        "wrist": [
+         1.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 39.45,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.83,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        6.1,
+        -0.7
+       ],
+       "armL": {
+        "swing": [
+         3.6,
+         96.8,
+         5.5
+        ],
+        "elbow": 13.3,
+        "wrist": [
+         13.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        6.1,
+        -0.7
+       ],
+       "armR": {
+        "swing": [
+         3.6,
+         98.9,
+         5.5
+        ],
+        "elbow": 13.3,
+        "wrist": [
+         13.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 39.55,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8327,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        9.9,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         109.4,
+         6.5
+        ],
+        "elbow": 13.9,
+        "wrist": [
+         15.9,
+         0
+        ]
+       },
+       "shoulderR": [
+        9.9,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         111.4,
+         6.4
+        ],
+        "elbow": 13.9,
+        "wrist": [
+         15.9,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 39.75,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8375,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.4,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         124,
+         5.7
+        ],
+        "elbow": 10.3,
+        "wrist": [
+         10.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.4,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         126,
+         5.5
+        ],
+        "elbow": 10.3,
+        "wrist": [
+         10.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 39.85,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8379,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.7,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         124.9,
+         5.4
+        ],
+        "elbow": 8.5,
+        "wrist": [
+         6.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.7,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         126.9,
+         5.2
+        ],
+        "elbow": 8.5,
+        "wrist": [
+         6.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 39.95,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8363,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        11.6,
+        -0.7
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         114.2,
+         2.7
+        ],
+        "elbow": 6.8,
+        "wrist": [
+         -3.3,
+         0
+        ]
+       },
+       "shoulderR": [
+        11.6,
+        -0.7
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         116.2,
+         2.7
+        ],
+        "elbow": 6.8,
+        "wrist": [
+         -3.3,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 40.05,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8337,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        5.8,
+        -0.3
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         98.1,
+         -1.5
+        ],
+        "elbow": 5.4,
+        "wrist": [
+         -13.2,
+         0
+        ]
+       },
+       "shoulderR": [
+        5.8,
+        -0.3
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         100.1,
+         -1.5
+        ],
+        "elbow": 5.4,
+        "wrist": [
+         -13.2,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 40.1,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8324,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        3.6,
+        -0.1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         91.2,
+         -2.7
+        ],
+        "elbow": 5,
+        "wrist": [
+         -15.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        3.6,
+        -0.1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         93.2,
+         -2.7
+        ],
+        "elbow": 5,
+        "wrist": [
+         -15.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 40.25,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8284,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -0.1,
+        0.5
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         73.2,
+         -2.7
+        ],
+        "elbow": 5.6,
+        "wrist": [
+         -13.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        -0.1,
+        0.5
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         75.2,
+         -2.8
+        ],
+        "elbow": 5.6,
+        "wrist": [
+         -13.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 40.4,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8246,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.7,
+        0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         57.1,
+         -2.4
+        ],
+        "elbow": 7.1,
+        "wrist": [
+         -7.3,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.7,
+        0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         59,
+         -2.5
+        ],
+        "elbow": 7.1,
+        "wrist": [
+         -7.3,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 40.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8242,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "armL": {
+        "swing": [
+         3.5,
+         55.8,
+         -2.1
+        ],
+        "elbow": 8.5,
+        "wrist": [
+         -2.3,
+         0
+        ]
+       },
+       "armR": {
+        "swing": [
+         3.5,
+         57.8,
+         -2.2
+        ],
+        "elbow": 8.5,
+        "wrist": [
+         -2.3,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 40.55,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8251,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -1.3,
+        0.6
+       ],
+       "armL": {
+        "swing": [
+         3.6,
+         62.3,
+         -0.9
+        ],
+        "elbow": 9.6,
+        "wrist": [
+         1.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        -1.3,
+        0.6
+       ],
+       "armR": {
+        "swing": [
+         3.6,
+         64.3,
+         -0.9
+        ],
+        "elbow": 9.6,
+        "wrist": [
+         1.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 40.7,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8302,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        6.5,
+        -0.8
+       ],
+       "armL": {
+        "swing": [
+         3.6,
+         98,
+         5.7
+        ],
+        "elbow": 13.5,
+        "wrist": [
+         14.2,
+         0
+        ]
+       },
+       "shoulderR": [
+        6.5,
+        -0.8
+       ],
+       "armR": {
+        "swing": [
+         3.6,
+         100.5,
+         5.7
+        ],
+        "elbow": 13.5,
+        "wrist": [
+         14.2,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 40.8,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.833,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        10.3,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         110.3,
+         6.4
+        ],
+        "elbow": 13.8,
+        "wrist": [
+         15.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        10.3,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         112.8,
+         6.3
+        ],
+        "elbow": 13.8,
+        "wrist": [
+         15.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 41.0,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8377,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.7,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         126,
+         5.5
+        ],
+        "elbow": 9.9,
+        "wrist": [
+         10,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.7,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         128.6,
+         5.3
+        ],
+        "elbow": 9.9,
+        "wrist": [
+         10,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 41.1,
+      "set": {
+       "shoulderL": [
+        15.2,
+        -0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         124.8,
+         5
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         4.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.2,
+        -0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         127.4,
+         4.8
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         4.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 41.25,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8343,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        7.1,
+        -0.4
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         101.8,
+         -0.6
+        ],
+        "elbow": 5.6,
+        "wrist": [
+         -11.3,
+         0
+        ]
+       },
+       "shoulderR": [
+        7.1,
+        -0.4
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         104.3,
+         -0.6
+        ],
+        "elbow": 5.6,
+        "wrist": [
+         -11.3,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 41.3,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.833,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        4.4,
+        -0.1
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         93.7,
+         -2.4
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15,
+         0
+        ]
+       },
+       "shoulderR": [
+        4.4,
+        -0.1
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         96.3,
+         -2.3
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 41.4,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8304,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        1.5,
+        0.2
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         81.9,
+         -2.8
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        1.5,
+        0.2
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         84.4,
+         -2.9
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 41.6,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8248,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.5,
+        0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         59.4,
+         -2.5
+        ],
+        "elbow": 7,
+        "wrist": [
+         -7.9,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.5,
+        0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         61.9,
+         -2.5
+        ],
+        "elbow": 7,
+        "wrist": [
+         -7.9,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 41.7,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8241,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.9,
+        1
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         56.9,
+         -2.3
+        ],
+        "elbow": 8.3,
+        "wrist": [
+         -2.9,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.9,
+        1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         59.4,
+         -2.3
+        ],
+        "elbow": 8.3,
+        "wrist": [
+         -2.9,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 41.75,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8249,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -1.5,
+        0.7
+       ],
+       "armL": {
+        "swing": [
+         3.6,
+         62.9,
+         -1.2
+        ],
+        "elbow": 9.4,
+        "wrist": [
+         1,
+         0
+        ]
+       },
+       "shoulderR": [
+        -1.5,
+        0.7
+       ],
+       "armR": {
+        "swing": [
+         3.6,
+         64.7,
+         -1.2
+        ],
+        "elbow": 9.4,
+        "wrist": [
+         1,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 41.9,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8302,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        6.4,
+        -0.8
+       ],
+       "armL": {
+        "swing": [
+         3.6,
+         100.9,
+         5.6
+        ],
+        "elbow": 13.4,
+        "wrist": [
+         14.1,
+         0
+        ]
+       },
+       "shoulderR": [
+        6.4,
+        -0.8
+       ],
+       "armR": {
+        "swing": [
+         3.6,
+         97.7,
+         5.7
+        ],
+        "elbow": 13.4,
+        "wrist": [
+         14.1,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 42.0,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.833,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        10.3,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         113.2,
+         6.3
+        ],
+        "elbow": 13.8,
+        "wrist": [
+         15.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        10.3,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         109.5,
+         6.5
+        ],
+        "elbow": 13.8,
+        "wrist": [
+         15.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 42.2,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8377,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.7,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         127.5,
+         5.4
+        ],
+        "elbow": 9.9,
+        "wrist": [
+         10,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.7,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         123.8,
+         5.7
+        ],
+        "elbow": 9.9,
+        "wrist": [
+         10,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 42.3,
+      "set": {
+       "shoulderL": [
+        15.2,
+        -0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         126.3,
+         4.9
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         4.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.2,
+        -0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         122.6,
+         5.1
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         4.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 42.45,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8343,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        7.1,
+        -0.4
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         104.5,
+         -0.6
+        ],
+        "elbow": 5.6,
+        "wrist": [
+         -11.3,
+         0
+        ]
+       },
+       "shoulderR": [
+        7.1,
+        -0.4
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         100.8,
+         -0.6
+        ],
+        "elbow": 5.6,
+        "wrist": [
+         -11.3,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 42.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.833,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        4.4,
+        -0.1
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         96.8,
+         -2.3
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15,
+         0
+        ]
+       },
+       "shoulderR": [
+        4.4,
+        -0.1
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         93,
+         -2.4
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 42.6,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8304,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        1.5,
+        0.2
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         84.9,
+         -2.9
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        1.5,
+        0.2
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         81.2,
+         -2.8
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 42.8,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8248,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.5,
+        0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         61.3,
+         -2.5
+        ],
+        "elbow": 7,
+        "wrist": [
+         -7.9,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.5,
+        0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         57.6,
+         -2.4
+        ],
+        "elbow": 7,
+        "wrist": [
+         -7.9,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 42.9,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8241,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.9,
+        1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         58.6,
+         -2.3
+        ],
+        "elbow": 8.3,
+        "wrist": [
+         -2.9,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.9,
+        1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         54.8,
+         -2.2
+        ],
+        "elbow": 8.3,
+        "wrist": [
+         -2.9,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 42.95,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8249,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -1.6,
+        0.7
+       ],
+       "armL": {
+        "swing": [
+         3.6,
+         64.1,
+         -1.3
+        ],
+        "elbow": 9.4,
+        "wrist": [
+         0.8,
+         0
+        ]
+       },
+       "shoulderR": [
+        -1.6,
+        0.7
+       ],
+       "armR": {
+        "swing": [
+         3.6,
+         60.2,
+         -1.2
+        ],
+        "elbow": 9.4,
+        "wrist": [
+         0.8,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 43.1,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8299,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        6.1,
+        -0.7
+       ],
+       "armL": {
+        "swing": [
+         3.7,
+         99.9,
+         5.4
+        ],
+        "elbow": 13.3,
+        "wrist": [
+         13.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        6.1,
+        -0.7
+       ],
+       "armR": {
+        "swing": [
+         3.6,
+         95.1,
+         5.4
+        ],
+        "elbow": 13.3,
+        "wrist": [
+         13.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 43.2,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8327,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        9.9,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         112.8,
+         6.3
+        ],
+        "elbow": 13.9,
+        "wrist": [
+         15.9,
+         0
+        ]
+       },
+       "shoulderR": [
+        9.9,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         108.1,
+         6.5
+        ],
+        "elbow": 13.9,
+        "wrist": [
+         15.9,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 43.4,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8374,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.3,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         128,
+         5.4
+        ],
+        "elbow": 10.5,
+        "wrist": [
+         11.1,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.3,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         123.3,
+         5.7
+        ],
+        "elbow": 10.5,
+        "wrist": [
+         11.1,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 43.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8379,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.9,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         129.9,
+         5.1
+        ],
+        "elbow": 8.7,
+        "wrist": [
+         7,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.9,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         125.1,
+         5.5
+        ],
+        "elbow": 8.7,
+        "wrist": [
+         7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 43.6,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8364,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        11.9,
+        -0.7
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         119.2,
+         2.8
+        ],
+        "elbow": 6.9,
+        "wrist": [
+         -2.6,
+         0
+        ]
+       },
+       "shoulderR": [
+        11.9,
+        -0.7
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         114.5,
+         3
+        ],
+        "elbow": 6.9,
+        "wrist": [
+         -2.6,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 43.7,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8338,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        5.9,
+        -0.3
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         102,
+         -1.4
+        ],
+        "elbow": 5.4,
+        "wrist": [
+         -13,
+         0
+        ]
+       },
+       "shoulderR": [
+        5.9,
+        -0.3
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         97.3,
+         -1.4
+        ],
+        "elbow": 5.4,
+        "wrist": [
+         -13,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 43.75,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8325,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        3.6,
+        -0.1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         94.7,
+         -2.7
+        ],
+        "elbow": 5,
+        "wrist": [
+         -15.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        3.6,
+        -0.1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         89.9,
+         -2.7
+        ],
+        "elbow": 5,
+        "wrist": [
+         -15.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 43.9,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8284,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -0.2,
+        0.5
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         75.9,
+         -2.8
+        ],
+        "elbow": 5.6,
+        "wrist": [
+         -13.6,
+         0
+        ]
+       },
+       "shoulderR": [
+        -0.2,
+        0.5
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         71.2,
+         -2.7
+        ],
+        "elbow": 5.6,
+        "wrist": [
+         -13.6,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 44.05,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8246,
+         -0.062
+        ],
+        "rot": [
+         33,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.7,
+        0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         59.2,
+         -2.5
+        ],
+        "elbow": 7.2,
+        "wrist": [
+         -7.2,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.7,
+        0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         54.5,
+         -2.3
+        ],
+        "elbow": 7.2,
+        "wrist": [
+         -7.2,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 44.15,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8242,
+         -0.0617
+        ],
+        "rot": [
+         32.9,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.8,
+        1
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         57.6,
+         -2.2
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.8,
+        1
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         52.9,
+         -2.1
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 44.25,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8274,
+         -0.0575
+        ],
+        "rot": [
+         31.6,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -9.1,
+        0,
+        0
+       ],
+       "chest": [
+        -2.7,
+        0,
+        0
+       ],
+       "neck": [
+        -5.6,
+        0,
+        0
+       ],
+       "head": [
+        -9.6,
+        0,
+        0
+       ],
+       "shoulderL": [
+        0.3,
+        0.3
+       ],
+       "armL": {
+        "swing": [
+         3.7,
+         72.1,
+         0.5
+        ],
+        "elbow": 10.6,
+        "wrist": [
+         5,
+         0
+        ]
+       },
+       "shoulderR": [
+        0.3,
+        0.3
+       ],
+       "armR": {
+        "swing": [
+         3.8,
+         67.9,
+         0.4
+        ],
+        "elbow": 10.6,
+        "wrist": [
+         5,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 44.4,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8344,
+         -0.0496
+        ],
+        "rot": [
+         29.1,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -9.2,
+        0,
+        0
+       ],
+       "chest": [
+        -2.2,
+        0,
+        0
+       ],
+       "neck": [
+        -4.9,
+        0,
+        0
+       ],
+       "head": [
+        -8.9,
+        0,
+        0
+       ],
+       "shoulderL": [
+        7.3,
+        -0.9
+       ],
+       "armL": {
+        "swing": [
+         3.6,
+         104.1,
+         6.1
+        ],
+        "elbow": 13.7,
+        "wrist": [
+         15,
+         0
+        ]
+       },
+       "shoulderR": [
+        7.3,
+        -0.9
+       ],
+       "armR": {
+        "swing": [
+         3.6,
+         101.3,
+         6.1
+        ],
+        "elbow": 13.7,
+        "wrist": [
+         15,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 44.55,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8386,
+         -0.0488
+        ],
+        "rot": [
+         28.8,
+         0,
+         0
+        ]
+       },
+       "neck": [
+        -4.8,
+        0,
+        0
+       ],
+       "head": [
+        -8.8,
+        0,
+        0
+       ],
+       "shoulderL": [
+        11.9,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         115.5,
+         6.2
+        ],
+        "elbow": 13.1,
+        "wrist": [
+         15,
+         0
+        ]
+       },
+       "shoulderR": [
+        11.9,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         113.1,
+         6.3
+        ],
+        "elbow": 13.1,
+        "wrist": [
+         15,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 44.7,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8416,
+         -0.0488
+        ],
+        "rot": [
+         28.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.5,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         123.1,
+         5.7
+        ],
+        "elbow": 10.2,
+        "wrist": [
+         10.6,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.5,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         120.5,
+         5.9
+        ],
+        "elbow": 10.2,
+        "wrist": [
+         10.6,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 44.8,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8419,
+         -0.0488
+        ],
+        "rot": [
+         28.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.7,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         123.7,
+         5.5
+        ],
+        "elbow": 8.6,
+        "wrist": [
+         6.5,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.7,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         121.1,
+         5.7
+        ],
+        "elbow": 8.6,
+        "wrist": [
+         6.5,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 44.9,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8405,
+         -0.0488
+        ],
+        "rot": [
+         28.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        12,
+        -0.7
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         115.2,
+         3
+        ],
+        "elbow": 6.9,
+        "wrist": [
+         -2.4,
+         0
+        ]
+       },
+       "shoulderR": [
+        12,
+        -0.7
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         112.6,
+         3.1
+        ],
+        "elbow": 6.9,
+        "wrist": [
+         -2.4,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 45.05,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8369,
+         -0.0488
+        ],
+        "rot": [
+         28.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        4.3,
+        -0.1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         95.4,
+         -2.4
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15.1,
+         0
+        ]
+       },
+       "shoulderR": [
+        4.3,
+        -0.1
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         92.9,
+         -2.4
+        ],
+        "elbow": 5.1,
+        "wrist": [
+         -15.1,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 45.2,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8333,
+         -0.0488
+        ],
+        "rot": [
+         28.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        0.5,
+        0.4
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         79.3,
+         -2.8
+        ],
+        "elbow": 5.4,
+        "wrist": [
+         -14.5,
+         0
+        ]
+       },
+       "shoulderR": [
+        0.5,
+        0.4
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         76.8,
+         -2.8
+        ],
+        "elbow": 5.4,
+        "wrist": [
+         -14.5,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 45.4,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8285,
+         -0.0488
+        ],
+        "rot": [
+         28.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.7,
+        0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         58.8,
+         -2.4
+        ],
+        "elbow": 7.2,
+        "wrist": [
+         -6.9,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.7,
+        0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         56.2,
+         -2.4
+        ],
+        "elbow": 7.2,
+        "wrist": [
+         -6.9,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 45.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8281,
+         -0.0488
+        ],
+        "rot": [
+         28.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.8,
+        1
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         57.3,
+         -2.3
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.6,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.8,
+        1
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         54.8,
+         -2.2
+        ],
+        "elbow": 8.4,
+        "wrist": [
+         -2.6,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 45.6,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8296,
+         -0.0488
+        ],
+        "rot": [
+         28.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -0.4,
+        0.5
+       ],
+       "armL": {
+        "swing": [
+         3.7,
+         67.7,
+         -0.2
+        ],
+        "elbow": 10.2,
+        "wrist": [
+         3.6,
+         0
+        ]
+       },
+       "shoulderR": [
+        -0.4,
+        0.5
+       ],
+       "armR": {
+        "swing": [
+         3.7,
+         66.8,
+         -0.2
+        ],
+        "elbow": 10.2,
+        "wrist": [
+         3.6,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 45.8,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.835,
+         -0.0488
+        ],
+        "rot": [
+         28.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        7.6,
+        -0.9
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         101.5,
+         6.3
+        ],
+        "elbow": 13.8,
+        "wrist": [
+         15.3,
+         0
+        ]
+       },
+       "shoulderR": [
+        7.6,
+        -0.9
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         105.9,
+         6.1
+        ],
+        "elbow": 13.8,
+        "wrist": [
+         15.3,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 46.0,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.839,
+         -0.0488
+        ],
+        "rot": [
+         28.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        12.6,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         113.6,
+         6.3
+        ],
+        "elbow": 12.8,
+        "wrist": [
+         14.5,
+         0
+        ]
+       },
+       "shoulderR": [
+        12.6,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         118.1,
+         6
+        ],
+        "elbow": 12.8,
+        "wrist": [
+         14.5,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 46.2,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8419,
+         -0.0488
+        ],
+        "rot": [
+         28.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.9,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         120.6,
+         5.9
+        ],
+        "elbow": 9.5,
+        "wrist": [
+         9.2,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.9,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         125.2,
+         5.6
+        ],
+        "elbow": 9.5,
+        "wrist": [
+         9.2,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 46.3,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8417,
+         -0.0488
+        ],
+        "rot": [
+         28.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        15.3,
+        -1
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         119.3,
+         5.4
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         5.1,
+         0
+        ]
+       },
+       "shoulderR": [
+        15.3,
+        -1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         123.9,
+         5.1
+        ],
+        "elbow": 8.2,
+        "wrist": [
+         5.1,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 46.55,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8373,
+         -0.0488
+        ],
+        "rot": [
+         28.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        5.1,
+        -0.2
+       ],
+       "armL": {
+        "swing": [
+         3.5,
+         94.1,
+         -2
+        ],
+        "elbow": 5.2,
+        "wrist": [
+         -14.2,
+         0
+        ]
+       },
+       "shoulderR": [
+        5.1,
+        -0.2
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         98.7,
+         -2
+        ],
+        "elbow": 5.2,
+        "wrist": [
+         -14.2,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 46.65,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8355,
+         -0.0488
+        ],
+        "rot": [
+         28.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        2.4,
+        0.1
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         85.4,
+         -2.9
+        ],
+        "elbow": 5,
+        "wrist": [
+         -15.9,
+         0
+        ]
+       },
+       "shoulderR": [
+        2.4,
+        0.1
+       ],
+       "armR": {
+        "swing": [
+         3.4,
+         90,
+         -2.9
+        ],
+        "elbow": 5,
+        "wrist": [
+         -15.9,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 46.95,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8295,
+         -0.0488
+        ],
+        "rot": [
+         28.8,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -2.4,
+        0.8
+       ],
+       "armL": {
+        "swing": [
+         3.4,
+         61.5,
+         -2.5
+        ],
+        "elbow": 7.1,
+        "wrist": [
+         -6.7,
+         0
+        ]
+       },
+       "shoulderR": [
+        -2.4,
+        0.8
+       ],
+       "armR": {
+        "swing": [
+         3.5,
+         66.1,
+         -2.6
+        ],
+        "elbow": 7.1,
+        "wrist": [
+         -6.7,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 47.3,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8265,
+         -0.0483
+        ],
+        "rot": [
+         28.6,
+         0,
+         0
+        ]
+       },
+       "shoulderL": [
+        -3,
+        1.4
+       ],
+       "armL": {
+        "swing": [
+         5.2,
+         36.7,
+         0.5
+        ],
+        "elbow": 9.6,
+        "wrist": [
+         -2,
+         0
+        ]
+       },
+       "fingersL": [
+        0.14,
+        0.23
+       ],
+       "shoulderR": [
+        -3,
+        1.4
+       ],
+       "armR": {
+        "swing": [
+         5.2,
+         40.3,
+         0.3
+        ],
+        "elbow": 9.6,
+        "wrist": [
+         -2,
+         0
+        ]
+       },
+       "fingersR": [
+        0.14,
+        0.23
+       ]
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 47.65,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8252,
+         -0.0463
+        ],
+        "rot": [
+         28,
+         0,
+         0
+        ]
+       },
+       "chest": [
+        -2.1,
+        0,
+        0
+       ],
+       "neck": [
+        -4.6,
+        0,
+        0
+       ],
+       "head": [
+        -8.6,
+        0,
+        0
+       ],
+       "shoulderL": [
+        -3,
+        1.9
+       ],
+       "armL": {
+        "swing": [
+         10.5,
+         9.5,
+         8.5
+        ],
+        "elbow": 11.7,
+        "wrist": [
+         -0.2,
+         0
+        ]
+       },
+       "fingersL": [
+        0.23,
+        0.03
+       ],
+       "shoulderR": [
+        -3,
+        1.9
+       ],
+       "armR": {
+        "swing": [
+         10.5,
+         10,
+         8.5
+        ],
+        "elbow": 11.7,
+        "wrist": [
+         -0.2,
+         0
+        ]
+       },
+       "fingersR": [
+        0.23,
+        0.03
+       ]
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 47.9,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8256,
+         -0.045
+        ],
+        "rot": [
+         27.6,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -9.3,
+        0,
+        0
+       ],
+       "chest": [
+        -2,
+        0,
+        0
+       ],
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -8.5,
+        0,
+        0
+       ],
+       "shoulderL": [
+        -3,
+        2
+       ],
+       "armL": {
+        "swing": [
+         13.6,
+         6,
+         9.8
+        ],
+        "elbow": 12
+       },
+       "fingersL": [
+        0.25,
+        0
+       ],
+       "shoulderR": [
+        -3,
+        2
+       ],
+       "armR": {
+        "swing": [
+         13.6,
+         6,
+         9.8
+        ],
+        "elbow": 12
+       },
+       "fingersR": [
+        0.25,
+        0
+       ]
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 48.45,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8341,
+         -0.042
+        ],
+        "rot": [
+         26.6,
+         0,
+         0
+        ]
+       },
+       "chest": [
+        -1.8,
+        0,
+        0
+       ],
+       "neck": [
+        -4.2,
+        0,
+        0
+       ],
+       "head": [
+        -8.2,
+        0,
+        0
+       ],
+       "armL": {
+        "swing": [
+         18.5,
+         9.6,
+         9.9
+        ],
+        "elbow": 12
+       },
+       "armR": {
+        "swing": [
+         18.5,
+         9.6,
+         9.9
+        ],
+        "elbow": 12
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 49.65,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.836,
+         -0.036
+        ],
+        "rot": [
+         24.7,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -9.4,
+        0,
+        0
+       ],
+       "chest": [
+        -1.4,
+        0,
+        0
+       ],
+       "neck": [
+        -3.6,
+        0,
+        0
+       ],
+       "head": [
+        -7.6,
+        0,
+        0
+       ],
+       "armL": {
+        "swing": [
+         10.9,
+         5.7,
+         9.7
+        ],
+        "elbow": 12
+       },
+       "armR": {
+        "swing": [
+         10.9,
+         5.7,
+         9.7
+        ],
+        "elbow": 12
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 53.15,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8506,
+         0.0006
+        ],
+        "rot": [
+         13.1,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -9.9,
+        0,
+        0
+       ],
+       "chest": [
+        0.8,
+        0,
+        0
+       ],
+       "neck": [
+        -0.3,
+        0,
+        0
+       ],
+       "head": [
+        -4.3,
+        0,
+        0
+       ],
+       "shoulderL": [
+        -1.2,
+        0.2
+       ],
+       "armL": {
+        "swing": [
+         4.3,
+         6.7,
+         9.6
+        ],
+        "elbow": 12
+       },
+       "shoulderR": [
+        -1.2,
+        0.2
+       ],
+       "armR": {
+        "swing": [
+         4.3,
+         6.7,
+         9.6
+        ],
+        "elbow": 12
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 54.55,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.852,
+         0.004
+        ],
+        "rot": [
+         12,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -10,
+        0,
+        0
+       ],
+       "chest": [
+        1,
+        0,
+        0
+       ],
+       "neck": [
+        0,
+        0,
+        0
+       ],
+       "head": [
+        -4,
+        0,
+        0
+       ],
+       "shoulderL": [
+        -1,
+        0
+       ],
+       "armL": {
+        "swing": [
+         4,
+         6.8,
+         9.6
+        ],
+        "elbow": 12
+       },
+       "shoulderR": [
+        -1,
+        0
+       ],
+       "armR": {
+        "swing": [
+         4,
+         6.8,
+         9.6
+        ],
+        "elbow": 12
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 60.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8524,
+         0.0025
+        ],
+        "rot": [
+         11.8,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -9.8,
+        0,
+        0
+       ]
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 61.5,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8558,
+         -0.0113
+        ],
+        "rot": [
+         9.8,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -8.3,
+        0,
+        0
+       ],
+       "chest": [
+        0.8,
+        0,
+        0
+       ],
+       "neck": [
+        0.5,
+        0,
+        0
+       ],
+       "head": [
+        -3.5,
+        0,
+        0
+       ],
+       "shoulderL": [
+        -0.8,
+        0
+       ],
+       "armL": {
+        "swing": [
+         4,
+         6.8,
+         9.6
+        ],
+        "elbow": 12.5
+       },
+       "shoulderR": [
+        -0.8,
+        0
+       ],
+       "armR": {
+        "swing": [
+         4,
+         6.8,
+         9.6
+        ],
+        "elbow": 12.5
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 63.55,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.8661,
+         -0.0523
+        ],
+        "rot": [
+         4.1,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -3.8,
+        0,
+        0
+       ],
+       "chest": [
+        0.1,
+        0,
+        0
+       ],
+       "neck": [
+        1.8,
+        0,
+        0
+       ],
+       "head": [
+        -2.2,
+        0,
+        0
+       ],
+       "shoulderL": [
+        -0.1,
+        0
+       ],
+       "armL": {
+        "swing": [
+         4,
+         6.8,
+         9.6
+        ],
+        "elbow": 13.8
+       },
+       "shoulderR": [
+        -0.1,
+        0
+       ],
+       "armR": {
+        "swing": [
+         4,
+         6.8,
+         9.6
+        ],
+        "elbow": 13.8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 64.4,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.868,
+         -0.0599
+        ],
+        "rot": [
+         3,
+         0,
+         0
+        ]
+       },
+       "spine": [
+        -3,
+        0,
+        0
+       ],
+       "chest": [
+        0,
+        0,
+        0
+       ],
+       "neck": [
+        2,
+        0,
+        0
+       ],
+       "head": [
+        -2,
+        0,
+        0
+       ],
+       "shoulderL": [
+        0,
+        0
+       ],
+       "armL": {
+        "swing": [
+         4,
+         6.8,
+         9.6
+        ],
+        "elbow": 14
+       },
+       "shoulderR": [
+        0,
+        0
+       ],
+       "armR": {
+        "swing": [
+         4,
+         6.8,
+         9.6
+        ],
+        "elbow": 14
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 66.0,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.868,
+         -0.06
+        ],
+        "rot": [
+         3,
+         0,
+         0
+        ]
+       }
+      },
+      "ease": "steady"
+     }
+    ]
+   }
+  ]
+ }
+}

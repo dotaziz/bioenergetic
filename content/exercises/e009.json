@@ -1,0 +1,11311 @@
+{
+ "id": "e009",
+ "number": "9",
+ "title": "Kicking",
+ "page": 52,
+ "section": "First steps",
+ "position": "lying on your back",
+ "seconds": 66,
+ "still": 35,
+ "purpose": "Gives your legs a way to protest, with loose kicks that move through your whole body.",
+ "why": "Many of us keep our legs quiet and passive. Lowen saw kicking as the body's way to say it objects, and he thought everyone has something to kick about. When your legs stay loose, each kick travels like a whip, right up to your head.",
+ "feels": [
+  "Your heels and calves landing together",
+  "Your head nodding with each kick",
+  "Warm legs and quick breath",
+  "Annoyance, laughter, or nothing much"
+ ],
+ "steps": [
+  "Lie on a thick mattress on the floor, or a bed with no footboard. Stretch your legs out.",
+  "Keep your knees almost straight but soft, and let your ankles flop.",
+  "Kick up and down, one leg after the other. Let the heel and calf land together.",
+  "Begin gently, then add a little height and speed.",
+  "If it feels good, hold the sides of the mattress and kick harder and faster for a few seconds.",
+  "Let the kicks shrink by themselves, then rest until your breath is quiet."
+ ],
+ "notice": [
+  "Does your head move with the kicks, or do you hold it still?",
+  "Does your whole leg land, or only the heel?",
+  "Can the kicking fade out, or do you stop it sharply?"
+ ],
+ "cautions": [
+  "Kick only on a mattress or bed, with clear space around your feet and head.",
+  "Stop if your back, hips or knees hurt, and stop whenever you want to.",
+  "Losing your breath or feeling a little dizzy usually passes with rest. Sit up only when it has.",
+  "Ask your doctor first if you have a heart condition, a back or hip injury, or are pregnant."
+ ],
+ "equipment": [
+  "Mattress"
+ ],
+ "cues": [
+  {
+   "at": 0,
+   "say": "Lie back, legs long and loose."
+  },
+  {
+   "at": 4.2,
+   "say": "Kick gently, one leg and then the other."
+  },
+  {
+   "at": 11,
+   "say": "Let your heel and calf land together."
+  },
+  {
+   "at": 18.5,
+   "say": "A little higher now, still easy."
+  },
+  {
+   "at": 26.7,
+   "say": "Now hold the sides of the mattress."
+  },
+  {
+   "at": 31.5,
+   "say": "Kick harder if you like. Let your head move too."
+  },
+  {
+   "at": 40.9,
+   "say": "Now let the kicks fade by themselves."
+  },
+  {
+   "at": 51.1,
+   "say": "Rest. Your breath will find its own way back."
+  },
+  {
+   "at": 59,
+   "say": "Feel the weight of your legs."
+  }
+ ],
+ "clip": {
+  "end": 66,
+  "loopFrom": 0,
+  "camera": {
+   "target": [
+    0,
+    0.47,
+    0.14
+   ],
+   "turn": 68,
+   "lift": 13,
+   "distance": 3.3
+  },
+  "props": [
+   {
+    "kind": "mattress"
+   }
+  ],
+  "actors": [
+   {
+    "frames": [
+     {
+      "t": 0,
+      "set": {
+       "root": {
+        "pos": [
+         0,
+         0.2,
+         0
+        ],
+        "rot": [
+         -92,
+         0,
+         0
+        ],
+        "settle": 0.13
+       },
+       "spine": [
+        2,
+        0,
+        0
+       ],
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 24
+       },
+       "armL": {
+        "hand": [
+         0.34,
+         0.169,
+         -0.03
+        ],
+        "at": "palm",
+        "point": [
+         0.25,
+         0.085,
+         1
+        ],
+        "palm": [
+         -0.24,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         0.1,
+         -0.3
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.34,
+         0.169,
+         -0.03
+        ],
+        "at": "palm",
+        "point": [
+         -0.25,
+         0.085,
+         1
+        ],
+        "palm": [
+         0.24,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         0.1,
+         -0.3
+        ]
+       },
+       "fingersL": [
+        0.025,
+        0.18
+       ],
+       "fingersR": [
+        0.025,
+        0.18
+       ],
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      },
+      "base": "lie"
+     },
+     {
+      "t": 4.4,
+      "set": {}
+     },
+     {
+      "t": 4.689,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         1.2,
+         8,
+         8
+        ],
+        "knee": 9.2,
+        "ankle": 28
+       }
+      }
+     },
+     {
+      "t": 5.016,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         14.7,
+         8,
+         8
+        ],
+        "knee": 13.9,
+        "ankle": 29
+       }
+      }
+     },
+     {
+      "t": 5.362,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         29,
+         8,
+         8
+        ],
+        "knee": 16.3,
+        "ankle": 24
+       }
+      }
+     },
+     {
+      "t": 5.67,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         33.9,
+         8,
+         8
+        ],
+        "knee": 16.1,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -2.6,
+         8,
+         8
+        ],
+        "knee": 6.2,
+        "ankle": 26
+       }
+      }
+     },
+     {
+      "t": 5.978,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         23.5,
+         8,
+         8
+        ],
+        "knee": 11.1,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         7.8,
+         8,
+         8
+        ],
+        "knee": 10.8,
+        "ankle": 29
+       }
+      }
+     },
+     {
+      "t": 6.17,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         10.1,
+         8,
+         8
+        ],
+        "knee": 7.3,
+        "ankle": 14
+       },
+       "legR": {
+        "swing": [
+         16.9,
+         8,
+         8
+        ],
+        "knee": 12.9,
+        "ankle": 29
+       }
+      }
+     },
+     {
+      "t": 6.324,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         24.1,
+         8,
+         8
+        ],
+        "knee": 14.1,
+        "ankle": 27
+       }
+      }
+     },
+     {
+      "t": 6.461,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -2.1,
+         8,
+         8
+        ],
+        "knee": 5.9,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         29.7,
+         8,
+         8
+        ],
+        "knee": 14.7,
+        "ankle": 24
+       },
+       "neck": [
+        -1.2,
+        0,
+        0
+       ],
+       "head": [
+        -3.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 6.643,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         34.9,
+         8,
+         8
+        ],
+        "knee": 14.8,
+        "ankle": 20
+       },
+       "neck": [
+        0.1,
+        0,
+        0
+       ],
+       "head": [
+        -2.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 6.802,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -2.6,
+         8,
+         8
+        ],
+        "knee": 6.8,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         36.1,
+         8,
+         8
+        ],
+        "knee": 14.6,
+        "ankle": 15
+       },
+       "neck": [
+        -2.5,
+        0,
+        0
+       ],
+       "head": [
+        -4.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 7.007,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         3.9,
+         8,
+         8
+        ],
+        "knee": 10.7,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         30.6,
+         8,
+         8
+        ],
+        "knee": 11.9,
+        "ankle": 11
+       },
+       "neck": [
+        -4.7,
+        0,
+        0
+       ],
+       "head": [
+        -6.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 7.235,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         14.6,
+         8,
+         8
+        ],
+        "knee": 14.3,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         16.8,
+         8,
+         8
+        ],
+        "knee": 8.2,
+        "ankle": 12
+       },
+       "neck": [
+        -6,
+        0,
+        0
+       ],
+       "head": [
+        -7.9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 7.463,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         26.2,
+         8,
+         8
+        ],
+        "knee": 16.6,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 7.592,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         32.2,
+         8,
+         8
+        ],
+        "knee": 17.4,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -2,
+         8,
+         8
+        ],
+        "knee": 6,
+        "ankle": 20
+       },
+       "neck": [
+        -1,
+        0,
+        0
+       ],
+       "head": [
+        -3.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 7.765,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         37.7,
+         8,
+         8
+        ],
+        "knee": 17.6,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        0.4,
+        0,
+        0
+       ],
+       "head": [
+        -2.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 7.916,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         39,
+         8,
+         8
+        ],
+        "knee": 17.3,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -2.5,
+         8,
+         8
+        ],
+        "knee": 7.3,
+        "ankle": 26
+       },
+       "neck": [
+        -2.3,
+        0,
+        0
+       ],
+       "head": [
+        -4.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 8.111,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         33.1,
+         8,
+         8
+        ],
+        "knee": 13.9,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         4.4,
+         8,
+         8
+        ],
+        "knee": 12,
+        "ankle": 29
+       },
+       "neck": [
+        -4.7,
+        0,
+        0
+       ],
+       "head": [
+        -6.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 8.327,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         18.3,
+         8,
+         8
+        ],
+        "knee": 9.2,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         15.8,
+         8,
+         8
+        ],
+        "knee": 16.3,
+        "ankle": 29
+       },
+       "neck": [
+        -6.1,
+        0,
+        0
+       ],
+       "head": [
+        -7.9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 8.543,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         28.1,
+         8,
+         8
+        ],
+        "knee": 19.1,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 8.672,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.8,
+         8,
+         8
+        ],
+        "knee": 6.2,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         34.4,
+         8,
+         8
+        ],
+        "knee": 20,
+        "ankle": 24
+       },
+       "neck": [
+        -0.7,
+        0,
+        0
+       ],
+       "head": [
+        -3.2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 8.844,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         40.3,
+         8,
+         8
+        ],
+        "knee": 20.2,
+        "ankle": 20
+       },
+       "neck": [
+        0.7,
+        0,
+        0
+       ],
+       "head": [
+        -2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 8.995,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -2.5,
+         8,
+         8
+        ],
+        "knee": 7.6,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         41.7,
+         8,
+         8
+        ],
+        "knee": 20,
+        "ankle": 15
+       },
+       "neck": [
+        -2.1,
+        0,
+        0
+       ],
+       "head": [
+        -4.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 9.188,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         4.1,
+         8,
+         8
+        ],
+        "knee": 12.6,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         35.5,
+         8,
+         8
+        ],
+        "knee": 15.9,
+        "ankle": 11
+       },
+       "neck": [
+        -4.7,
+        0,
+        0
+       ],
+       "head": [
+        -6.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 9.404,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         15.3,
+         8,
+         8
+        ],
+        "knee": 17.3,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         19.7,
+         8,
+         8
+        ],
+        "knee": 10.3,
+        "ankle": 12
+       },
+       "neck": [
+        -6.1,
+        0,
+        0
+       ],
+       "head": [
+        -8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 9.619,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         27.2,
+         8,
+         8
+        ],
+        "knee": 20.4,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 9.75,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         33.4,
+         8,
+         8
+        ],
+        "knee": 21.3,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -1.7,
+         8,
+         8
+        ],
+        "knee": 6.3,
+        "ankle": 20
+       },
+       "neck": [
+        -0.4,
+        0,
+        0
+       ],
+       "head": [
+        -3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 9.926,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         39.2,
+         8,
+         8
+        ],
+        "knee": 21.6,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        1.1,
+        0,
+        0
+       ],
+       "head": [
+        -1.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 10.08,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         40.5,
+         8,
+         8
+        ],
+        "knee": 21.3,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -2.4,
+         8,
+         8
+        ],
+        "knee": 8,
+        "ankle": 26
+       },
+       "neck": [
+        -1.9,
+        0,
+        0
+       ],
+       "head": [
+        -4.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 10.277,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         34.5,
+         8,
+         8
+        ],
+        "knee": 16.9,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         4.6,
+         8,
+         8
+        ],
+        "knee": 13.7,
+        "ankle": 29
+       },
+       "neck": [
+        -4.7,
+        0,
+        0
+       ],
+       "head": [
+        -6.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 10.496,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         19.1,
+         8,
+         8
+        ],
+        "knee": 10.8,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         16.4,
+         8,
+         8
+        ],
+        "knee": 19,
+        "ankle": 29
+       },
+       "neck": [
+        -6.2,
+        0,
+        0
+       ],
+       "head": [
+        -8.1,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 10.716,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         29.1,
+         8,
+         8
+        ],
+        "knee": 22.5,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 10.84,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.8,
+         8,
+         8
+        ],
+        "knee": 6.2,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         35.7,
+         8,
+         8
+        ],
+        "knee": 23.5,
+        "ankle": 24
+       },
+       "neck": [
+        -0.5,
+        0,
+        0
+       ],
+       "head": [
+        -3.1,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 11.005,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         41.8,
+         8,
+         8
+        ],
+        "knee": 23.8,
+        "ankle": 20
+       },
+       "neck": [
+        1,
+        0,
+        0
+       ],
+       "head": [
+        -1.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 11.15,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -2.4,
+         8,
+         8
+        ],
+        "knee": 7.7,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         43.2,
+         8,
+         8
+        ],
+        "knee": 23.5,
+        "ankle": 15
+       },
+       "neck": [
+        -2,
+        0,
+        0
+       ],
+       "head": [
+        -4.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 11.336,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         5.1,
+         8,
+         8
+        ],
+        "knee": 12.9,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         36.8,
+         8,
+         8
+        ],
+        "knee": 18.5,
+        "ankle": 11
+       },
+       "neck": [
+        -4.7,
+        0,
+        0
+       ],
+       "head": [
+        -6.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 11.543,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         17.5,
+         8,
+         8
+        ],
+        "knee": 17.6,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         20.5,
+         8,
+         8
+        ],
+        "knee": 11.6,
+        "ankle": 12
+       },
+       "neck": [
+        -6.2,
+        0,
+        0
+       ],
+       "head": [
+        -8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 11.75,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         30.8,
+         8,
+         8
+        ],
+        "knee": 20.8,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 11.874,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         37.7,
+         8,
+         8
+        ],
+        "knee": 21.8,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -1.6,
+         8,
+         8
+        ],
+        "knee": 6.4,
+        "ankle": 20
+       },
+       "neck": [
+        -0.3,
+        0,
+        0
+       ],
+       "head": [
+        -2.9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 12.041,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         44.1,
+         8,
+         8
+        ],
+        "knee": 22,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        1.3,
+        0,
+        0
+       ],
+       "head": [
+        -1.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 12.186,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         45.7,
+         8,
+         8
+        ],
+        "knee": 21.7,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -2.3,
+         8,
+         8
+        ],
+        "knee": 7.5,
+        "ankle": 26
+       },
+       "neck": [
+        -1.8,
+        0,
+        0
+       ],
+       "head": [
+        -4.2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 12.373,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         38.9,
+         8,
+         8
+        ],
+        "knee": 17.2,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         5.4,
+         8,
+         8
+        ],
+        "knee": 12.5,
+        "ankle": 29
+       },
+       "neck": [
+        -4.7,
+        0,
+        0
+       ],
+       "head": [
+        -6.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 12.581,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         21.8,
+         8,
+         8
+        ],
+        "knee": 11,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         18.3,
+         8,
+         8
+        ],
+        "knee": 17.1,
+        "ankle": 29
+       },
+       "neck": [
+        -6.3,
+        0,
+        0
+       ],
+       "head": [
+        -8.1,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 12.789,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         32.2,
+         8,
+         8
+        ],
+        "knee": 20.1,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 12.908,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.5,
+         8,
+         8
+        ],
+        "knee": 6.5,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         39.3,
+         8,
+         8
+        ],
+        "knee": 21.1,
+        "ankle": 24
+       },
+       "neck": [
+        0,
+        0,
+        0
+       ],
+       "head": [
+        -2.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 13.066,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         46,
+         8,
+         8
+        ],
+        "knee": 21.3,
+        "ankle": 20
+       },
+       "neck": [
+        1.6,
+        0,
+        0
+       ],
+       "head": [
+        -1.2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 13.205,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -2.4,
+         8,
+         8
+        ],
+        "knee": 8,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         47.6,
+         8,
+         8
+        ],
+        "knee": 21,
+        "ankle": 15
+       },
+       "neck": [
+        -1.7,
+        0,
+        0
+       ],
+       "head": [
+        -4.1,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 13.384,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         4.9,
+         8,
+         8
+        ],
+        "knee": 13.7,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         40.5,
+         8,
+         8
+        ],
+        "knee": 16.7,
+        "ankle": 11
+       },
+       "neck": [
+        -4.7,
+        0,
+        0
+       ],
+       "head": [
+        -6.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 13.582,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         17,
+         8,
+         8
+        ],
+        "knee": 19,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         22.8,
+         8,
+         8
+        ],
+        "knee": 10.7,
+        "ankle": 12
+       },
+       "neck": [
+        -6.3,
+        0,
+        0
+       ],
+       "head": [
+        -8.2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 13.781,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         30,
+         8,
+         8
+        ],
+        "knee": 22.4,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 13.899,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         36.7,
+         8,
+         8
+        ],
+        "knee": 23.5,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -1.4,
+         8,
+         8
+        ],
+        "knee": 6.6,
+        "ankle": 20
+       },
+       "neck": [
+        0.2,
+        0,
+        0
+       ],
+       "head": [
+        -2.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 14.057,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         43,
+         8,
+         8
+        ],
+        "knee": 23.8,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        1.9,
+        0,
+        0
+       ],
+       "head": [
+        -1,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 14.196,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         44.5,
+         8,
+         8
+        ],
+        "knee": 23.5,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -2.2,
+         8,
+         8
+        ],
+        "knee": 8.1,
+        "ankle": 26
+       },
+       "neck": [
+        -1.6,
+        0,
+        0
+       ],
+       "head": [
+        -4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 14.374,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         37.8,
+         8,
+         8
+        ],
+        "knee": 18.5,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         6.1,
+         8,
+         8
+        ],
+        "knee": 13.8,
+        "ankle": 29
+       },
+       "neck": [
+        -4.7,
+        0,
+        0
+       ],
+       "head": [
+        -6.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 14.571,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         21.2,
+         8,
+         8
+        ],
+        "knee": 11.6,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         19.9,
+         8,
+         8
+        ],
+        "knee": 19,
+        "ankle": 29
+       },
+       "neck": [
+        -6.4,
+        0,
+        0
+       ],
+       "head": [
+        -8.2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 14.769,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         34.7,
+         8,
+         8
+        ],
+        "knee": 22.6,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 14.883,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.6,
+         8,
+         8
+        ],
+        "knee": 6.4,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         42.3,
+         8,
+         8
+        ],
+        "knee": 23.6,
+        "ankle": 24
+       },
+       "neck": [
+        -0.1,
+        0,
+        0
+       ],
+       "head": [
+        -2.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 15.034,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         49.4,
+         8,
+         8
+        ],
+        "knee": 23.9,
+        "ankle": 20
+       },
+       "neck": [
+        1.5,
+        0,
+        0
+       ],
+       "head": [
+        -1.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 15.167,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -2.1,
+         8,
+         8
+        ],
+        "knee": 7.2,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         51.1,
+         8,
+         8
+        ],
+        "knee": 23.6,
+        "ankle": 15
+       },
+       "neck": [
+        -1.8,
+        0,
+        0
+       ],
+       "head": [
+        -4.2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 15.338,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         6.6,
+         8,
+         8
+        ],
+        "knee": 11.6,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         43.6,
+         8,
+         8
+        ],
+        "knee": 18.6,
+        "ankle": 11
+       },
+       "neck": [
+        -4.7,
+        0,
+        0
+       ],
+       "head": [
+        -6.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 15.528,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         21,
+         8,
+         8
+        ],
+        "knee": 15.8,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         24.6,
+         8,
+         8
+        ],
+        "knee": 11.7,
+        "ankle": 12
+       },
+       "neck": [
+        -6.3,
+        0,
+        0
+       ],
+       "head": [
+        -8.1,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 15.717,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         36.4,
+         8,
+         8
+        ],
+        "knee": 18.5,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 15.831,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         44.5,
+         8,
+         8
+        ],
+        "knee": 19.3,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -1.2,
+         8,
+         8
+        ],
+        "knee": 6.8,
+        "ankle": 20
+       },
+       "neck": [
+        0.5,
+        0,
+        0
+       ],
+       "head": [
+        -2.2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 15.982,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         51.9,
+         8,
+         8
+        ],
+        "knee": 19.6,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        2.4,
+        0,
+        0
+       ],
+       "head": [
+        -0.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 16.114,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         53.7,
+         8,
+         8
+        ],
+        "knee": 19.3,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -2.2,
+         8,
+         8
+        ],
+        "knee": 8.2,
+        "ankle": 26
+       },
+       "neck": [
+        -1.3,
+        0,
+        0
+       ],
+       "head": [
+        -3.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 16.284,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         45.8,
+         8,
+         8
+        ],
+        "knee": 15.4,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         6.1,
+         8,
+         8
+        ],
+        "knee": 14,
+        "ankle": 29
+       },
+       "neck": [
+        -4.6,
+        0,
+        0
+       ],
+       "head": [
+        -6.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 16.473,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         25.9,
+         8,
+         8
+        ],
+        "knee": 10,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         20,
+         8,
+         8
+        ],
+        "knee": 19.4,
+        "ankle": 29
+       },
+       "neck": [
+        -6.5,
+        0,
+        0
+       ],
+       "head": [
+        -8.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 16.662,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         34.8,
+         8,
+         8
+        ],
+        "knee": 23,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 16.773,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.1,
+         8,
+         8
+        ],
+        "knee": 6.9,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         42.5,
+         8,
+         8
+        ],
+        "knee": 24.1,
+        "ankle": 24
+       },
+       "neck": [
+        0.8,
+        0,
+        0
+       ],
+       "head": [
+        -1.9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 16.922,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         49.6,
+         8,
+         8
+        ],
+        "knee": 24.4,
+        "ankle": 20
+       },
+       "neck": [
+        2.7,
+        0,
+        0
+       ],
+       "head": [
+        -0.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 17.053,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -2.2,
+         8,
+         8
+        ],
+        "knee": 6.7,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         51.3,
+         8,
+         8
+        ],
+        "knee": 24.1,
+        "ankle": 15
+       },
+       "neck": [
+        -1.1,
+        0,
+        0
+       ],
+       "head": [
+        -3.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 17.22,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         5.8,
+         8,
+         8
+        ],
+        "knee": 10.5,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         43.8,
+         8,
+         8
+        ],
+        "knee": 19,
+        "ankle": 11
+       },
+       "neck": [
+        -4.6,
+        0,
+        0
+       ],
+       "head": [
+        -6.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 17.406,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         19.3,
+         8,
+         8
+        ],
+        "knee": 14,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         24.7,
+         8,
+         8
+        ],
+        "knee": 11.9,
+        "ankle": 12
+       },
+       "neck": [
+        -6.5,
+        0,
+        0
+       ],
+       "head": [
+        -8.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 17.593,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         33.7,
+         8,
+         8
+        ],
+        "knee": 16.3,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 17.703,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         41.2,
+         8,
+         8
+        ],
+        "knee": 17,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -1.2,
+         8,
+         8
+        ],
+        "knee": 6.8,
+        "ankle": 20
+       },
+       "neck": [
+        0.5,
+        0,
+        0
+       ],
+       "head": [
+        -2.1,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 17.85,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         48.2,
+         8,
+         8
+        ],
+        "knee": 17.2,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        2.4,
+        0,
+        0
+       ],
+       "head": [
+        -0.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 17.978,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         49.8,
+         8,
+         8
+        ],
+        "knee": 17,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -2,
+         8,
+         8
+        ],
+        "knee": 7.3,
+        "ankle": 26
+       },
+       "neck": [
+        -1.3,
+        0,
+        0
+       ],
+       "head": [
+        -3.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 18.143,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         42.5,
+         8,
+         8
+        ],
+        "knee": 13.7,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         7.2,
+         8,
+         8
+        ],
+        "knee": 11.8,
+        "ankle": 29
+       },
+       "neck": [
+        -4.6,
+        0,
+        0
+       ],
+       "head": [
+        -6.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 18.327,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         23.9,
+         8,
+         8
+        ],
+        "knee": 9.1,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         22.6,
+         8,
+         8
+        ],
+        "knee": 16,
+        "ankle": 29
+       },
+       "neck": [
+        -6.5,
+        0,
+        0
+       ],
+       "head": [
+        -8.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 18.51,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         39,
+         8,
+         8
+        ],
+        "knee": 18.8,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 18.614,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.3,
+         8,
+         8
+        ],
+        "knee": 6.7,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         47.6,
+         8,
+         8
+        ],
+        "knee": 19.7,
+        "ankle": 24
+       },
+       "neck": [
+        0.4,
+        0,
+        0
+       ],
+       "head": [
+        -2.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 18.752,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         55.5,
+         8,
+         8
+        ],
+        "knee": 19.9,
+        "ankle": 20
+       },
+       "neck": [
+        2.2,
+        0,
+        0
+       ],
+       "head": [
+        -0.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 18.873,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -2.1,
+         8,
+         8
+        ],
+        "knee": 7.4,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         57.4,
+         8,
+         8
+        ],
+        "knee": 19.7,
+        "ankle": 15
+       },
+       "neck": [
+        -1.4,
+        0,
+        0
+       ],
+       "head": [
+        -3.9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 19.029,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         6.5,
+         8,
+         8
+        ],
+        "knee": 12.1,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         49,
+         8,
+         8
+        ],
+        "knee": 15.7,
+        "ankle": 11
+       },
+       "neck": [
+        -4.6,
+        0,
+        0
+       ],
+       "head": [
+        -6.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 19.201,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         20.9,
+         8,
+         8
+        ],
+        "knee": 16.5,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         27.9,
+         8,
+         8
+        ],
+        "knee": 10.1,
+        "ankle": 12
+       },
+       "neck": [
+        -6.4,
+        0,
+        0
+       ],
+       "head": [
+        -8.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 19.374,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         36.3,
+         8,
+         8
+        ],
+        "knee": 19.4,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 19.478,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         44.3,
+         8,
+         8
+        ],
+        "knee": 20.3,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -0.9,
+         8,
+         8
+        ],
+        "knee": 7.1,
+        "ankle": 20
+       },
+       "neck": [
+        1.2,
+        0,
+        0
+       ],
+       "head": [
+        -1.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 19.617,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         51.6,
+         8,
+         8
+        ],
+        "knee": 20.6,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        3.2,
+        0,
+        0
+       ],
+       "head": [
+        0.2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 19.739,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         53.4,
+         8,
+         8
+        ],
+        "knee": 20.3,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -2,
+         8,
+         8
+        ],
+        "knee": 7.5,
+        "ankle": 26
+       },
+       "neck": [
+        -0.9,
+        0,
+        0
+       ],
+       "head": [
+        -3.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 19.895,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         45.6,
+         8,
+         8
+        ],
+        "knee": 16.1,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         6.8,
+         8,
+         8
+        ],
+        "knee": 12.5,
+        "ankle": 29
+       },
+       "neck": [
+        -4.6,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 20.069,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         25.8,
+         8,
+         8
+        ],
+        "knee": 10.4,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         21.5,
+         8,
+         8
+        ],
+        "knee": 17,
+        "ankle": 29
+       },
+       "neck": [
+        -6.6,
+        0,
+        0
+       ],
+       "head": [
+        -8.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 20.242,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         37.3,
+         8,
+         8
+        ],
+        "knee": 20.1,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 20.343,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.1,
+         8,
+         8
+        ],
+        "knee": 6.9,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         45.5,
+         8,
+         8
+        ],
+        "knee": 21,
+        "ankle": 24
+       },
+       "neck": [
+        0.8,
+        0,
+        0
+       ],
+       "head": [
+        -2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 20.477,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         53,
+         8,
+         8
+        ],
+        "knee": 21.3,
+        "ankle": 20
+       },
+       "neck": [
+        2.7,
+        0,
+        0
+       ],
+       "head": [
+        -0.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 20.594,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.9,
+         8,
+         8
+        ],
+        "knee": 7.7,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         54.9,
+         8,
+         8
+        ],
+        "knee": 21,
+        "ankle": 15
+       },
+       "neck": [
+        -1.2,
+        0,
+        0
+       ],
+       "head": [
+        -3.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 20.745,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         7.8,
+         8,
+         8
+        ],
+        "knee": 12.9,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         46.8,
+         8,
+         8
+        ],
+        "knee": 16.6,
+        "ankle": 11
+       },
+       "neck": [
+        -4.6,
+        0,
+        0
+       ],
+       "head": [
+        -6.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 20.913,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         23.8,
+         8,
+         8
+        ],
+        "knee": 17.7,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         26.6,
+         8,
+         8
+        ],
+        "knee": 10.7,
+        "ankle": 12
+       },
+       "neck": [
+        -6.5,
+        0,
+        0
+       ],
+       "head": [
+        -8.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 21.08,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         41.1,
+         8,
+         8
+        ],
+        "knee": 20.9,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 21.18,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         50.1,
+         8,
+         8
+        ],
+        "knee": 21.9,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -1.1,
+         8,
+         8
+        ],
+        "knee": 6.9,
+        "ankle": 20
+       },
+       "neck": [
+        0.9,
+        0,
+        0
+       ],
+       "head": [
+        -1.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 21.313,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         58.3,
+         8,
+         8
+        ],
+        "knee": 22.1,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        2.9,
+        0,
+        0
+       ],
+       "head": [
+        -0.1,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 21.429,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         60.3,
+         8,
+         8
+        ],
+        "knee": 21.8,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -1.8,
+         8,
+         8
+        ],
+        "knee": 8.3,
+        "ankle": 26
+       },
+       "neck": [
+        -1.1,
+        0,
+        0
+       ],
+       "head": [
+        -3.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 21.579,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         51.5,
+         8,
+         8
+        ],
+        "knee": 17.3,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         7.9,
+         8,
+         8
+        ],
+        "knee": 14.3,
+        "ankle": 29
+       },
+       "neck": [
+        -4.6,
+        0,
+        0
+       ],
+       "head": [
+        -6.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 21.745,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         29.4,
+         8,
+         8
+        ],
+        "knee": 11,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         24.2,
+         8,
+         8
+        ],
+        "knee": 19.8,
+        "ankle": 29
+       },
+       "neck": [
+        -6.6,
+        0,
+        0
+       ],
+       "head": [
+        -8.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 21.911,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         41.6,
+         8,
+         8
+        ],
+        "knee": 23.5,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 22.01,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -0.8,
+         8,
+         8
+        ],
+        "knee": 7.2,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         50.7,
+         8,
+         8
+        ],
+        "knee": 24.6,
+        "ankle": 24
+       },
+       "neck": [
+        1.4,
+        0,
+        0
+       ],
+       "head": [
+        -1.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 22.143,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         59,
+         8,
+         8
+        ],
+        "knee": 24.9,
+        "ankle": 20
+       },
+       "neck": [
+        3.6,
+        0,
+        0
+       ],
+       "head": [
+        0.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 22.259,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -2,
+         8,
+         8
+        ],
+        "knee": 8,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         61.1,
+         8,
+         8
+        ],
+        "knee": 24.6,
+        "ankle": 15
+       },
+       "neck": [
+        -0.7,
+        0,
+        0
+       ],
+       "head": [
+        -3.2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 22.408,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         7.1,
+         8,
+         8
+        ],
+        "knee": 13.7,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         52.2,
+         8,
+         8
+        ],
+        "knee": 19.3,
+        "ankle": 11
+       },
+       "neck": [
+        -4.6,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 22.574,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         22.2,
+         8,
+         8
+        ],
+        "knee": 18.9,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         29.8,
+         8,
+         8
+        ],
+        "knee": 12.1,
+        "ankle": 12
+       },
+       "neck": [
+        -6.7,
+        0,
+        0
+       ],
+       "head": [
+        -8.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 22.74,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         38.4,
+         8,
+         8
+        ],
+        "knee": 22.4,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 22.836,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         46.8,
+         8,
+         8
+        ],
+        "knee": 23.5,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -0.7,
+         8,
+         8
+        ],
+        "knee": 7.3,
+        "ankle": 20
+       },
+       "neck": [
+        1.5,
+        0,
+        0
+       ],
+       "head": [
+        -1.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 22.964,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         54.6,
+         8,
+         8
+        ],
+        "knee": 23.7,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        3.7,
+        0,
+        0
+       ],
+       "head": [
+        0.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 23.076,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         56.5,
+         8,
+         8
+        ],
+        "knee": 23.4,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -1.8,
+         8,
+         8
+        ],
+        "knee": 7.5,
+        "ankle": 26
+       },
+       "neck": [
+        -0.7,
+        0,
+        0
+       ],
+       "head": [
+        -3.2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 23.219,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         48.2,
+         8,
+         8
+        ],
+        "knee": 18.5,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         8.4,
+         8,
+         8
+        ],
+        "knee": 12.4,
+        "ankle": 29
+       },
+       "neck": [
+        -4.6,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 23.379,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         27.4,
+         8,
+         8
+        ],
+        "knee": 11.6,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         25.3,
+         8,
+         8
+        ],
+        "knee": 16.9,
+        "ankle": 29
+       },
+       "neck": [
+        -6.7,
+        0,
+        0
+       ],
+       "head": [
+        -8.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 23.539,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         43.5,
+         8,
+         8
+        ],
+        "knee": 20,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 23.634,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1,
+         8,
+         8
+        ],
+        "knee": 7,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         52.9,
+         8,
+         8
+        ],
+        "knee": 20.9,
+        "ankle": 24
+       },
+       "neck": [
+        1.1,
+        0,
+        0
+       ],
+       "head": [
+        -1.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 23.761,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         61.6,
+         8,
+         8
+        ],
+        "knee": 21.1,
+        "ankle": 20
+       },
+       "neck": [
+        3.1,
+        0,
+        0
+       ],
+       "head": [
+        0.1,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 23.873,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.9,
+         8,
+         8
+        ],
+        "knee": 8,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         63.7,
+         8,
+         8
+        ],
+        "knee": 20.8,
+        "ankle": 15
+       },
+       "neck": [
+        -1,
+        0,
+        0
+       ],
+       "head": [
+        -3.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 24.016,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         7.5,
+         8,
+         8
+        ],
+        "knee": 13.6,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         54.5,
+         8,
+         8
+        ],
+        "knee": 16.5,
+        "ankle": 11
+       },
+       "neck": [
+        -4.6,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 24.175,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         23.2,
+         8,
+         8
+        ],
+        "knee": 18.7,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         31.1,
+         8,
+         8
+        ],
+        "knee": 10.6,
+        "ankle": 12
+       },
+       "neck": [
+        -6.6,
+        0,
+        0
+       ],
+       "head": [
+        -8.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 24.334,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         40.1,
+         8,
+         8
+        ],
+        "knee": 22.2,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 24.425,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         48.9,
+         8,
+         8
+        ],
+        "knee": 23.2,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -0.6,
+         8,
+         8
+        ],
+        "knee": 7.4,
+        "ankle": 20
+       },
+       "neck": [
+        1.8,
+        0,
+        0
+       ],
+       "head": [
+        -1.1,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 24.548,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         57,
+         8,
+         8
+        ],
+        "knee": 23.5,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        4,
+        0,
+        0
+       ],
+       "head": [
+        0.9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 24.655,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         58.9,
+         8,
+         8
+        ],
+        "knee": 23.2,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -1.9,
+         8,
+         8
+        ],
+        "knee": 6.6,
+        "ankle": 26
+       },
+       "neck": [
+        -0.5,
+        0,
+        0
+       ],
+       "head": [
+        -3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 24.793,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         50.3,
+         8,
+         8
+        ],
+        "knee": 18.3,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         7.8,
+         8,
+         8
+        ],
+        "knee": 10.2,
+        "ankle": 29
+       },
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 24.946,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         28.7,
+         8,
+         8
+        ],
+        "knee": 11.5,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         24,
+         8,
+         8
+        ],
+        "knee": 13.5,
+        "ankle": 29
+       },
+       "neck": [
+        -6.8,
+        0,
+        0
+       ],
+       "head": [
+        -8.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 25.099,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         41.3,
+         8,
+         8
+        ],
+        "knee": 15.7,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 25.188,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -0.8,
+         8,
+         8
+        ],
+        "knee": 7.2,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         50.3,
+         8,
+         8
+        ],
+        "knee": 16.4,
+        "ankle": 24
+       },
+       "neck": [
+        1.3,
+        0,
+        0
+       ],
+       "head": [
+        -1.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 25.306,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         58.6,
+         8,
+         8
+        ],
+        "knee": 16.6,
+        "ankle": 20
+       },
+       "neck": [
+        3.4,
+        0,
+        0
+       ],
+       "head": [
+        0.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 25.41,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.6,
+         8,
+         8
+        ],
+        "knee": 6.6,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         60.6,
+         8,
+         8
+        ],
+        "knee": 16.4,
+        "ankle": 15
+       },
+       "neck": [
+        -0.8,
+        0,
+        0
+       ],
+       "head": [
+        -3.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 25.543,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         9.1,
+         8,
+         8
+        ],
+        "knee": 10.3,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         51.8,
+         8,
+         8
+        ],
+        "knee": 13.2,
+        "ankle": 11
+       },
+       "neck": [
+        -4.6,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 25.691,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         27.1,
+         8,
+         8
+        ],
+        "knee": 13.7,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         29.5,
+         8,
+         8
+        ],
+        "knee": 8.8,
+        "ankle": 12
+       },
+       "neck": [
+        -6.7,
+        0,
+        0
+       ],
+       "head": [
+        -8.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 25.84,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         46.4,
+         8,
+         8
+        ],
+        "knee": 15.9,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 25.928,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         56.4,
+         8,
+         8
+        ],
+        "knee": 16.6,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -0.8,
+         8,
+         8
+        ],
+        "knee": 7.2,
+        "ankle": 20
+       },
+       "neck": [
+        1.5,
+        0,
+        0
+       ],
+       "head": [
+        -1.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 26.045,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         65.6,
+         8,
+         8
+        ],
+        "knee": 16.8,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        3.6,
+        0,
+        0
+       ],
+       "head": [
+        0.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 26.148,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         67.8,
+         8,
+         8
+        ],
+        "knee": 16.6,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 24
+       },
+       "neck": [
+        -0.7,
+        0,
+        0
+       ],
+       "head": [
+        -3.2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 26.281,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         58,
+         8,
+         8
+        ],
+        "knee": 13.4,
+        "ankle": 11
+       },
+       "neck": [
+        -4.6,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 26.428,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         33.3,
+         8,
+         8
+        ],
+        "knee": 8.9,
+        "ankle": 12
+       },
+       "neck": [
+        -6.7,
+        0,
+        0
+       ],
+       "head": [
+        -8.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 26.575,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 26.663,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -0.4,
+         8,
+         8
+        ],
+        "knee": 7.6,
+        "ankle": 20
+       },
+       "neck": [
+        1.7,
+        0,
+        0
+       ],
+       "head": [
+        -1.1,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 26.795,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 24
+       },
+       "neck": [
+        3.6,
+        0,
+        0
+       ],
+       "head": [
+        0.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 27.09,
+      "set": {
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 27.69,
+      "set": {}
+     },
+     {
+      "t": 28.49,
+      "set": {
+       "armL": {
+        "hand": [
+         0.47,
+         0.22,
+         -0.1
+        ],
+        "at": "palm",
+        "point": [
+         0.5,
+         -0.4,
+         0.6
+        ],
+        "palm": [
+         -0.4,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         0.3,
+         -0.4
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.47,
+         0.22,
+         -0.1
+        ],
+        "at": "palm",
+        "point": [
+         -0.5,
+         -0.4,
+         0.6
+        ],
+        "palm": [
+         0.4,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         0.3,
+         -0.4
+        ]
+       },
+       "fingersL": [
+        0.2,
+        0.2
+       ],
+       "fingersR": [
+        0.2,
+        0.2
+       ]
+      }
+     },
+     {
+      "t": 29.59,
+      "set": {
+       "armL": {
+        "hand": [
+         0.505,
+         0.1,
+         -0.17
+        ],
+        "at": "palm",
+        "point": [
+         0.1,
+         -1,
+         0.15
+        ],
+        "palm": [
+         -1,
+         0,
+         0
+        ],
+        "elbowTo": [
+         0.6,
+         0.6,
+         -0.6
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.505,
+         0.1,
+         -0.17
+        ],
+        "at": "palm",
+        "point": [
+         -0.1,
+         -1,
+         0.15
+        ],
+        "palm": [
+         1,
+         0,
+         0
+        ],
+        "elbowTo": [
+         -0.6,
+         0.6,
+         -0.6
+        ]
+       },
+       "fingersL": [
+        0.55,
+        0
+       ],
+       "fingersR": [
+        0.55,
+        0
+       ]
+      }
+     },
+     {
+      "t": 30.29,
+      "set": {}
+     },
+     {
+      "t": 30.466,
+      "ease": "steady",
+      "set": {
+       "legR": {
+        "swing": [
+         4.6,
+         8,
+         8
+        ],
+        "knee": 9.6,
+        "ankle": 28
+       }
+      }
+     },
+     {
+      "t": 30.665,
+      "ease": "steady",
+      "set": {
+       "legR": {
+        "swing": [
+         27.1,
+         8,
+         8
+        ],
+        "knee": 14.5,
+        "ankle": 29
+       }
+      }
+     },
+     {
+      "t": 30.875,
+      "ease": "steady",
+      "set": {
+       "legR": {
+        "swing": [
+         51,
+         8,
+         8
+        ],
+        "knee": 17.1,
+        "ankle": 24
+       }
+      }
+     },
+     {
+      "t": 31.063,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.9,
+         8,
+         8
+        ],
+        "knee": 7,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         59.1,
+         8,
+         8
+        ],
+        "knee": 16.9,
+        "ankle": 15
+       }
+      }
+     },
+     {
+      "t": 31.25,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         13.6,
+         8,
+         8
+        ],
+        "knee": 12.9,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         41.8,
+         8,
+         8
+        ],
+        "knee": 11.6,
+        "ankle": 11
+       }
+      }
+     },
+     {
+      "t": 31.367,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         27.3,
+         8,
+         8
+        ],
+        "knee": 15.7,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         19.4,
+         8,
+         8
+        ],
+        "knee": 7.5,
+        "ankle": 14
+       }
+      }
+     },
+     {
+      "t": 31.46,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         38.1,
+         8,
+         8
+        ],
+        "knee": 17.3,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       }
+      }
+     },
+     {
+      "t": 31.539,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         46.5,
+         8,
+         8
+        ],
+        "knee": 18,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -0.8,
+         8,
+         8
+        ],
+        "knee": 7.2,
+        "ankle": 20
+       },
+       "neck": [
+        1.3,
+        0,
+        0
+       ],
+       "head": [
+        -1.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 31.645,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         54.2,
+         8,
+         8
+        ],
+        "knee": 18.2,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        3.4,
+        0,
+        0
+       ],
+       "head": [
+        0.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 31.737,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         56.1,
+         8,
+         8
+        ],
+        "knee": 18,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -1.8,
+         8,
+         8
+        ],
+        "knee": 7.6,
+        "ankle": 26
+       },
+       "neck": [
+        -0.8,
+        0,
+        0
+       ],
+       "head": [
+        -3.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 31.855,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         47.9,
+         8,
+         8
+        ],
+        "knee": 14.4,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         7.9,
+         8,
+         8
+        ],
+        "knee": 12.7,
+        "ankle": 29
+       },
+       "neck": [
+        -4.6,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 31.987,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         27.2,
+         8,
+         8
+        ],
+        "knee": 9.5,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         24.1,
+         8,
+         8
+        ],
+        "knee": 17.4,
+        "ankle": 29
+       },
+       "neck": [
+        -6.7,
+        0,
+        0
+       ],
+       "head": [
+        -8.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 32.118,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         41.5,
+         8,
+         8
+        ],
+        "knee": 20.6,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 32.193,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1,
+         8,
+         8
+        ],
+        "knee": 7,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         50.6,
+         8,
+         8
+        ],
+        "knee": 21.5,
+        "ankle": 24
+       },
+       "neck": [
+        1,
+        0,
+        0
+       ],
+       "head": [
+        -1.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 32.292,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         58.9,
+         8,
+         8
+        ],
+        "knee": 21.8,
+        "ankle": 20
+       },
+       "neck": [
+        3,
+        0,
+        0
+       ],
+       "head": [
+        0,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 32.378,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.6,
+         8,
+         8
+        ],
+        "knee": 7.4,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         60.9,
+         8,
+         8
+        ],
+        "knee": 21.5,
+        "ankle": 15
+       },
+       "neck": [
+        -1,
+        0,
+        0
+       ],
+       "head": [
+        -3.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 32.489,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         9,
+         8,
+         8
+        ],
+        "knee": 12.1,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         52.1,
+         8,
+         8
+        ],
+        "knee": 17,
+        "ankle": 11
+       },
+       "neck": [
+        -4.6,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 32.613,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         26.8,
+         8,
+         8
+        ],
+        "knee": 16.4,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         29.7,
+         8,
+         8
+        ],
+        "knee": 10.8,
+        "ankle": 12
+       },
+       "neck": [
+        -6.6,
+        0,
+        0
+       ],
+       "head": [
+        -8.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 32.736,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         45.8,
+         8,
+         8
+        ],
+        "knee": 19.3,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 32.802,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         55.7,
+         8,
+         8
+        ],
+        "knee": 20.2,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -0.7,
+         8,
+         8
+        ],
+        "knee": 7.3,
+        "ankle": 20
+       },
+       "neck": [
+        1.5,
+        0,
+        0
+       ],
+       "head": [
+        -1.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 32.89,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         64.8,
+         8,
+         8
+        ],
+        "knee": 20.5,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        3.7,
+        0,
+        0
+       ],
+       "head": [
+        0.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 32.967,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         67,
+         8,
+         8
+        ],
+        "knee": 20.2,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -1.4,
+         8,
+         8
+        ],
+        "knee": 6.6,
+        "ankle": 26
+       },
+       "neck": [
+        -0.7,
+        0,
+        0
+       ],
+       "head": [
+        -3.2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 33.066,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         57.3,
+         8,
+         8
+        ],
+        "knee": 16.1,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         10.4,
+         8,
+         8
+        ],
+        "knee": 10.3,
+        "ankle": 29
+       },
+       "neck": [
+        -4.6,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 33.175,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         32.9,
+         8,
+         8
+        ],
+        "knee": 10.3,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         30.1,
+         8,
+         8
+        ],
+        "knee": 13.7,
+        "ankle": 29
+       },
+       "neck": [
+        -6.7,
+        0,
+        0
+       ],
+       "head": [
+        -8.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 33.285,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         51.2,
+         8,
+         8
+        ],
+        "knee": 15.9,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 33.344,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -0.4,
+         8,
+         8
+        ],
+        "knee": 7.6,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         62.2,
+         8,
+         8
+        ],
+        "knee": 16.6,
+        "ankle": 24
+       },
+       "neck": [
+        2.1,
+        0,
+        0
+       ],
+       "head": [
+        -0.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 33.423,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         72.3,
+         8,
+         8
+        ],
+        "knee": 16.8,
+        "ankle": 20
+       },
+       "neck": [
+        4.5,
+        0,
+        0
+       ],
+       "head": [
+        1.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 33.491,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.7,
+         8,
+         8
+        ],
+        "knee": 6.9,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         74.7,
+         8,
+         8
+        ],
+        "knee": 16.6,
+        "ankle": 15
+       },
+       "neck": [
+        -0.3,
+        0,
+        0
+       ],
+       "head": [
+        -2.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 33.58,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         8.9,
+         8,
+         8
+        ],
+        "knee": 11.1,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         64,
+         8,
+         8
+        ],
+        "knee": 13.4,
+        "ankle": 11
+       },
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 33.678,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         26.6,
+         8,
+         8
+        ],
+        "knee": 14.9,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         36.9,
+         8,
+         8
+        ],
+        "knee": 8.9,
+        "ankle": 12
+       },
+       "neck": [
+        -6.9,
+        0,
+        0
+       ],
+       "head": [
+        -8.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 33.776,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         45.6,
+         8,
+         8
+        ],
+        "knee": 17.4,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 33.833,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         55.4,
+         8,
+         8
+        ],
+        "knee": 18.2,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -0.1,
+         8,
+         8
+        ],
+        "knee": 7.9,
+        "ankle": 20
+       },
+       "neck": [
+        2.8,
+        0,
+        0
+       ],
+       "head": [
+        -0.2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 33.908,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         64.5,
+         8,
+         8
+        ],
+        "knee": 18.4,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        5.4,
+        0,
+        0
+       ],
+       "head": [
+        2.1,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 33.974,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         66.7,
+         8,
+         8
+        ],
+        "knee": 18.2,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -1.4,
+         8,
+         8
+        ],
+        "knee": 7.1,
+        "ankle": 26
+       },
+       "neck": [
+        0.2,
+        0,
+        0
+       ],
+       "head": [
+        -2.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 34.059,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         57.1,
+         8,
+         8
+        ],
+        "knee": 14.5,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         10.5,
+         8,
+         8
+        ],
+        "knee": 11.6,
+        "ankle": 29
+       },
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -6.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 34.154,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         32.7,
+         8,
+         8
+        ],
+        "knee": 9.5,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         30.4,
+         8,
+         8
+        ],
+        "knee": 15.6,
+        "ankle": 29
+       },
+       "neck": [
+        -7.1,
+        0,
+        0
+       ],
+       "head": [
+        -8.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 34.248,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         51.7,
+         8,
+         8
+        ],
+        "knee": 18.4,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 34.305,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -0.5,
+         8,
+         8
+        ],
+        "knee": 7.5,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         62.7,
+         8,
+         8
+        ],
+        "knee": 19.2,
+        "ankle": 24
+       },
+       "neck": [
+        2.1,
+        0,
+        0
+       ],
+       "head": [
+        -0.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 34.382,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         73,
+         8,
+         8
+        ],
+        "knee": 19.4,
+        "ankle": 20
+       },
+       "neck": [
+        4.5,
+        0,
+        0
+       ],
+       "head": [
+        1.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 34.449,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.6,
+         8,
+         8
+        ],
+        "knee": 8.3,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         75.4,
+         8,
+         8
+        ],
+        "knee": 19.2,
+        "ankle": 15
+       },
+       "neck": [
+        -0.3,
+        0,
+        0
+       ],
+       "head": [
+        -2.9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 34.535,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         9.4,
+         8,
+         8
+        ],
+        "knee": 14.3,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         64.6,
+         8,
+         8
+        ],
+        "knee": 15.3,
+        "ankle": 11
+       },
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 34.63,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         27.6,
+         8,
+         8
+        ],
+        "knee": 19.8,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         37.2,
+         8,
+         8
+        ],
+        "knee": 9.9,
+        "ankle": 12
+       },
+       "neck": [
+        -6.9,
+        0,
+        0
+       ],
+       "head": [
+        -8.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 34.726,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         47.2,
+         8,
+         8
+        ],
+        "knee": 23.5,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 34.782,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         57.4,
+         8,
+         8
+        ],
+        "knee": 24.6,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         0,
+         8,
+         8
+        ],
+        "knee": 8,
+        "ankle": 20
+       },
+       "neck": [
+        2.8,
+        0,
+        0
+       ],
+       "head": [
+        -0.2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 34.857,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         66.8,
+         8,
+         8
+        ],
+        "knee": 24.9,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        5.4,
+        0,
+        0
+       ],
+       "head": [
+        2.1,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 34.922,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         69.1,
+         8,
+         8
+        ],
+        "knee": 24.6,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -1.5,
+         8,
+         8
+        ],
+        "knee": 7.1,
+        "ankle": 26
+       },
+       "neck": [
+        0.2,
+        0,
+        0
+       ],
+       "head": [
+        -2.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 35.007,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         59.1,
+         8,
+         8
+        ],
+        "knee": 19.3,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         10,
+         8,
+         8
+        ],
+        "knee": 11.6,
+        "ankle": 29
+       },
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -6.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 35.101,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         33.9,
+         8,
+         8
+        ],
+        "knee": 12.1,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         29.2,
+         8,
+         8
+        ],
+        "knee": 15.6,
+        "ankle": 29
+       },
+       "neck": [
+        -7.1,
+        0,
+        0
+       ],
+       "head": [
+        -8.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 35.194,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         49.7,
+         8,
+         8
+        ],
+        "knee": 18.3,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 35.251,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -0.3,
+         8,
+         8
+        ],
+        "knee": 7.7,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         60.4,
+         8,
+         8
+        ],
+        "knee": 19.2,
+        "ankle": 24
+       },
+       "neck": [
+        2.3,
+        0,
+        0
+       ],
+       "head": [
+        -0.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 35.325,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         70.3,
+         8,
+         8
+        ],
+        "knee": 19.4,
+        "ankle": 20
+       },
+       "neck": [
+        4.8,
+        0,
+        0
+       ],
+       "head": [
+        1.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 35.391,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.5,
+         8,
+         8
+        ],
+        "knee": 7.7,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         72.6,
+         8,
+         8
+        ],
+        "knee": 19.1,
+        "ankle": 15
+       },
+       "neck": [
+        -0.1,
+        0,
+        0
+       ],
+       "head": [
+        -2.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 35.475,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         9.5,
+         8,
+         8
+        ],
+        "knee": 13,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         62.2,
+         8,
+         8
+        ],
+        "knee": 15.3,
+        "ankle": 11
+       },
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 35.568,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         28,
+         8,
+         8
+        ],
+        "knee": 17.8,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         35.8,
+         8,
+         8
+        ],
+        "knee": 9.9,
+        "ankle": 12
+       },
+       "neck": [
+        -7,
+        0,
+        0
+       ],
+       "head": [
+        -8.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 35.662,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         47.8,
+         8,
+         8
+        ],
+        "knee": 21,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 35.72,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         58.1,
+         8,
+         8
+        ],
+        "knee": 22,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -0.2,
+         8,
+         8
+        ],
+        "knee": 7.8,
+        "ankle": 20
+       },
+       "neck": [
+        2.7,
+        0,
+        0
+       ],
+       "head": [
+        -0.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 35.798,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         67.6,
+         8,
+         8
+        ],
+        "knee": 22.2,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        5.2,
+        0,
+        0
+       ],
+       "head": [
+        2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 35.865,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         69.9,
+         8,
+         8
+        ],
+        "knee": 21.9,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -1.4,
+         8,
+         8
+        ],
+        "knee": 8.1,
+        "ankle": 26
+       },
+       "neck": [
+        0.1,
+        0,
+        0
+       ],
+       "head": [
+        -2.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 35.953,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         59.8,
+         8,
+         8
+        ],
+        "knee": 17.3,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         10.1,
+         8,
+         8
+        ],
+        "knee": 13.9,
+        "ankle": 29
+       },
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 36.05,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         34.3,
+         8,
+         8
+        ],
+        "knee": 11,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         29.3,
+         8,
+         8
+        ],
+        "knee": 19.2,
+        "ankle": 29
+       },
+       "neck": [
+        -7,
+        0,
+        0
+       ],
+       "head": [
+        -8.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 36.146,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         49.9,
+         8,
+         8
+        ],
+        "knee": 22.7,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 36.204,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -0.3,
+         8,
+         8
+        ],
+        "knee": 7.7,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         60.7,
+         8,
+         8
+        ],
+        "knee": 23.8,
+        "ankle": 24
+       },
+       "neck": [
+        2.4,
+        0,
+        0
+       ],
+       "head": [
+        -0.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 36.281,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         70.5,
+         8,
+         8
+        ],
+        "knee": 24.1,
+        "ankle": 20
+       },
+       "neck": [
+        4.9,
+        0,
+        0
+       ],
+       "head": [
+        1.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 36.348,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.6,
+         8,
+         8
+        ],
+        "knee": 6.6,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         72.9,
+         8,
+         8
+        ],
+        "knee": 23.8,
+        "ankle": 15
+       },
+       "neck": [
+        -0.1,
+        0,
+        0
+       ],
+       "head": [
+        -2.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 36.434,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         9.2,
+         8,
+         8
+        ],
+        "knee": 10.2,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         62.4,
+         8,
+         8
+        ],
+        "knee": 18.7,
+        "ankle": 11
+       },
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 36.53,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         27.1,
+         8,
+         8
+        ],
+        "knee": 13.5,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         35.9,
+         8,
+         8
+        ],
+        "knee": 11.7,
+        "ankle": 12
+       },
+       "neck": [
+        -7,
+        0,
+        0
+       ],
+       "head": [
+        -8.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 36.626,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         46.4,
+         8,
+         8
+        ],
+        "knee": 15.7,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 36.684,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         56.5,
+         8,
+         8
+        ],
+        "knee": 16.4,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -0.1,
+         8,
+         8
+        ],
+        "knee": 7.9,
+        "ankle": 20
+       },
+       "neck": [
+        2.7,
+        0,
+        0
+       ],
+       "head": [
+        -0.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 36.761,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         65.7,
+         8,
+         8
+        ],
+        "knee": 16.6,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        5.3,
+        0,
+        0
+       ],
+       "head": [
+        2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 36.829,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         67.9,
+         8,
+         8
+        ],
+        "knee": 16.4,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -1.5,
+         8,
+         8
+        ],
+        "knee": 6.8,
+        "ankle": 26
+       },
+       "neck": [
+        0.1,
+        0,
+        0
+       ],
+       "head": [
+        -2.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 36.916,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         58.1,
+         8,
+         8
+        ],
+        "knee": 13.2,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         9.8,
+         8,
+         8
+        ],
+        "knee": 10.8,
+        "ankle": 29
+       },
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 37.012,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         33.3,
+         8,
+         8
+        ],
+        "knee": 8.8,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         28.6,
+         8,
+         8
+        ],
+        "knee": 14.4,
+        "ankle": 29
+       },
+       "neck": [
+        -7.1,
+        0,
+        0
+       ],
+       "head": [
+        -8.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 37.109,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         48.8,
+         8,
+         8
+        ],
+        "knee": 16.8,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 37.168,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -0.4,
+         8,
+         8
+        ],
+        "knee": 7.6,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         59.3,
+         8,
+         8
+        ],
+        "knee": 17.6,
+        "ankle": 24
+       },
+       "neck": [
+        2.2,
+        0,
+        0
+       ],
+       "head": [
+        -0.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 37.247,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         69,
+         8,
+         8
+        ],
+        "knee": 17.7,
+        "ankle": 20
+       },
+       "neck": [
+        4.6,
+        0,
+        0
+       ],
+       "head": [
+        1.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 37.316,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.5,
+         8,
+         8
+        ],
+        "knee": 7.8,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         71.3,
+         8,
+         8
+        ],
+        "knee": 17.5,
+        "ankle": 15
+       },
+       "neck": [
+        -0.2,
+        0,
+        0
+       ],
+       "head": [
+        -2.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 37.404,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         9.9,
+         8,
+         8
+        ],
+        "knee": 13.1,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         61.1,
+         8,
+         8
+        ],
+        "knee": 14.1,
+        "ankle": 11
+       },
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 37.503,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         29,
+         8,
+         8
+        ],
+        "knee": 18,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         35.1,
+         8,
+         8
+        ],
+        "knee": 9.3,
+        "ankle": 12
+       },
+       "neck": [
+        -6.9,
+        0,
+        0
+       ],
+       "head": [
+        -8.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 37.602,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         49.4,
+         8,
+         8
+        ],
+        "knee": 21.3,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 37.661,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         60.1,
+         8,
+         8
+        ],
+        "knee": 22.3,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -0.2,
+         8,
+         8
+        ],
+        "knee": 7.8,
+        "ankle": 20
+       },
+       "neck": [
+        2.6,
+        0,
+        0
+       ],
+       "head": [
+        -0.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 37.74,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         69.9,
+         8,
+         8
+        ],
+        "knee": 22.6,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        5.1,
+        0,
+        0
+       ],
+       "head": [
+        1.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 37.809,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         72.2,
+         8,
+         8
+        ],
+        "knee": 22.2,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -1.6,
+         8,
+         8
+        ],
+        "knee": 7.1,
+        "ankle": 26
+       },
+       "neck": [
+        0,
+        0,
+        0
+       ],
+       "head": [
+        -2.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 37.897,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         61.8,
+         8,
+         8
+        ],
+        "knee": 17.6,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         9.4,
+         8,
+         8
+        ],
+        "knee": 11.5,
+        "ankle": 29
+       },
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 37.996,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         35.6,
+         8,
+         8
+        ],
+        "knee": 11.2,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         27.8,
+         8,
+         8
+        ],
+        "knee": 15.5,
+        "ankle": 29
+       },
+       "neck": [
+        -7,
+        0,
+        0
+       ],
+       "head": [
+        -8.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 38.094,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         47.4,
+         8,
+         8
+        ],
+        "knee": 18.2,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 38.153,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -0.2,
+         8,
+         8
+        ],
+        "knee": 7.8,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         57.6,
+         8,
+         8
+        ],
+        "knee": 19,
+        "ankle": 24
+       },
+       "neck": [
+        2.6,
+        0,
+        0
+       ],
+       "head": [
+        -0.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 38.232,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         67.1,
+         8,
+         8
+        ],
+        "knee": 19.2,
+        "ankle": 20
+       },
+       "neck": [
+        5.2,
+        0,
+        0
+       ],
+       "head": [
+        1.9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 38.301,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.6,
+         8,
+         8
+        ],
+        "knee": 7.9,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         69.3,
+         8,
+         8
+        ],
+        "knee": 19,
+        "ankle": 15
+       },
+       "neck": [
+        0.1,
+        0,
+        0
+       ],
+       "head": [
+        -2.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 38.389,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         9.1,
+         8,
+         8
+        ],
+        "knee": 13.3,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         59.3,
+         8,
+         8
+        ],
+        "knee": 15.1,
+        "ankle": 11
+       },
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 38.487,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         27.1,
+         8,
+         8
+        ],
+        "knee": 18.3,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         34.1,
+         8,
+         8
+        ],
+        "knee": 9.9,
+        "ankle": 12
+       },
+       "neck": [
+        -7,
+        0,
+        0
+       ],
+       "head": [
+        -8.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 38.585,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         46.4,
+         8,
+         8
+        ],
+        "knee": 21.6,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 38.644,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         56.4,
+         8,
+         8
+        ],
+        "knee": 22.6,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -0.3,
+         8,
+         8
+        ],
+        "knee": 7.7,
+        "ankle": 20
+       },
+       "neck": [
+        2.4,
+        0,
+        0
+       ],
+       "head": [
+        -0.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 38.723,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         65.6,
+         8,
+         8
+        ],
+        "knee": 22.9,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        4.8,
+        0,
+        0
+       ],
+       "head": [
+        1.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 38.792,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         67.9,
+         8,
+         8
+        ],
+        "knee": 22.6,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -1.4,
+         8,
+         8
+        ],
+        "knee": 7.7,
+        "ankle": 26
+       },
+       "neck": [
+        -0.1,
+        0,
+        0
+       ],
+       "head": [
+        -2.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 38.88,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         58,
+         8,
+         8
+        ],
+        "knee": 17.8,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         10.1,
+         8,
+         8
+        ],
+        "knee": 13,
+        "ankle": 29
+       },
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 38.978,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         33.3,
+         8,
+         8
+        ],
+        "knee": 11.3,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         29.5,
+         8,
+         8
+        ],
+        "knee": 17.8,
+        "ankle": 29
+       },
+       "neck": [
+        -7,
+        0,
+        0
+       ],
+       "head": [
+        -8.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 39.076,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         50.2,
+         8,
+         8
+        ],
+        "knee": 21.1,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 39.133,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -0.4,
+         8,
+         8
+        ],
+        "knee": 7.6,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         61,
+         8,
+         8
+        ],
+        "knee": 22.1,
+        "ankle": 24
+       },
+       "neck": [
+        2.2,
+        0,
+        0
+       ],
+       "head": [
+        -0.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 39.207,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         70.9,
+         8,
+         8
+        ],
+        "knee": 22.3,
+        "ankle": 20
+       },
+       "neck": [
+        4.6,
+        0,
+        0
+       ],
+       "head": [
+        1.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 39.273,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.4,
+         8,
+         8
+        ],
+        "knee": 7.4,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         73.3,
+         8,
+         8
+        ],
+        "knee": 22,
+        "ankle": 15
+       },
+       "neck": [
+        -0.2,
+        0,
+        0
+       ],
+       "head": [
+        -2.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 39.357,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         10.4,
+         8,
+         8
+        ],
+        "knee": 12.1,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         62.8,
+         8,
+         8
+        ],
+        "knee": 17.4,
+        "ankle": 11
+       },
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 39.451,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         30.1,
+         8,
+         8
+        ],
+        "knee": 16.5,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         36.1,
+         8,
+         8
+        ],
+        "knee": 11.1,
+        "ankle": 12
+       },
+       "neck": [
+        -6.9,
+        0,
+        0
+       ],
+       "head": [
+        -8.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 39.545,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         51.3,
+         8,
+         8
+        ],
+        "knee": 19.4,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 39.604,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         62.3,
+         8,
+         8
+        ],
+        "knee": 20.3,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -0.1,
+         8,
+         8
+        ],
+        "knee": 7.9,
+        "ankle": 20
+       },
+       "neck": [
+        2.7,
+        0,
+        0
+       ],
+       "head": [
+        -0.2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 39.683,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         72.4,
+         8,
+         8
+        ],
+        "knee": 20.5,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        5.3,
+        0,
+        0
+       ],
+       "head": [
+        2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 39.752,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         74.8,
+         8,
+         8
+        ],
+        "knee": 20.3,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -1.6,
+         8,
+         8
+        ],
+        "knee": 7.4,
+        "ankle": 26
+       },
+       "neck": [
+        0.2,
+        0,
+        0
+       ],
+       "head": [
+        -2.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 39.84,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         64.1,
+         8,
+         8
+        ],
+        "knee": 16.1,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         9.2,
+         8,
+         8
+        ],
+        "knee": 12.2,
+        "ankle": 29
+       },
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -6.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 39.939,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         36.9,
+         8,
+         8
+        ],
+        "knee": 10.4,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         27.2,
+         8,
+         8
+        ],
+        "knee": 16.7,
+        "ankle": 29
+       },
+       "neck": [
+        -7.1,
+        0,
+        0
+       ],
+       "head": [
+        -8.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 40.038,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         46.5,
+         8,
+         8
+        ],
+        "knee": 19.6,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 40.094,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         0,
+         8,
+         8
+        ],
+        "knee": 8,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         56.5,
+         8,
+         8
+        ],
+        "knee": 20.5,
+        "ankle": 24
+       },
+       "neck": [
+        2.8,
+        0,
+        0
+       ],
+       "head": [
+        -0.2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 40.17,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         65.8,
+         8,
+         8
+        ],
+        "knee": 20.8,
+        "ankle": 20
+       },
+       "neck": [
+        5.4,
+        0,
+        0
+       ],
+       "head": [
+        2.1,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 40.236,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.6,
+         8,
+         8
+        ],
+        "knee": 8.1,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         68,
+         8,
+         8
+        ],
+        "knee": 20.5,
+        "ankle": 15
+       },
+       "neck": [
+        0.2,
+        0,
+        0
+       ],
+       "head": [
+        -2.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 40.32,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         9,
+         8,
+         8
+        ],
+        "knee": 13.9,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         58.2,
+         8,
+         8
+        ],
+        "knee": 16.3,
+        "ankle": 11
+       },
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -6.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 40.415,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         26.8,
+         8,
+         8
+        ],
+        "knee": 19.2,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         33.4,
+         8,
+         8
+        ],
+        "knee": 10.5,
+        "ankle": 12
+       },
+       "neck": [
+        -7.1,
+        0,
+        0
+       ],
+       "head": [
+        -8.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 40.509,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         45.9,
+         8,
+         8
+        ],
+        "knee": 22.8,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 40.567,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         55.9,
+         8,
+         8
+        ],
+        "knee": 23.9,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -0.4,
+         8,
+         8
+        ],
+        "knee": 7.6,
+        "ankle": 20
+       },
+       "neck": [
+        2.2,
+        0,
+        0
+       ],
+       "head": [
+        -0.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 40.643,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         65,
+         8,
+         8
+        ],
+        "knee": 24.1,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        4.6,
+        0,
+        0
+       ],
+       "head": [
+        1.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 40.711,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         67.2,
+         8,
+         8
+        ],
+        "knee": 23.8,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -1.6,
+         8,
+         8
+        ],
+        "knee": 6.9,
+        "ankle": 26
+       },
+       "neck": [
+        -0.2,
+        0,
+        0
+       ],
+       "head": [
+        -2.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 40.797,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         57.5,
+         8,
+         8
+        ],
+        "knee": 18.7,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         9.1,
+         8,
+         8
+        ],
+        "knee": 10.9,
+        "ankle": 29
+       },
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 40.893,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         33,
+         8,
+         8
+        ],
+        "knee": 11.8,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         26.9,
+         8,
+         8
+        ],
+        "knee": 14.6,
+        "ankle": 29
+       },
+       "neck": [
+        -6.9,
+        0,
+        0
+       ],
+       "head": [
+        -8.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 40.989,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         46,
+         8,
+         8
+        ],
+        "knee": 17,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 41.052,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -0.4,
+         8,
+         8
+        ],
+        "knee": 7.6,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         55.9,
+         8,
+         8
+        ],
+        "knee": 17.8,
+        "ankle": 24
+       },
+       "neck": [
+        2.1,
+        0,
+        0
+       ],
+       "head": [
+        -0.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 41.135,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         65.1,
+         8,
+         8
+        ],
+        "knee": 18,
+        "ankle": 20
+       },
+       "neck": [
+        4.5,
+        0,
+        0
+       ],
+       "head": [
+        1.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 41.208,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -2,
+         8,
+         8
+        ],
+        "knee": 7.1,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         67.3,
+         8,
+         8
+        ],
+        "knee": 17.7,
+        "ankle": 15
+       },
+       "neck": [
+        -0.2,
+        0,
+        0
+       ],
+       "head": [
+        -2.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 41.301,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         6.8,
+         8,
+         8
+        ],
+        "knee": 11.4,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         57.6,
+         8,
+         8
+        ],
+        "knee": 14.2,
+        "ankle": 11
+       },
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 41.405,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         21.6,
+         8,
+         8
+        ],
+        "knee": 15.4,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         33,
+         8,
+         8
+        ],
+        "knee": 9.4,
+        "ankle": 12
+       },
+       "neck": [
+        -6.9,
+        0,
+        0
+       ],
+       "head": [
+        -8.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 41.509,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         37.4,
+         8,
+         8
+        ],
+        "knee": 18.1,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 41.58,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         45.6,
+         8,
+         8
+        ],
+        "knee": 18.9,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -0.4,
+         8,
+         8
+        ],
+        "knee": 7.6,
+        "ankle": 20
+       },
+       "neck": [
+        2.1,
+        0,
+        0
+       ],
+       "head": [
+        -0.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 41.674,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         53.2,
+         8,
+         8
+        ],
+        "knee": 19.1,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        4.5,
+        0,
+        0
+       ],
+       "head": [
+        1.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 41.756,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         55.1,
+         8,
+         8
+        ],
+        "knee": 18.8,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -2.1,
+         8,
+         8
+        ],
+        "knee": 7.1,
+        "ankle": 26
+       },
+       "neck": [
+        -0.2,
+        0,
+        0
+       ],
+       "head": [
+        -2.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 41.861,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         47,
+         8,
+         8
+        ],
+        "knee": 15.1,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         6.3,
+         8,
+         8
+        ],
+        "knee": 11.6,
+        "ankle": 29
+       },
+       "neck": [
+        -4.5,
+        0,
+        0
+       ],
+       "head": [
+        -6.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 41.979,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         26.7,
+         8,
+         8
+        ],
+        "knee": 9.8,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         20.3,
+         8,
+         8
+        ],
+        "knee": 15.6,
+        "ankle": 29
+       },
+       "neck": [
+        -6.9,
+        0,
+        0
+       ],
+       "head": [
+        -8.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 42.096,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         35.4,
+         8,
+         8
+        ],
+        "knee": 18.3,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 42.175,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1,
+         8,
+         8
+        ],
+        "knee": 7,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         43.2,
+         8,
+         8
+        ],
+        "knee": 19.2,
+        "ankle": 24
+       },
+       "neck": [
+        0.9,
+        0,
+        0
+       ],
+       "head": [
+        -1.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 42.281,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         50.4,
+         8,
+         8
+        ],
+        "knee": 19.4,
+        "ankle": 20
+       },
+       "neck": [
+        2.9,
+        0,
+        0
+       ],
+       "head": [
+        -0.1,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 42.374,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -2.2,
+         8,
+         8
+        ],
+        "knee": 6.8,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         52.1,
+         8,
+         8
+        ],
+        "knee": 19.1,
+        "ankle": 15
+       },
+       "neck": [
+        -1.1,
+        0,
+        0
+       ],
+       "head": [
+        -3.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 42.493,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         5.7,
+         8,
+         8
+        ],
+        "knee": 10.7,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         44.5,
+         8,
+         8
+        ],
+        "knee": 15.3,
+        "ankle": 11
+       },
+       "neck": [
+        -4.6,
+        0,
+        0
+       ],
+       "head": [
+        -6.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 42.625,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         18.9,
+         8,
+         8
+        ],
+        "knee": 14.3,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         25.1,
+         8,
+         8
+        ],
+        "knee": 9.9,
+        "ankle": 12
+       },
+       "neck": [
+        -6.6,
+        0,
+        0
+       ],
+       "head": [
+        -8.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 42.758,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         33.1,
+         8,
+         8
+        ],
+        "knee": 16.7,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 42.849,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         40.4,
+         8,
+         8
+        ],
+        "knee": 17.4,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -1.2,
+         8,
+         8
+        ],
+        "knee": 6.8,
+        "ankle": 20
+       },
+       "neck": [
+        0.6,
+        0,
+        0
+       ],
+       "head": [
+        -2.1,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 42.971,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         47.2,
+         8,
+         8
+        ],
+        "knee": 17.6,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        2.5,
+        0,
+        0
+       ],
+       "head": [
+        -0.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 43.077,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         48.9,
+         8,
+         8
+        ],
+        "knee": 17.3,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -2.6,
+         8,
+         8
+        ],
+        "knee": 7.4,
+        "ankle": 26
+       },
+       "neck": [
+        -1.2,
+        0,
+        0
+       ],
+       "head": [
+        -3.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 43.215,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         41.7,
+         8,
+         8
+        ],
+        "knee": 13.9,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         3.7,
+         8,
+         8
+        ],
+        "knee": 12.1,
+        "ankle": 29
+       },
+       "neck": [
+        -4.6,
+        0,
+        0
+       ],
+       "head": [
+        -6.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 43.367,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         23.5,
+         8,
+         8
+        ],
+        "knee": 9.2,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         14.2,
+         8,
+         8
+        ],
+        "knee": 16.5,
+        "ankle": 29
+       },
+       "neck": [
+        -6.5,
+        0,
+        0
+       ],
+       "head": [
+        -8.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 43.519,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         25.4,
+         8,
+         8
+        ],
+        "knee": 19.4,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 43.617,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.4,
+         8,
+         8
+        ],
+        "knee": 6.6,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         31.3,
+         8,
+         8
+        ],
+        "knee": 20.3,
+        "ankle": 24
+       },
+       "neck": [
+        0.3,
+        0,
+        0
+       ],
+       "head": [
+        -2.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 43.748,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         36.7,
+         8,
+         8
+        ],
+        "knee": 20.5,
+        "ankle": 20
+       },
+       "neck": [
+        2.1,
+        0,
+        0
+       ],
+       "head": [
+        -0.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 43.862,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -2.8,
+         8,
+         8
+        ],
+        "knee": 6.9,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         38,
+         8,
+         8
+        ],
+        "knee": 20.3,
+        "ankle": 15
+       },
+       "neck": [
+        -1.5,
+        0,
+        0
+       ],
+       "head": [
+        -3.9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 44.01,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         2.6,
+         8,
+         8
+        ],
+        "knee": 11.1,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         32.3,
+         8,
+         8
+        ],
+        "knee": 16.1,
+        "ankle": 11
+       },
+       "neck": [
+        -4.6,
+        0,
+        0
+       ],
+       "head": [
+        -6.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 44.173,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         11.6,
+         8,
+         8
+        ],
+        "knee": 14.9,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         17.8,
+         8,
+         8
+        ],
+        "knee": 10.4,
+        "ankle": 12
+       },
+       "neck": [
+        -6.4,
+        0,
+        0
+       ],
+       "head": [
+        -8.2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 44.336,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         21.3,
+         8,
+         8
+        ],
+        "knee": 17.4,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 44.447,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         26.3,
+         8,
+         8
+        ],
+        "knee": 18.2,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -1.9,
+         8,
+         8
+        ],
+        "knee": 6.1,
+        "ankle": 20
+       },
+       "neck": [
+        -0.8,
+        0,
+        0
+       ],
+       "head": [
+        -3.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 44.595,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         30.9,
+         8,
+         8
+        ],
+        "knee": 18.4,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        0.6,
+        0,
+        0
+       ],
+       "head": [
+        -2.1,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 44.724,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         32,
+         8,
+         8
+        ],
+        "knee": 18.1,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -3,
+         8,
+         8
+        ],
+        "knee": 6.2,
+        "ankle": 26
+       },
+       "neck": [
+        -2.2,
+        0,
+        0
+       ],
+       "head": [
+        -4.5,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 44.89,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         27.1,
+         8,
+         8
+        ],
+        "knee": 14.5,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         1.3,
+         8,
+         8
+        ],
+        "knee": 9.3,
+        "ankle": 29
+       },
+       "neck": [
+        -4.7,
+        0,
+        0
+       ],
+       "head": [
+        -6.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 45.075,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         14.7,
+         8,
+         8
+        ],
+        "knee": 9.5,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         8.6,
+         8,
+         8
+        ],
+        "knee": 12.2,
+        "ankle": 29
+       },
+       "neck": [
+        -6.1,
+        0,
+        0
+       ],
+       "head": [
+        -8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 45.26,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         16.4,
+         8,
+         8
+        ],
+        "knee": 14.1,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 45.375,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -2.2,
+         8,
+         8
+        ],
+        "knee": 5.8,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         20.5,
+         8,
+         8
+        ],
+        "knee": 14.7,
+        "ankle": 24
+       },
+       "neck": [
+        -1.4,
+        0,
+        0
+       ],
+       "head": [
+        -3.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 45.529,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         24.2,
+         8,
+         8
+        ],
+        "knee": 14.8,
+        "ankle": 20
+       },
+       "neck": [
+        -0.2,
+        0,
+        0
+       ],
+       "head": [
+        -2.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 45.664,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.2,
+         8,
+         8
+        ],
+        "knee": 5.3,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         25.1,
+         8,
+         8
+        ],
+        "knee": 14.7,
+        "ankle": 15
+       },
+       "neck": [
+        -2.6,
+        0,
+        0
+       ],
+       "head": [
+        -4.9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 45.837,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         0.3,
+         8,
+         8
+        ],
+        "knee": 7.2,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         21.2,
+         8,
+         8
+        ],
+        "knee": 11.9,
+        "ankle": 11
+       },
+       "neck": [
+        -4.8,
+        0,
+        0
+       ],
+       "head": [
+        -6.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 46.029,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         6.2,
+         8,
+         8
+        ],
+        "knee": 8.9,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         11.1,
+         8,
+         8
+        ],
+        "knee": 8.2,
+        "ankle": 12
+       },
+       "neck": [
+        -6,
+        0,
+        0
+       ],
+       "head": [
+        -7.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 46.221,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         12.6,
+         8,
+         8
+        ],
+        "knee": 10,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 46.346,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         15.9,
+         8,
+         8
+        ],
+        "knee": 10.4,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -2.5,
+         8,
+         8
+        ],
+        "knee": 5.5,
+        "ankle": 20
+       },
+       "neck": [
+        -2.1,
+        0,
+        0
+       ],
+       "head": [
+        -4.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 46.512,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         18.9,
+         8,
+         8
+        ],
+        "knee": 10.5,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -3.9,
+         8,
+         8
+        ],
+        "knee": 4.1,
+        "ankle": 24
+       },
+       "neck": [
+        -1.1,
+        0,
+        0
+       ],
+       "head": [
+        -3.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 46.658,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         19.6,
+         8,
+         8
+        ],
+        "knee": 10.4,
+        "ankle": 15
+       },
+       "legR": {
+        "swing": [
+         -3.4,
+         8,
+         8
+        ],
+        "knee": 4.8,
+        "ankle": 26
+       },
+       "neck": [
+        -3.1,
+        0,
+        0
+       ],
+       "head": [
+        -5.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 46.845,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         16.4,
+         8,
+         8
+        ],
+        "knee": 8.8,
+        "ankle": 11
+       },
+       "legR": {
+        "swing": [
+         -0.7,
+         8,
+         8
+        ],
+        "knee": 6,
+        "ankle": 29
+       },
+       "neck": [
+        -4.8,
+        0,
+        0
+       ],
+       "head": [
+        -6.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 47.053,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         8.3,
+         8,
+         8
+        ],
+        "knee": 6.5,
+        "ankle": 12
+       },
+       "legR": {
+        "swing": [
+         3.8,
+         8,
+         8
+        ],
+        "knee": 7.1,
+        "ankle": 29
+       },
+       "neck": [
+        -5.8,
+        0,
+        0
+       ],
+       "head": [
+        -7.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 47.26,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "legR": {
+        "swing": [
+         8.7,
+         8,
+         8
+        ],
+        "knee": 7.8,
+        "ankle": 27
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 47.393,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -2.8,
+         8,
+         8
+        ],
+        "knee": 5.2,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         11.2,
+         8,
+         8
+        ],
+        "knee": 8,
+        "ankle": 24
+       },
+       "neck": [
+        -2.6,
+        0,
+        0
+       ],
+       "head": [
+        -4.9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 47.57,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         13.5,
+         8,
+         8
+        ],
+        "knee": 8.1,
+        "ankle": 20
+       },
+       "neck": [
+        -1.8,
+        0,
+        0
+       ],
+       "head": [
+        -4.2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 47.725,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.6,
+         8,
+         8
+        ],
+        "knee": 4.2,
+        "ankle": 26
+       },
+       "legR": {
+        "swing": [
+         14.1,
+         8,
+         8
+        ],
+        "knee": 8,
+        "ankle": 15
+       },
+       "neck": [
+        -3.4,
+        0,
+        0
+       ],
+       "head": [
+        -5.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 47.924,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -1.8,
+         8,
+         8
+        ],
+        "knee": 4.5,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         11.6,
+         8,
+         8
+        ],
+        "knee": 7,
+        "ankle": 11
+       },
+       "neck": [
+        -4.8,
+        0,
+        0
+       ],
+       "head": [
+        -6.9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 48.145,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         1.2,
+         8,
+         8
+        ],
+        "knee": 4.7,
+        "ankle": 29
+       },
+       "legR": {
+        "swing": [
+         5.4,
+         8,
+         8
+        ],
+        "knee": 5.6,
+        "ankle": 12
+       },
+       "neck": [
+        -5.6,
+        0,
+        0
+       ],
+       "head": [
+        -7.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 48.367,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         4.4,
+         8,
+         8
+        ],
+        "knee": 4.9,
+        "ankle": 27
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 48.51,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         6.1,
+         8,
+         8
+        ],
+        "knee": 5,
+        "ankle": 24
+       },
+       "legR": {
+        "swing": [
+         -3.1,
+         8,
+         8
+        ],
+        "knee": 4.9,
+        "ankle": 21
+       },
+       "neck": [
+        -3.2,
+        0,
+        0
+       ],
+       "head": [
+        -5.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 48.701,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         7.7,
+         8,
+         8
+        ],
+        "knee": 5,
+        "ankle": 20
+       },
+       "legR": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 24
+       },
+       "neck": [
+        -2.6,
+        0,
+        0
+       ],
+       "head": [
+        -4.9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 48.868,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         8.1,
+         8,
+         8
+        ],
+        "knee": 5,
+        "ankle": 15
+       },
+       "neck": [
+        -3.8,
+        0,
+        0
+       ],
+       "head": [
+        -5.9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 49.083,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         6.4,
+         8,
+         8
+        ],
+        "knee": 4.7,
+        "ankle": 11
+       },
+       "neck": [
+        -4.9,
+        0,
+        0
+       ],
+       "head": [
+        -6.9,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 49.322,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         2.3,
+         8,
+         8
+        ],
+        "knee": 4.4,
+        "ankle": 12
+       },
+       "neck": [
+        -5.5,
+        0,
+        0
+       ],
+       "head": [
+        -7.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 49.561,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 18
+       },
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 49.704,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -3.4,
+         8,
+         8
+        ],
+        "knee": 4.6,
+        "ankle": 20
+       },
+       "neck": [
+        -3.9,
+        0,
+        0
+       ],
+       "head": [
+        -6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 49.919,
+      "ease": "steady",
+      "set": {
+       "legL": {
+        "swing": [
+         -4,
+         8,
+         8
+        ],
+        "knee": 4,
+        "ankle": 24
+       },
+       "neck": [
+        -3.6,
+        0,
+        0
+       ],
+       "head": [
+        -5.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 50.397,
+      "set": {
+       "neck": [
+        -5,
+        0,
+        0
+       ],
+       "head": [
+        -7,
+        0,
+        0
+       ],
+       "breath": 1.0
+      }
+     },
+     {
+      "t": 51.097,
+      "set": {
+       "jaw": [
+        7,
+        0,
+        0
+       ],
+       "face": {}
+      }
+     },
+     {
+      "t": 52.197,
+      "set": {
+       "breath": 0,
+       "jaw": [
+        6.2,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 53.098,
+      "set": {
+       "breath": 0.94,
+       "jaw": [
+        5.4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 54.498,
+      "set": {
+       "breath": 0,
+       "jaw": [
+        4.7,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 55.598,
+      "set": {
+       "breath": 0.88,
+       "jaw": [
+        3.9,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.47,
+         0.22,
+         -0.1
+        ],
+        "at": "palm",
+        "point": [
+         0.5,
+         -0.4,
+         0.6
+        ],
+        "palm": [
+         -0.4,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         0.3,
+         -0.4
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.47,
+         0.22,
+         -0.1
+        ],
+        "at": "palm",
+        "point": [
+         -0.5,
+         -0.4,
+         0.6
+        ],
+        "palm": [
+         0.4,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         0.3,
+         -0.4
+        ]
+       },
+       "fingersL": [
+        0.2,
+        0.2
+       ],
+       "fingersR": [
+        0.2,
+        0.2
+       ]
+      }
+     },
+     {
+      "t": 57.398,
+      "set": {
+       "breath": 0,
+       "jaw": [
+        3.1,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.34,
+         0.169,
+         -0.03
+        ],
+        "at": "palm",
+        "point": [
+         0.25,
+         0.085,
+         1
+        ],
+        "palm": [
+         -0.24,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         1,
+         0.1,
+         -0.3
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.34,
+         0.169,
+         -0.03
+        ],
+        "at": "palm",
+        "point": [
+         -0.25,
+         0.085,
+         1
+        ],
+        "palm": [
+         0.24,
+         -1,
+         0
+        ],
+        "elbowTo": [
+         -1,
+         0.1,
+         -0.3
+        ]
+       },
+       "fingersL": [
+        0.025,
+        0.18
+       ],
+       "fingersR": [
+        0.025,
+        0.18
+       ]
+      }
+     },
+     {
+      "t": 58.899,
+      "set": {
+       "breath": 0.82,
+       "jaw": [
+        2.3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 61.199,
+      "set": {
+       "breath": 0,
+       "jaw": [
+        1.6,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 63.099,
+      "set": {
+       "breath": 0.76,
+       "jaw": [
+        0.8,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 66,
+      "set": {
+       "breath": 0,
+       "jaw": [
+        0,
+        0,
+        0
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

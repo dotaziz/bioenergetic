@@ -1,0 +1,2900 @@
+{
+ "id": "e070",
+ "number": "70",
+ "title": "Kicking from the hip",
+ "page": 107,
+ "section": "Expressing yourself",
+ "position": "lying on your back",
+ "seconds": 70,
+ "purpose": "Lets you push away with your whole leg, starting from the hip.",
+ "why": "Pushing something away is one of the first ways a body says leave me alone. Many of us kick only from the knee, as if we were not quite allowed. Bringing the knee right back lets the hip join in, and adding words can give the movement a feeling.",
+ "feels": [
+  "Your hips working and your lower belly waking up",
+  "An urge to shout, laugh or kick harder",
+  "Nothing in particular, which is fine too"
+ ],
+ "steps": [
+  "Lie on a mat with a rolled blanket under your hips, knees bent. Hold the blanket at both sides.",
+  "Draw both knees towards your chest.",
+  "Push your left heel out strongly, low and in line with your body.",
+  "Fold that knee all the way back in, then push out with your right heel.",
+  "Keep changing sides, at a pace you can enjoy.",
+  "If you like, say \"Get away\" with each kick.",
+  "Stop with your knees over your belly, breathe, and lower one foot at a time."
+ ],
+ "notice": [
+  "Does the kick begin in your hip, or only in your knee?",
+  "Do both legs push with the same strength?",
+  "Do any words want to come with it?"
+ ],
+ "cautions": [
+  "Clear the space beyond your feet, so your heels meet only air.",
+  "Do not snap your knee straight. Keep it a little soft at the end of each kick.",
+  "Leave this out if you have a back or hip injury, or are pregnant. If your lower back pinches, stop and take the roll away."
+ ],
+ "equipment": [
+  "Mat",
+  "Rolled blanket"
+ ],
+ "still": 25.72,
+ "cues": [
+  {
+   "at": 0,
+   "say": "Lie with the rolled blanket under your hips. Hold its sides."
+  },
+  {
+   "at": 7,
+   "say": "Draw your knees in, one and then the other."
+  },
+  {
+   "at": 13.1,
+   "say": "Push your left heel out, low and long."
+  },
+  {
+   "at": 18.4,
+   "say": "Now the right. Let it start in your hip."
+  },
+  {
+   "at": 24.1,
+   "say": "Change sides, one after the other."
+  },
+  {
+   "at": 29.5,
+   "say": "Bring each knee all the way back first."
+  },
+  {
+   "at": 38.3,
+   "say": "If you like, say \"Get away\" as you kick."
+  },
+  {
+   "at": 46,
+   "say": "Louder, if that feels right."
+  },
+  {
+   "at": 55.5,
+   "say": "Stop there. Let your breath catch up."
+  },
+  {
+   "at": 60.6,
+   "say": "Lower one foot, then the other."
+  }
+ ],
+ "clip": {
+  "end": 70,
+  "loopFrom": 0,
+  "camera": {
+   "target": [
+    0,
+    0.35,
+    0.095
+   ],
+   "turn": 64,
+   "lift": 15,
+   "distance": 3.18
+  },
+  "props": [
+   {
+    "kind": "mat",
+    "pos": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "kind": "roll",
+    "pos": [
+     0,
+     0.015,
+     -0.01
+    ],
+    "size": [
+     1,
+     0.62,
+     0.95
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "who": "guide",
+    "frames": [
+     {
+      "t": 0,
+      "base": "lie",
+      "set": {
+       "legL": {
+        "ball": [
+         0.14,
+         0.015,
+         0.46
+        ],
+        "out": 5,
+        "kneeTo": [
+         0,
+         1,
+         0.3
+        ]
+       },
+       "legR": {
+        "ball": [
+         -0.14,
+         0.015,
+         0.46
+        ],
+        "out": 5,
+        "kneeTo": [
+         0,
+         1,
+         0.3
+        ]
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "spine": [
+        9,
+        0,
+        0
+       ],
+       "chest": [
+        6,
+        0,
+        0
+       ],
+       "neck": [
+        2,
+        0,
+        0
+       ],
+       "head": [
+        -2,
+        0,
+        0
+       ],
+       "armL": {
+        "hand": [
+         0.29,
+         0.125,
+         -0.01
+        ],
+        "at": "palm",
+        "point": [
+         0.25,
+         -0.35,
+         1
+        ],
+        "palm": [
+         -0.15,
+         -1,
+         -0.3
+        ],
+        "elbowTo": [
+         1,
+         -0.3,
+         -0.2
+        ]
+       },
+       "armR": {
+        "hand": [
+         -0.29,
+         0.125,
+         -0.01
+        ],
+        "at": "palm",
+        "point": [
+         -0.25,
+         -0.35,
+         1
+        ],
+        "palm": [
+         0.15,
+         -1,
+         -0.3
+        ],
+        "elbowTo": [
+         -1,
+         -0.3,
+         -0.2
+        ]
+       },
+       "fingersL": [
+        0.55,
+        0
+       ],
+       "fingersR": [
+        0.55,
+        0
+       ],
+       "jaw": [
+        0,
+        0,
+        0
+       ],
+       "face": {}
+      }
+     },
+     {
+      "t": 7,
+      "set": {}
+     },
+     {
+      "t": 9.1,
+      "set": {
+       "legL": {
+        "swing": [
+         125,
+         7,
+         0
+        ],
+        "knee": 122.0,
+        "ankle": -8
+       }
+      }
+     },
+     {
+      "t": 11.1,
+      "set": {
+       "legR": {
+        "swing": [
+         125,
+         7,
+         0
+        ],
+        "knee": 122.0,
+        "ankle": -8
+       }
+      }
+     },
+     {
+      "t": 12.8,
+      "set": {
+       "jaw": [
+        3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 13.6,
+      "set": {
+       "legL": {
+        "swing": [
+         131.639,
+         7,
+         0
+        ],
+        "knee": 125.32,
+        "ankle": -8
+       },
+       "legR": {
+        "swing": [
+         124.176,
+         7,
+         0
+        ],
+        "knee": 121.588,
+        "ankle": -8
+       },
+       "jaw": [
+        3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 13.825,
+      "set": {
+       "legL": {
+        "swing": [
+         69.757,
+         6,
+         0
+        ],
+        "knee": 93.818,
+        "ankle": -20
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 14.1,
+      "set": {
+       "legL": {
+        "swing": [
+         -4.02,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        3,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.0
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 14.8,
+      "set": {
+       "legL": {
+        "swing": [
+         -3.691,
+         5,
+         0
+        ],
+        "knee": 13,
+        "ankle": -14
+       }
+      }
+     },
+     {
+      "t": 16.7,
+      "set": {
+       "legL": {
+        "swing": [
+         125.696,
+         7,
+         0
+        ],
+        "knee": 122.348,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        3,
+        0,
+        0
+       ],
+       "face": {}
+      }
+     },
+     {
+      "t": 18.9,
+      "set": {
+       "legR": {
+        "swing": [
+         130.392,
+         7,
+         0
+        ],
+        "knee": 124.696,
+        "ankle": -8
+       },
+       "legL": {
+        "swing": [
+         125.858,
+         7,
+         0
+        ],
+        "knee": 122.429,
+        "ankle": -8
+       },
+       "jaw": [
+        3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 19.125,
+      "set": {
+       "legR": {
+        "swing": [
+         69.463,
+         6,
+         0
+        ],
+        "knee": 95.281,
+        "ankle": -20
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 19.4,
+      "set": {
+       "legR": {
+        "swing": [
+         -6.4,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         -1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        3,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.0
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 20.1,
+      "set": {
+       "legR": {
+        "swing": [
+         -3.855,
+         5,
+         0
+        ],
+        "knee": 13,
+        "ankle": -14
+       }
+      }
+     },
+     {
+      "t": 22.0,
+      "set": {
+       "legR": {
+        "swing": [
+         124.279,
+         7,
+         0
+        ],
+        "knee": 121.64,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        3,
+        0,
+        0
+       ],
+       "face": {}
+      }
+     },
+     {
+      "t": 25.086,
+      "set": {
+       "legL": {
+        "swing": [
+         130.123,
+         7,
+         0
+        ],
+        "knee": 124.562,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 25.323,
+      "set": {
+       "legL": {
+        "swing": [
+         69.675,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         112.578,
+         7,
+         0
+        ],
+        "knee": 115.789,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 25.719,
+      "set": {
+       "legL": {
+        "swing": [
+         -8.342,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         124.384,
+         7,
+         0
+        ],
+        "knee": 121.692,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4.0,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.0,
+        "showTeeth": 0.0
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 26.386,
+      "set": {
+       "legR": {
+        "swing": [
+         128.803,
+         7,
+         0
+        ],
+        "knee": 123.902,
+        "ankle": -8
+       },
+       "legL": {
+        "swing": [
+         68.153,
+         6,
+         0
+        ],
+        "knee": 92,
+        "ankle": -10
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 26.617,
+      "set": {
+       "legR": {
+        "swing": [
+         67.726,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         116.821,
+         7,
+         0
+        ],
+        "knee": 117.91,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 27.002,
+      "set": {
+       "legR": {
+        "swing": [
+         -4.081,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         126.306,
+         7,
+         0
+        ],
+        "knee": 122.653,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         -1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4.0,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.0,
+        "showTeeth": 0.0
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 27.736,
+      "set": {
+       "legL": {
+        "swing": [
+         127.916,
+         7,
+         0
+        ],
+        "knee": 123.458,
+        "ankle": -8
+       },
+       "legR": {
+        "swing": [
+         68.398,
+         6,
+         0
+        ],
+        "knee": 92,
+        "ankle": -10
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 27.989,
+      "set": {
+       "legL": {
+        "swing": [
+         71.782,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         115.139,
+         7,
+         0
+        ],
+        "knee": 117.069,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 28.413,
+      "set": {
+       "legL": {
+        "swing": [
+         -4.74,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         126.09,
+         7,
+         0
+        ],
+        "knee": 122.545,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4.0,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.0,
+        "showTeeth": 0.0
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 29.101,
+      "set": {
+       "legR": {
+        "swing": [
+         130.851,
+         7,
+         0
+        ],
+        "knee": 124.926,
+        "ankle": -8
+       },
+       "legL": {
+        "swing": [
+         66.975,
+         6,
+         0
+        ],
+        "knee": 92,
+        "ankle": -10
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 29.339,
+      "set": {
+       "legR": {
+        "swing": [
+         69.14,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         112.731,
+         7,
+         0
+        ],
+        "knee": 115.865,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 29.736,
+      "set": {
+       "legR": {
+        "swing": [
+         -4.302,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         126.94,
+         7,
+         0
+        ],
+        "knee": 122.97,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         -1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4.0,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.0,
+        "showTeeth": 0.0
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 30.449,
+      "set": {
+       "legL": {
+        "swing": [
+         129.915,
+         7,
+         0
+        ],
+        "knee": 124.457,
+        "ankle": -8
+       },
+       "legR": {
+        "swing": [
+         65.154,
+         6,
+         0
+        ],
+        "knee": 92,
+        "ankle": -10
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 30.696,
+      "set": {
+       "legL": {
+        "swing": [
+         67.904,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         117.564,
+         7,
+         0
+        ],
+        "knee": 118.282,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 31.108,
+      "set": {
+       "legL": {
+        "swing": [
+         -4.635,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         125.185,
+         7,
+         0
+        ],
+        "knee": 122.092,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4.0,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.0,
+        "showTeeth": 0.0
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 31.785,
+      "set": {
+       "legR": {
+        "swing": [
+         127.403,
+         7,
+         0
+        ],
+        "knee": 123.202,
+        "ankle": -8
+       },
+       "legL": {
+        "swing": [
+         64.18,
+         6,
+         0
+        ],
+        "knee": 92,
+        "ankle": -10
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 32.019,
+      "set": {
+       "legR": {
+        "swing": [
+         72.391,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         114.144,
+         7,
+         0
+        ],
+        "knee": 116.572,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 32.409,
+      "set": {
+       "legR": {
+        "swing": [
+         -8.043,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         123.728,
+         7,
+         0
+        ],
+        "knee": 121.364,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         -1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4.0,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.0,
+        "showTeeth": 0.0
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 33.14,
+      "set": {
+       "legL": {
+        "swing": [
+         130.896,
+         7,
+         0
+        ],
+        "knee": 124.948,
+        "ankle": -8
+       },
+       "legR": {
+        "swing": [
+         62.464,
+         6,
+         0
+        ],
+        "knee": 92,
+        "ankle": -10
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 33.393,
+      "set": {
+       "legL": {
+        "swing": [
+         71.003,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         113.304,
+         7,
+         0
+        ],
+        "knee": 116.152,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 33.815,
+      "set": {
+       "legL": {
+        "swing": [
+         -4.233,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         124.037,
+         7,
+         0
+        ],
+        "knee": 121.519,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4.0,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.0,
+        "showTeeth": 0.0
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 34.484,
+      "set": {
+       "legR": {
+        "swing": [
+         129.29,
+         7,
+         0
+        ],
+        "knee": 124.145,
+        "ankle": -8
+       },
+       "legL": {
+        "swing": [
+         65.408,
+         6,
+         0
+        ],
+        "knee": 92,
+        "ankle": -10
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 34.716,
+      "set": {
+       "legR": {
+        "swing": [
+         67.765,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         117.53,
+         7,
+         0
+        ],
+        "knee": 118.265,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 35.103,
+      "set": {
+       "legR": {
+        "swing": [
+         -6.165,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         125.959,
+         7,
+         0
+        ],
+        "knee": 122.48,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         -1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4.0,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.0,
+        "showTeeth": 0.0
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 35.453,
+      "set": {
+       "legR": {
+        "swing": [
+         -3,
+         5,
+         0
+        ],
+        "knee": 14,
+        "ankle": -12
+       }
+      }
+     },
+     {
+      "t": 36.803,
+      "set": {
+       "legR": {
+        "swing": [
+         125,
+         7,
+         0
+        ],
+        "knee": 122.0,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        3,
+        0,
+        0
+       ],
+       "face": {}
+      }
+     },
+     {
+      "t": 40.003,
+      "set": {
+       "jaw": [
+        3,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 40.787,
+      "set": {
+       "legL": {
+        "swing": [
+         130.522,
+         7,
+         0
+        ],
+        "knee": 124.761,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 40.99,
+      "set": {
+       "legL": {
+        "swing": [
+         70.118,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         117.799,
+         7,
+         0
+        ],
+        "knee": 118.399,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 41.327,
+      "set": {
+       "legL": {
+        "swing": [
+         -5.083,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         126.93,
+         7,
+         0
+        ],
+        "knee": 122.965,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        15.079,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.55,
+        "showTeeth": 0.2
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 41.926,
+      "set": {
+       "legR": {
+        "swing": [
+         130.624,
+         7,
+         0
+        ],
+        "knee": 124.812,
+        "ankle": -8
+       },
+       "legL": {
+        "swing": [
+         62.384,
+         6,
+         0
+        ],
+        "knee": 92,
+        "ankle": -10
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 42.134,
+      "set": {
+       "legR": {
+        "swing": [
+         70.247,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         112.103,
+         7,
+         0
+        ],
+        "knee": 115.552,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 42.48,
+      "set": {
+       "legR": {
+        "swing": [
+         -7.313,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         124.687,
+         7,
+         0
+        ],
+        "knee": 121.844,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         -1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        14.496,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.55,
+        "showTeeth": 0.2
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 43.047,
+      "set": {
+       "legL": {
+        "swing": [
+         127.313,
+         7,
+         0
+        ],
+        "knee": 123.156,
+        "ankle": -8
+       },
+       "legR": {
+        "swing": [
+         67.346,
+         6,
+         0
+        ],
+        "knee": 92,
+        "ankle": -10
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 43.243,
+      "set": {
+       "legL": {
+        "swing": [
+         72.218,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         115.615,
+         7,
+         0
+        ],
+        "knee": 117.307,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 43.57,
+      "set": {
+       "legL": {
+        "swing": [
+         -6.809,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         125.92,
+         7,
+         0
+        ],
+        "knee": 122.46,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        13.179,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.55,
+        "showTeeth": 0.2
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 44.188,
+      "set": {
+       "legR": {
+        "swing": [
+         129.263,
+         7,
+         0
+        ],
+        "knee": 124.132,
+        "ankle": -8
+       },
+       "legL": {
+        "swing": [
+         66.048,
+         6,
+         0
+        ],
+        "knee": 92,
+        "ankle": -10
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 44.402,
+      "set": {
+       "legR": {
+        "swing": [
+         70.571,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         112.78,
+         7,
+         0
+        ],
+        "knee": 115.89,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 44.758,
+      "set": {
+       "legR": {
+        "swing": [
+         -6.143,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         125.149,
+         7,
+         0
+        ],
+        "knee": 122.074,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         -1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        15.694,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.55,
+        "showTeeth": 0.2
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 45.357,
+      "set": {
+       "legL": {
+        "swing": [
+         128.522,
+         7,
+         0
+        ],
+        "knee": 123.761,
+        "ankle": -8
+       },
+       "legR": {
+        "swing": [
+         66.864,
+         6,
+         0
+        ],
+        "knee": 92,
+        "ankle": -10
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 45.564,
+      "set": {
+       "legL": {
+        "swing": [
+         69.143,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         117.653,
+         7,
+         0
+        ],
+        "knee": 118.327,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 45.91,
+      "set": {
+       "legL": {
+        "swing": [
+         -7.213,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         126.115,
+         7,
+         0
+        ],
+        "knee": 122.557,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        16.275,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.55,
+        "showTeeth": 0.2
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 46.535,
+      "set": {
+       "legR": {
+        "swing": [
+         130.095,
+         7,
+         0
+        ],
+        "knee": 124.547,
+        "ankle": -8
+       },
+       "legL": {
+        "swing": [
+         65.738,
+         6,
+         0
+        ],
+        "knee": 92,
+        "ankle": -10
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 46.752,
+      "set": {
+       "legR": {
+        "swing": [
+         72.971,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         116.941,
+         7,
+         0
+        ],
+        "knee": 117.97,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 47.113,
+      "set": {
+       "legR": {
+        "swing": [
+         -7.7,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         124.235,
+         7,
+         0
+        ],
+        "knee": 121.617,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         -1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        14.462,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.55,
+        "showTeeth": 0.2
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 47.707,
+      "set": {
+       "legL": {
+        "swing": [
+         129.098,
+         7,
+         0
+        ],
+        "knee": 124.049,
+        "ankle": -8
+       },
+       "legR": {
+        "swing": [
+         66.024,
+         6,
+         0
+        ],
+        "knee": 92,
+        "ankle": -10
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 47.913,
+      "set": {
+       "legL": {
+        "swing": [
+         72.368,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         114.189,
+         7,
+         0
+        ],
+        "knee": 116.595,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 48.257,
+      "set": {
+       "legL": {
+        "swing": [
+         -4.232,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         124.767,
+         7,
+         0
+        ],
+        "knee": 121.883,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        17.083,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.55,
+        "showTeeth": 0.2
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 48.828,
+      "set": {
+       "legR": {
+        "swing": [
+         129.99,
+         7,
+         0
+        ],
+        "knee": 124.495,
+        "ankle": -8
+       },
+       "legL": {
+        "swing": [
+         63.911,
+         6,
+         0
+        ],
+        "knee": 92,
+        "ankle": -10
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 49.026,
+      "set": {
+       "legR": {
+        "swing": [
+         71.261,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         114.013,
+         7,
+         0
+        ],
+        "knee": 116.506,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 49.356,
+      "set": {
+       "legR": {
+        "swing": [
+         -4.529,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         126.086,
+         7,
+         0
+        ],
+        "knee": 122.543,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         -1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        13.497,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.55,
+        "showTeeth": 0.2
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 49.975,
+      "set": {
+       "legL": {
+        "swing": [
+         129.33,
+         7,
+         0
+        ],
+        "knee": 124.165,
+        "ankle": -8
+       },
+       "legR": {
+        "swing": [
+         63.193,
+         6,
+         0
+        ],
+        "knee": 92,
+        "ankle": -10
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 50.19,
+      "set": {
+       "legL": {
+        "swing": [
+         71.309,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         114.797,
+         7,
+         0
+        ],
+        "knee": 116.899,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 50.547,
+      "set": {
+       "legL": {
+        "swing": [
+         -3.563,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         125.511,
+         7,
+         0
+        ],
+        "knee": 122.255,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        14.118,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.55,
+        "showTeeth": 0.2
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 51.153,
+      "set": {
+       "legR": {
+        "swing": [
+         127.344,
+         7,
+         0
+        ],
+        "knee": 123.172,
+        "ankle": -8
+       },
+       "legL": {
+        "swing": [
+         63.591,
+         6,
+         0
+        ],
+        "knee": 92,
+        "ankle": -10
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 51.363,
+      "set": {
+       "legR": {
+        "swing": [
+         67.618,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         112.398,
+         7,
+         0
+        ],
+        "knee": 115.699,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 51.713,
+      "set": {
+       "legR": {
+        "swing": [
+         -6.045,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         126.928,
+         7,
+         0
+        ],
+        "knee": 122.964,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         -1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        15.776,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.55,
+        "showTeeth": 0.2
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 52.294,
+      "set": {
+       "legL": {
+        "swing": [
+         127.097,
+         7,
+         0
+        ],
+        "knee": 123.048,
+        "ankle": -8
+       },
+       "legR": {
+        "swing": [
+         65.498,
+         6,
+         0
+        ],
+        "knee": 92,
+        "ankle": -10
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 52.495,
+      "set": {
+       "legL": {
+        "swing": [
+         69.143,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         112.629,
+         7,
+         0
+        ],
+        "knee": 115.814,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 52.831,
+      "set": {
+       "legL": {
+        "swing": [
+         -4.536,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legR": {
+        "swing": [
+         125.839,
+         7,
+         0
+        ],
+        "knee": 122.419,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        13.196,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.55,
+        "showTeeth": 0.2
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 53.434,
+      "set": {
+       "legR": {
+        "swing": [
+         128.919,
+         7,
+         0
+        ],
+        "knee": 123.96,
+        "ankle": -8
+       },
+       "legL": {
+        "swing": [
+         68.937,
+         6,
+         0
+        ],
+        "knee": 92,
+        "ankle": -10
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        4,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 53.643,
+      "set": {
+       "legR": {
+        "swing": [
+         67.964,
+         6,
+         0
+        ],
+        "knee": 97,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         112.952,
+         7,
+         0
+        ],
+        "knee": 115.976,
+        "ankle": -8
+       }
+      },
+      "ease": "steady"
+     },
+     {
+      "t": 53.991,
+      "set": {
+       "legR": {
+        "swing": [
+         -4.34,
+         5,
+         0
+        ],
+        "knee": 7,
+        "ankle": -20
+       },
+       "legL": {
+        "swing": [
+         123.959,
+         7,
+         0
+        ],
+        "knee": 121.48,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -105,
+         -1.5,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        15.527,
+        0,
+        0
+       ],
+       "face": {
+        "browsDown": 0.55,
+        "showTeeth": 0.2
+       }
+      },
+      "ease": "quick"
+     },
+     {
+      "t": 54.341,
+      "set": {
+       "legR": {
+        "swing": [
+         -3,
+         5,
+         0
+        ],
+        "knee": 14,
+        "ankle": -12
+       }
+      }
+     },
+     {
+      "t": 55.691,
+      "set": {
+       "legR": {
+        "swing": [
+         125,
+         7,
+         0
+        ],
+        "knee": 122.0,
+        "ankle": -8
+       },
+       "root": {
+        "pos": [
+         0,
+         0.16,
+         0
+        ],
+        "rot": [
+         -107,
+         0,
+         0
+        ],
+        "settle": 0.015
+       },
+       "jaw": [
+        3,
+        0,
+        0
+       ],
+       "face": {}
+      }
+     },
+     {
+      "t": 60.691,
+      "set": {}
+     },
+     {
+      "t": 62.691,
+      "set": {
+       "legL": {
+        "ball": [
+         0.14,
+         0.015,
+         0.46
+        ],
+        "out": 5,
+        "kneeTo": [
+         0,
+         1,
+         0.3
+        ]
+       }
+      }
+     },
+     {
+      "t": 64.491,
+      "set": {
+       "legR": {
+        "ball": [
+         -0.14,
+         0.015,
+         0.46
+        ],
+        "out": 5,
+        "kneeTo": [
+         0,
+         1,
+         0.3
+        ]
+       },
+       "jaw": [
+        0,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "t": 70,
+      "set": {}
+     }
+    ]
+   }
+  ]
+ }
+}

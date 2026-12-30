@@ -1,0 +1,81 @@
+{
+ "id": "e075",
+ "number": "75",
+ "title": "Banging your arms",
+ "page": 111,
+ "section": "Expressing yourself",
+ "position": "lying on your back",
+ "seconds": 66,
+ "purpose": "Lets your arms and your voice say no together.",
+ "why": "Saying no is part of having a self, yet many of us learned to swallow it. Here the whole arm says it on something soft that cannot be hurt. Lowen saw \"I won't\" as the stronger version, because it has an I in it.",
+ "feels": [
+  "Warm, loose shoulders and arms",
+  "A voice that starts small and grows, or stays small",
+  "Shyness, relief, or not much at all"
+ ],
+ "steps": [
+  "Lie on a mattress with your knees bent and your feet flat.",
+  "Make two loose fists and lift both arms up over your head.",
+  "Bring both fists down beside your body, and say \"no\" as they land.",
+  "Let the arms bounce, rest a moment, and go again.",
+  "Then try it with \"I won't\" in place of \"no\".",
+  "Finish with open hands and a few easy breaths."
+ ],
+ "notice": [
+  "Did the blow and the word land together?",
+  "Did your no sound as if you meant it?",
+  "Which was easier to say, \"no\" or \"I won't\"?"
+ ],
+ "cautions": [
+  "Use a mattress or a bed, never a hard floor, and clear the space above your head and beside you.",
+  "Keep your elbows and wrists loose. Stop if your shoulders, elbows or hands hurt.",
+  "With a shoulder injury, lift your arms only as far as is comfortable, or leave this out. Ask your doctor first if you have a heart condition."
+ ],
+ "equipment": [
+  "Mattress"
+ ],
+ "still": 21.87,
+ "cues": [
+  {
+   "at": 0,
+   "say": "Lie on a mattress, knees bent and feet flat."
+  },
+  {
+   "at": 6,
+   "say": "Make two loose fists."
+  },
+  {
+   "at": 9.2,
+   "say": "Lift them up over your head, and let them drop."
+  },
+  {
+   "at": 16.6,
+   "say": "Say \"no\" each time they land."
+  },
+  {
+   "at": 23.5,
+   "say": "Let the whole arm fall. Keep your elbows loose."
+  },
+  {
+   "at": 32,
+   "say": "Pause. Breathe."
+  },
+  {
+   "at": 35.2,
+   "say": "Now try \"I won't\"."
+  },
+  {
+   "at": 43.5,
+   "say": "You are allowed to mean it."
+  },
+  {
+   "at": 51.8,
+   "say": "Stop here. Open your hands."
+  },
+  {
+   "at": 58.5,
+   "say": "Feel your arms resting."
+  }
+ ],
+ "clip": {"end":66,"loopFrom":0,"camera":{"target":[0,0.34,-0.1],"turn":68,"lift":14,"distance":3.0},"props":[{"kind":"mattress","pos":[0,0,-0.12]}],"actors":[{"who":"guide","frames":[{"t":0,"base":"lie","set":{"root":{"pos":[0,0.2,0],"rot":[-90,0,0],"settle":0.13},"legL":{"ball":[0.17,0.13,0.44],"out":5,"kneeTo":[0,1,0.3]},"legR":{"ball":[-0.17,0.13,0.44],"out":5,"kneeTo":[0,1,0.3]},"fingersL":[0.3,0],"fingersR":[0.3,0],"armL":{"swing":[-13,20,0],"elbow":9},"armR":{"swing":[-13,19.902,0],"elbow":8.746}}},{"t":6.2,"set":{}},{"t":7.9,"set":{"fingersL":[1,0],"fingersR":[1,0],"armL":{"swing":[-8,18,0],"elbow":18},"armR":{"swing":[-8,17.083,0],"elbow":19.071}}},{"t":9,"set":{}},{"t":11.8,"set":{"jaw":[3,0,0],"face":{"browsDown":0.2},"shoulderL":[7,0],"shoulderR":[7,0],"armL":{"swing":[160.408,-9,0],"elbow":33.781},"armR":{"swing":[158.326,-8.655,0],"elbow":35.311}}},{"t":12.5,"set":{"armL":{"swing":[152.041,-7,0],"elbow":38},"armR":{"swing":[149.959,-6.616,0],"elbow":37.383}},"ease":"steady"},{"t":12.71,"set":{"jaw":[7.2,0,0],"face":{"browsDown":0.6,"showTeeth":0.2},"armL":{"swing":[109.041,4,0],"elbow":44},"armR":{"swing":[106.959,4.795,0],"elbow":43.268}},"ease":"steady"},{"t":13.0,"set":{"jaw":[12,0,0],"shoulderL":[-3,0],"shoulderR":[-3,0],"chest":[2,0,0],"armL":{"swing":[-14,17,0],"elbow":9},"armR":{"swing":[-14,16.168,0],"elbow":8.005}},"ease":"steady"},{"t":13.14,"set":{"armL":{"swing":[-2,17,0],"elbow":16},"armR":{"swing":[-2,16.993,0],"elbow":17.445}},"ease":"quick"},{"t":13.36,"set":{"chest":[0,0,0],"armL":{"swing":[-14,17,0],"elbow":7},"armR":{"swing":[-14,16.695,0],"elbow":7.646}}},{"t":14.86,"set":{"jaw":[3,0,0],"face":{}}},{"t":18.594,"set":{"jaw":[3,0,0],"face":{"browsDown":0.2},"shoulderL":[7,0],"shoulderR":[7,0],"armL":{"swing":[158.137,-9,0],"elbow":35.409},"armR":{"swing":[157.267,-9.737,0],"elbow":36.918}}},{"t":18.794,"set":{"armL":{"swing":[151.435,-7,0],"elbow":38},"armR":{"swing":[150.565,-7.396,0],"elbow":39.836}},"ease":"steady"},{"t":18.959,"set":{"jaw":[11.342,0,0],"face":{"browsDown":0.6,"showTeeth":0.2},"armL":{"swing":[108.435,4,0],"elbow":44},"armR":{"swing":[107.565,3.337,0],"elbow":43.853}},"ease":"steady"},{"t":19.186,"set":{"jaw":[18.903,0,0],"shoulderL":[-3,0],"shoulderR":[-3,0],"chest":[2,0,0],"armL":{"swing":[-14,17,0],"elbow":9},"armR":{"swing":[-14,16.615,0],"elbow":9.464}},"ease":"steady"},{"t":19.326,"set":{"armL":{"swing":[-2,17,0],"elbow":16},"armR":{"swing":[-2,16.121,0],"elbow":14.222}},"ease":"quick"},{"t":19.546,"set":{"chest":[0,0,0],"armL":{"swing":[-14,17,0],"elbow":7},"armR":{"swing":[-14,16.648,0],"elbow":5.232}}},{"t":19.996,"set":{"jaw":[3,0,0],"face":{}}},{"t":21.521,"set":{"jaw":[3,0,0],"face":{"browsDown":0.2},"shoulderL":[7,0],"shoulderR":[7,0],"armL":{"swing":[155.05,-9,0],"elbow":37.621},"armR":{"swing":[154.781,-9.416,0],"elbow":37.882}}},{"t":21.721,"set":{"armL":{"swing":[151.135,-7,0],"elbow":38},"armR":{"swing":[150.865,-7.577,0],"elbow":36.981}},"ease":"steady"},{"t":21.888,"set":{"jaw":[9.738,0,0],"face":{"browsDown":0.6,"showTeeth":0.2},"armL":{"swing":[108.135,4,0],"elbow":44},"armR":{"swing":[107.865,4.258,0],"elbow":44.827}},"ease":"steady"},{"t":22.118,"set":{"jaw":[16.23,0,0],"shoulderL":[-3,0],"shoulderR":[-3,0],"chest":[2,0,0],"armL":{"swing":[-14,17,0],"elbow":9},"armR":{"swing":[-14,17.589,0],"elbow":10.809}},"ease":"steady"},{"t":22.258,"set":{"armL":{"swing":[-2,17,0],"elbow":16},"armR":{"swing":[-2,17.865,0],"elbow":15.78}},"ease":"quick"},{"t":22.478,"set":{"chest":[0,0,0],"armL":{"swing":[-14,17,0],"elbow":7},"armR":{"swing":[-14,16.038,0],"elbow":5.628}}},{"t":22.928,"set":{"jaw":[3,0,0],"face":{}}},{"t":24.469,"set":{"jaw":[3,0,0],"face":{"browsDown":0.2},"shoulderL":[7,0],"shoulderR":[7,0],"armL":{"swing":[153.222,-9,0],"elbow":35.906},"armR":{"swing":[159.105,-9.625,0],"elbow":34.945}}},{"t":24.669,"set":{"armL":{"swing":[148.058,-7,0],"elbow":38},"armR":{"swing":[153.942,-7.141,0],"elbow":38.829}},"ease":"steady"},{"t":24.858,"set":{"jaw":[10.315,0,0],"face":{"browsDown":0.6,"showTeeth":0.2},"armL":{"swing":[105.058,4,0],"elbow":44},"armR":{"swing":[110.942,4.496,0],"elbow":43.591}},"ease":"steady"},{"t":25.118,"set":{"jaw":[17.191,0,0],"shoulderL":[-3,0],"shoulderR":[-3,0],"chest":[2,0,0],"armL":{"swing":[-14,17,0],"elbow":9},"armR":{"swing":[-14,16.731,0],"elbow":9.059}},"ease":"steady"},{"t":25.258,"set":{"armL":{"swing":[-2,17,0],"elbow":16},"armR":{"swing":[-2,16.923,0],"elbow":17.923}},"ease":"quick"},{"t":25.478,"set":{"chest":[0,0,0],"armL":{"swing":[-14,17,0],"elbow":7},"armR":{"swing":[-14,16.195,0],"elbow":6.546}}},{"t":25.928,"set":{"jaw":[3,0,0],"face":{}}},{"t":27.338,"set":{"jaw":[3,0,0],"face":{"browsDown":0.2},"shoulderL":[7,0],"shoulderR":[7,0],"armL":{"swing":[160.748,-9,0],"elbow":32.945},"armR":{"swing":[157.117,-8.793,0],"elbow":34.195}}},{"t":27.538,"set":{"armL":{"swing":[152.815,-7,0],"elbow":38},"armR":{"swing":[149.185,-6.874,0],"elbow":39.622}},"ease":"steady"},{"t":27.714,"set":{"jaw":[11.048,0,0],"face":{"browsDown":0.6,"showTeeth":0.2},"armL":{"swing":[109.815,4,0],"elbow":44},"armR":{"swing":[106.185,3.057,0],"elbow":44.013}},"ease":"steady"},{"t":27.958,"set":{"jaw":[18.413,0,0],"shoulderL":[-3,0],"shoulderR":[-3,0],"chest":[2,0,0],"armL":{"swing":[-14,17,0],"elbow":9},"armR":{"swing":[-14,17.836,0],"elbow":9.248}},"ease":"steady"},{"t":28.098,"set":{"armL":{"swing":[-2,17,0],"elbow":16},"armR":{"swing":[-2,17.607,0],"elbow":15.419}},"ease":"quick"},{"t":28.318,"set":{"chest":[0,0,0],"armL":{"swing":[-14,17,0],"elbow":7},"armR":{"swing":[-14,17.983,0],"elbow":5.755}}},{"t":28.768,"set":{"jaw":[3,0,0],"face":{}}},{"t":30.226,"set":{"jaw":[3,0,0],"face":{"browsDown":0.2},"shoulderL":[7,0],"shoulderR":[7,0],"armL":{"swing":[159.884,-9,0],"elbow":35.204},"armR":{"swing":[160.768,-8.52,0],"elbow":36.626}}},{"t":30.426,"set":{"armL":{"swing":[150.558,-7,0],"elbow":38},"armR":{"swing":[151.442,-7.127,0],"elbow":37.417}},"ease":"steady"},{"t":30.609,"set":{"jaw":[11.356,0,0],"face":{"browsDown":0.6,"showTeeth":0.2},"armL":{"swing":[107.558,4,0],"elbow":44},"armR":{"swing":[108.442,4.55,0],"elbow":43.446}},"ease":"steady"},{"t":30.861,"set":{"jaw":[18.927,0,0],"shoulderL":[-3,0],"shoulderR":[-3,0],"chest":[2,0,0],"armL":{"swing":[-14,17,0],"elbow":9},"armR":{"swing":[-14,16.304,0],"elbow":7.846}},"ease":"steady"},{"t":31.001,"set":{"armL":{"swing":[-2,17,0],"elbow":16},"armR":{"swing":[-2,16.975,0],"elbow":15.994}},"ease":"quick"},{"t":31.221,"set":{"chest":[0,0,0],"armL":{"swing":[-14,17,0],"elbow":7},"armR":{"swing":[-14,16.372,0],"elbow":8.768}}},{"t":31.671,"set":{"jaw":[3,0,0],"face":{}}},{"t":35.871,"set":{}},{"t":37.051,"set":{"jaw":[3,0,0],"face":{"browsDown":0.2},"shoulderL":[7,0],"shoulderR":[7,0],"armL":{"swing":[163.121,-9,0],"elbow":31.74},"armR":{"swing":[158.836,-9.974,0],"elbow":31.877}}},{"t":37.231,"set":{"armL":{"swing":[153.143,-7,0],"elbow":38},"armR":{"swing":[148.857,-6.244,0],"elbow":39.27}},"ease":"steady"},{"t":37.404,"set":{"jaw":[11.026,0,0],"face":{"browsDown":0.6,"showTeeth":0.2},"armL":{"swing":[110.143,4,0],"elbow":44},"armR":{"swing":[105.857,4.349,0],"elbow":43.122}},"ease":"steady"},{"t":37.642,"set":{"jaw":[18.377,0,0],"shoulderL":[-3,0],"shoulderR":[-3,0],"chest":[2,0,0],"armL":{"swing":[-14,17,0],"elbow":9},"armR":{"swing":[-14,17.998,0],"elbow":8.478}},"ease":"steady"},{"t":37.782,"set":{"armL":{"swing":[-2,17,0],"elbow":16},"armR":{"swing":[-2,17.374,0],"elbow":16.614}},"ease":"quick"},{"t":38.002,"set":{"chest":[0,0,0],"armL":{"swing":[-14,17,0],"elbow":7},"armR":{"swing":[-14,16.687,0],"elbow":7.914}}},{"t":38.402,"set":{"jaw":[3,0,0],"face":{}}},{"t":39.689,"set":{"jaw":[3,0,0],"face":{"browsDown":0.2},"shoulderL":[7,0],"shoulderR":[7,0],"armL":{"swing":[154.099,-9,0],"elbow":33.07},"armR":{"swing":[156.421,-8.402,0],"elbow":34.143}}},{"t":39.869,"set":{"armL":{"swing":[149.839,-7,0],"elbow":38},"armR":{"swing":[152.161,-7.648,0],"elbow":38.062}},"ease":"steady"},{"t":40.042,"set":{"jaw":[11.138,0,0],"face":{"browsDown":0.6,"showTeeth":0.2},"armL":{"swing":[106.839,4,0],"elbow":44},"armR":{"swing":[109.161,3.046,0],"elbow":44.944}},"ease":"steady"},{"t":40.283,"set":{"jaw":[18.564,0,0],"shoulderL":[-3,0],"shoulderR":[-3,0],"chest":[2,0,0],"armL":{"swing":[-14,17,0],"elbow":9},"armR":{"swing":[-14,17.032,0],"elbow":10.567}},"ease":"steady"},{"t":40.423,"set":{"armL":{"swing":[-2,17,0],"elbow":16},"armR":{"swing":[-2,17.514,0],"elbow":15.343}},"ease":"quick"},{"t":40.643,"set":{"chest":[0,0,0],"armL":{"swing":[-14,17,0],"elbow":7},"armR":{"swing":[-14,17.04,0],"elbow":5.212}}},{"t":41.043,"set":{"jaw":[3,0,0],"face":{}}},{"t":42.341,"set":{"jaw":[3,0,0],"face":{"browsDown":0.2},"shoulderL":[7,0],"shoulderR":[7,0],"armL":{"swing":[157.567,-9,0],"elbow":31.451},"armR":{"swing":[161.678,-9.249,0],"elbow":31.557}}},{"t":42.521,"set":{"armL":{"swing":[148.944,-7,0],"elbow":38},"armR":{"swing":[153.056,-7.411,0],"elbow":38.806}},"ease":"steady"},{"t":42.684,"set":{"jaw":[10.612,0,0],"face":{"browsDown":0.6,"showTeeth":0.2},"armL":{"swing":[105.944,4,0],"elbow":44},"armR":{"swing":[110.056,4.978,0],"elbow":42.819}},"ease":"steady"},{"t":42.909,"set":{"jaw":[17.687,0,0],"shoulderL":[-3,0],"shoulderR":[-3,0],"chest":[2,0,0],"armL":{"swing":[-14,17,0],"elbow":9},"armR":{"swing":[-14,17.491,0],"elbow":8.561}},"ease":"steady"},{"t":43.049,"set":{"armL":{"swing":[-2,17,0],"elbow":16},"armR":{"swing":[-2,17.855,0],"elbow":17.299}},"ease":"quick"},{"t":43.269,"set":{"chest":[0,0,0],"armL":{"swing":[-14,17,0],"elbow":7},"armR":{"swing":[-14,16.931,0],"elbow":8.283}}},{"t":43.669,"set":{"jaw":[3,0,0],"face":{}}},{"t":44.875,"set":{"jaw":[3,0,0],"face":{"browsDown":0.2},"shoulderL":[7,0],"shoulderR":[7,0],"armL":{"swing":[156.802,-9,0],"elbow":34.843},"armR":{"swing":[162.569,-8.276,0],"elbow":33.34}}},{"t":45.055,"set":{"armL":{"swing":[148.117,-7,0],"elbow":38},"armR":{"swing":[153.883,-7.694,0],"elbow":38.134}},"ease":"steady"},{"t":45.215,"set":{"jaw":[11.441,0,0],"face":{"browsDown":0.6,"showTeeth":0.2},"armL":{"swing":[105.117,4,0],"elbow":44},"armR":{"swing":[110.883,3.693,0],"elbow":42.862}},"ease":"steady"},{"t":45.436,"set":{"jaw":[19.069,0,0],"shoulderL":[-3,0],"shoulderR":[-3,0],"chest":[2,0,0],"armL":{"swing":[-14,17,0],"elbow":9},"armR":{"swing":[-14,16.268,0],"elbow":7.265}},"ease":"steady"},{"t":45.576,"set":{"armL":{"swing":[-2,17,0],"elbow":16},"armR":{"swing":[-2,16.911,0],"elbow":14.851}},"ease":"quick"},{"t":45.796,"set":{"chest":[0,0,0],"armL":{"swing":[-14,17,0],"elbow":7},"armR":{"swing":[-14,17.25,0],"elbow":5.618}}},{"t":46.196,"set":{"jaw":[3,0,0],"face":{}}},{"t":47.5,"set":{"jaw":[3,0,0],"face":{"browsDown":0.2},"shoulderL":[7,0],"shoulderR":[7,0],"armL":{"swing":[162.157,-9,0],"elbow":36.671},"armR":{"swing":[160.759,-9.967,0],"elbow":35.533}}},{"t":47.68,"set":{"armL":{"swing":[151.699,-7,0],"elbow":38},"armR":{"swing":[150.301,-7.547,0],"elbow":39.423}},"ease":"steady"},{"t":47.844,"set":{"jaw":[10.498,0,0],"face":{"browsDown":0.6,"showTeeth":0.2},"armL":{"swing":[108.699,4,0],"elbow":44},"armR":{"swing":[107.301,3.932,0],"elbow":42.396}},"ease":"steady"},{"t":48.07,"set":{"jaw":[17.496,0,0],"shoulderL":[-3,0],"shoulderR":[-3,0],"chest":[2,0,0],"armL":{"swing":[-14,17,0],"elbow":9},"armR":{"swing":[-14,16.205,0],"elbow":10.059}},"ease":"steady"},{"t":48.21,"set":{"armL":{"swing":[-2,17,0],"elbow":16},"armR":{"swing":[-2,17.915,0],"elbow":16.534}},"ease":"quick"},{"t":48.43,"set":{"chest":[0,0,0],"armL":{"swing":[-14,17,0],"elbow":7},"armR":{"swing":[-14,17.693,0],"elbow":6.592}}},{"t":48.83,"set":{"jaw":[3,0,0],"face":{}}},{"t":50.13,"set":{"jaw":[3,0,0],"face":{"browsDown":0.2},"shoulderL":[7,0],"shoulderR":[7,0],"armL":{"swing":[160.375,-9,0],"elbow":30.508},"armR":{"swing":[158.464,-9.686,0],"elbow":31.299}}},{"t":50.31,"set":{"armL":{"swing":[151.955,-7,0],"elbow":38},"armR":{"swing":[150.045,-7.674,0],"elbow":36.422}},"ease":"steady"},{"t":50.481,"set":{"jaw":[12.062,0,0],"face":{"browsDown":0.6,"showTeeth":0.2},"armL":{"swing":[108.955,4,0],"elbow":44},"armR":{"swing":[107.045,3.058,0],"elbow":42.678}},"ease":"steady"},{"t":50.716,"set":{"jaw":[20.103,0,0],"shoulderL":[-3,0],"shoulderR":[-3,0],"chest":[2,0,0],"armL":{"swing":[-14,17,0],"elbow":9},"armR":{"swing":[-14,16.4,0],"elbow":9.812}},"ease":"steady"},{"t":50.856,"set":{"armL":{"swing":[-2,17,0],"elbow":16},"armR":{"swing":[-2,17.345,0],"elbow":15.207}},"ease":"quick"},{"t":51.076,"set":{"chest":[0,0,0],"armL":{"swing":[-14,17,0],"elbow":7},"armR":{"swing":[-14,16.112,0],"elbow":8.911}}},{"t":51.476,"set":{"jaw":[3,0,0],"face":{}}},{"t":53.276,"set":{"jaw":[4,0,0],"shoulderL":[0,0],"shoulderR":[0,0],"fingersL":[0.3,0],"fingersR":[0.3,0],"armL":{"swing":[-13,20,0],"elbow":9},"armR":{"swing":[-13,19.516,0],"elbow":9.85}}},{"t":63,"set":{}},{"t":66,"set":{"jaw":[0,0,0],"armL":{"swing":[-13,20,0],"elbow":9},"armR":{"swing":[-13,19.902,0],"elbow":8.746}}}]}]}
+}
