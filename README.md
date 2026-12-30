@@ -40,7 +40,7 @@ The guide stands beside the page and stays in view. A narrow window looks like t
 
 ## Safety
 
-This app is for self-care. It is not medical treatment.
+This app is for self-care. It is not medical treatment. **No health professional has checked its safety rules yet.**
 
 - One question about your health leaves unsuitable exercises out of planned sessions.
 - Backward arches and stool work are always followed by a forward bend.
