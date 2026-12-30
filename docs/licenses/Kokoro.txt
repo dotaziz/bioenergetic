@@ -1,0 +1,1 @@
+Spoken cues were recorded with Kokoro-82M (https://huggingface.co/hexgrad/Kokoro-82M), Apache License 2.0.
