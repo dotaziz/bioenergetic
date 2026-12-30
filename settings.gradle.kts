@@ -6,4 +6,4 @@ dependencyResolutionManagement {
     repositories { google(); mavenCentral() }
 }
 rootProject.name = "Bioenergetic"
-include(":core", ":studio", ":shared", ":app", ":voice-gentle")
+include(":core", ":shared", ":studio", ":app", ":desktop", ":voice-gentle")
